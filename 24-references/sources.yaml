@@ -1,0 +1,330 @@
+# Structured sources for Robber Baron documentation
+# As of: documentation pass 2026-09
+# Not legal advice. Verify licenses/DOIs before relying on them in code.
+#
+# Fields: id, title, authors, year, type, quality, doi, url, topic, relevance, notes
+
+sources:
+  - id: black_scholes_1973
+    title: "The Pricing of Options and Corporate Liabilities"
+    authors: ["Fischer Black", "Myron Scholes"]
+    year: 1973
+    type: paper
+    quality: PRIMARY
+    doi: "10.1086/260062"
+    url: null
+    topic: ["options", "derivatives"]
+    relevance: "Canonical European option pricing under GBM assumptions"
+    notes: "Reference model for RB options docs; not market truth"
+
+  - id: merton_1973
+    title: "Theory of Rational Option Pricing"
+    authors: ["Robert C. Merton"]
+    year: 1973
+    type: paper
+    quality: PRIMARY
+    doi: "10.2307/3003143"
+    url: null
+    topic: ["options", "derivatives"]
+    relevance: "Continuous-time option theory synthesis"
+    notes: "Pair with Black-Scholes 1973"
+
+  - id: crr_1979
+    title: "Option Pricing: A Simplified Approach"
+    authors: ["John C. Cox", "Stephen A. Ross", "Mark Rubinstein"]
+    year: 1979
+    type: paper
+    quality: PRIMARY
+    doi: null
+    url: null
+    topic: ["options", "binomial"]
+    relevance: "Binomial trees; American intuition"
+    notes: "Pedagogy + numerical method"
+
+  - id: heston_1993
+    title: "A Closed-Form Solution for Options with Stochastic Volatility with Applications to Bond and Currency Options"
+    authors: ["Steven L. Heston"]
+    year: 1993
+    type: paper
+    quality: PRIMARY
+    doi: "10.1093/rfs/6.2.327"
+    url: null
+    topic: ["options", "stochastic-volatility"]
+    relevance: "Canonical SV option pricing"
+    notes: "Calibration care required"
+
+  - id: longstaff_schwartz_2001
+    title: "Valuing American Options by Simulation: A Simple Least-Squares Approach"
+    authors: ["Francis A. Longstaff", "Eduardo S. Schwartz"]
+    year: 2001
+    type: paper
+    quality: PRIMARY
+    doi: "10.1093/rfs/14.1.113"
+    url: null
+    topic: ["options", "monte-carlo"]
+    relevance: "LSM American Monte Carlo"
+    notes: "Basis function risk"
+
+  - id: engle_1982
+    title: "Autoregressive Conditional Heteroscedasticity with Estimates of the Variance of United Kingdom Inflation"
+    authors: ["Robert F. Engle"]
+    year: 1982
+    type: paper
+    quality: PRIMARY
+    doi: "10.2307/1912773"
+    url: null
+    topic: ["time-series", "volatility"]
+    relevance: "ARCH foundation"
+    notes: "Baseline vol modeling lineage"
+
+  - id: bollerslev_1986
+    title: "Generalized Autoregressive Conditional Heteroskedasticity"
+    authors: ["Tim Bollerslev"]
+    year: 1986
+    type: paper
+    quality: PRIMARY
+    doi: "10.1016/0304-4076(86)90063-1"
+    url: null
+    topic: ["time-series", "volatility"]
+    relevance: "GARCH"
+    notes: "Standard baseline for RB vol studies"
+
+  - id: markowitz_1952
+    title: "Portfolio Selection"
+    authors: ["Harry Markowitz"]
+    year: 1952
+    type: paper
+    quality: PRIMARY
+    doi: "10.2307/2975974"
+    url: null
+    topic: ["portfolio"]
+    relevance: "Mean-variance foundation"
+    notes: "Historical PRIMARY"
+
+  - id: sharpe_1964
+    title: "Capital Asset Prices: A Theory of Market Equilibrium under Conditions of Risk"
+    authors: ["William F. Sharpe"]
+    year: 1964
+    type: paper
+    quality: PRIMARY
+    doi: "10.2307/2329297"
+    url: null
+    topic: ["asset-pricing", "portfolio"]
+    relevance: "CAPM lineage / benchmarks"
+    notes: null
+
+  - id: fama_french_1993
+    title: "Common Risk Factors in the Returns on Stocks and Bonds"
+    authors: ["Eugene F. Fama", "Kenneth R. French"]
+    year: 1993
+    type: paper
+    quality: PRIMARY
+    doi: "10.1016/0304-405X(93)90023-5"
+    url: null
+    topic: ["factors", "risk"]
+    relevance: "Factor model vocabulary"
+    notes: "Many extensions exist"
+
+  - id: artzner_1999
+    title: "Coherent Measures of Risk"
+    authors: ["Philippe Artzner", "Freddy Delbaen", "Jean-Marc Eber", "David Heath"]
+    year: 1999
+    type: paper
+    quality: PRIMARY
+    doi: "10.1111/1467-9965.00068"
+    url: null
+    topic: ["risk"]
+    relevance: "Coherence axioms; VaR vs ES debate"
+    notes: null
+
+  - id: vasicek_1977
+    title: "An Equilibrium Characterization of the Term Structure"
+    authors: ["Oldrich Vasicek"]
+    year: 1977
+    type: paper
+    quality: PRIMARY
+    doi: "10.1016/0304-405X(77)90016-2"
+    url: null
+    topic: ["rates"]
+    relevance: "Early short-rate model"
+    notes: null
+
+  - id: hjm_1992
+    title: "Bond Pricing and the Term Structure of Interest Rates: A New Methodology for Contingent Claims Valuation"
+    authors: ["David Heath", "Robert Jarrow", "Andrew Morton"]
+    year: 1992
+    type: paper
+    quality: PRIMARY
+    doi: "10.2307/2329117"
+    url: null
+    topic: ["rates", "derivatives"]
+    relevance: "HJM framework"
+    notes: null
+
+  - id: sabr_2002
+    title: "Managing Smile Risk"
+    authors: ["Patrick S. Hagan", "Deep Kumar", "Andrew S. Lesniewski", "Diana E. Woodward"]
+    year: 2002
+    type: paper
+    quality: PEER-REVIEWED
+    doi: null
+    url: null
+    topic: ["options", "volatility-surface"]
+    relevance: "SABR smile parameterization"
+    notes: "Wilmott magazine classic; confirm citation details when implementing"
+
+  - id: vaswani_2017
+    title: "Attention Is All You Need"
+    authors: ["Ashish Vaswani", "Noam Shazeer", "Niki Parmar", "Jakob Uszkoreit", "Llion Jones", "Aidan N. Gomez", "Łukasz Kaiser", "Illia Polosukhin"]
+    year: 2017
+    type: paper
+    quality: PRIMARY
+    doi: null
+    url: "https://arxiv.org/abs/1706.03762"
+    topic: ["deep-learning", "transformers"]
+    relevance: "Transformer architecture"
+    notes: "Finance applications require heavy validation"
+
+  - id: glasserman_book
+    title: "Monte Carlo Methods in Financial Engineering"
+    authors: ["Paul Glasserman"]
+    year: 2003
+    type: book
+    quality: MONOGRAPH
+    doi: "10.1007/978-0-387-21617-1"
+    url: null
+    topic: ["monte-carlo", "derivatives"]
+    relevance: "Canonical MC reference for RB ADR-007"
+    notes: "Edition year may vary; record pinned edition later"
+
+  - id: gatheral_vol_surface
+    title: "The Volatility Surface: A Practitioner's Guide"
+    authors: ["Jim Gatheral"]
+    year: 2006
+    type: book
+    quality: MONOGRAPH
+    doi: null
+    url: null
+    topic: ["options", "volatility-surface"]
+    relevance: "Smile phenomenology and modeling"
+    notes: null
+
+  - id: hull_options
+    title: "Options, Futures, and Other Derivatives"
+    authors: ["John C. Hull"]
+    year: null
+    type: book
+    quality: TEXTBOOK
+    doi: null
+    url: null
+    topic: ["derivatives"]
+    relevance: "Broad pedagogy"
+    notes: "Cite specific edition year when quoting concepts in PRs"
+
+  - id: afml_2018
+    title: "Advances in Financial Machine Learning"
+    authors: ["Marcos López de Prado"]
+    year: 2018
+    type: book
+    quality: MONOGRAPH
+    doi: null
+    url: null
+    topic: ["financial-ml"]
+    relevance: "Labels, purge/embargo, meta-labeling culture"
+    notes: "Distinguish from López de Prado papers; not a peer-reviewed journal article"
+
+  - id: mlaam_2020
+    title: "Machine Learning for Asset Managers"
+    authors: ["Marcos López de Prado"]
+    year: 2020
+    type: book
+    quality: MONOGRAPH
+    doi: null
+    url: null
+    topic: ["financial-ml", "portfolio"]
+    relevance: "ML for allocation themes"
+    notes: "Distinguish from AFML 2018"
+
+  - id: esl_book
+    title: "The Elements of Statistical Learning"
+    authors: ["Trevor Hastie", "Robert Tibshirani", "Jerome Friedman"]
+    year: 2009
+    type: book
+    quality: TEXTBOOK
+    doi: null
+    url: "https://hastie.su.domains/ElemStatLearn/"
+    topic: ["machine-learning"]
+    relevance: "Classical ML backbone"
+    notes: "2nd edition commonly cited"
+
+  - id: qrm_book
+    title: "Quantitative Risk Management: Concepts, Techniques and Tools"
+    authors: ["Alexander J. McNeil", "Rüdiger Frey", "Paul Embrechts"]
+    year: 2015
+    type: book
+    quality: MONOGRAPH
+    doi: null
+    url: null
+    topic: ["risk"]
+    relevance: "Risk measure estimation and dependence"
+    notes: "Edition varies"
+
+  - id: shreve_scf
+    title: "Stochastic Calculus for Finance I & II"
+    authors: ["Steven E. Shreve"]
+    year: 2004
+    type: book
+    quality: TEXTBOOK
+    doi: null
+    url: null
+    topic: ["mathematics", "derivatives"]
+    relevance: "Rigorous foundations"
+    notes: "Two volumes"
+
+  - id: duffie_dapt
+    title: "Dynamic Asset Pricing Theory"
+    authors: ["Darrell Duffie"]
+    year: 2001
+    type: book
+    quality: MONOGRAPH
+    doi: null
+    url: null
+    topic: ["asset-pricing"]
+    relevance: "Advanced pricing theory"
+    notes: "Edition varies"
+
+  - id: gs_quant_repo
+    title: "GS Quant"
+    authors: ["Goldman Sachs (open-source project)"]
+    year: null
+    type: repository
+    quality: OFFICIAL-DOCUMENTATION
+    doi: null
+    url: "https://github.com/goldmansachs/gs-quant"
+    topic: ["open-source", "architecture-reference"]
+    relevance: "Architectural reference for packaging/domain objects"
+    notes: "License Apache-2.0. Robber Baron NOT affiliated or endorsed. No proprietary material. Never say Goldman Sachs-grade."
+
+  - id: quantlib_project
+    title: "QuantLib"
+    authors: ["QuantLib developers"]
+    year: null
+    type: repository
+    quality: OFFICIAL-DOCUMENTATION
+    doi: null
+    url: "https://www.quantlib.org"
+    topic: ["open-source", "derivatives"]
+    relevance: "Pricing library reference"
+    notes: "License modified BSD / BSD-3-Clause; verify before vendoring"
+
+  - id: chen_guestrin_2016
+    title: "XGBoost: A Scalable Tree Boosting System"
+    authors: ["Tianqi Chen", "Carlos Guestrin"]
+    year: 2016
+    type: paper
+    quality: PEER-REVIEWED
+    doi: "10.1145/2939672.2939785"
+    url: null
+    topic: ["machine-learning"]
+    relevance: "Boosting systems paper"
+    notes: null
