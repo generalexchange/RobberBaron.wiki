@@ -68,12 +68,12 @@ flowchart TB
 - Options history without corporate-action-aware deliverables misstates risk.  
 - Futures history without roll metadata invents phantom trends.  
 
-Deep treatment of leakage: [point-in-time-data.md](02-floppydisk/point-in-time-data).
+Deep treatment of leakage: [point-in-time-data.md](point-in-time-data).
 
 ---
 
 ## 5. Related
 
-- [data-versioning.md](02-floppydisk/data-versioning)  
-- [data-quality.md](02-floppydisk/data-quality)  
-- [../03-market-data/](../03-market-data/)  
+- [data-versioning.md](data-versioning)  
+- [data-quality.md](data-quality)  
+- [../03-market-data/](03-market-data/)  

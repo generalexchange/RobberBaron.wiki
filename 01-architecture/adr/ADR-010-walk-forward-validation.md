@@ -32,6 +32,6 @@ Random train/test splits on time series leak the future. Single backtests overfi
 
 ## Related
 
-- [../computation-flow.md](../computation-flow.md)  
-- [ADR-008](01-architecture/adr/ADR-008-ml-as-forecast-not-trade-oracle)  
-- [ADR-009](01-architecture/adr/ADR-009-point-in-time-data)  
+- [../computation-flow.md](computation-flow)  
+- [ADR-008](ADR-008-ml-as-forecast-not-trade-oracle)  
+- [ADR-009](ADR-009-point-in-time-data)  

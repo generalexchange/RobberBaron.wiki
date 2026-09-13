@@ -80,7 +80,7 @@ Risk \(\Phi(\Pi)\). Euler contributions for homogeneous \(\Phi\): \(r_i=w_i\part
 ## How Robber Baron Might Use This (PLANNED)
 
 - Joint-path portfolio engine for multi-strategy research.  
-- Link [factor-risk.md](12-risk/factor-risk) and [../13-portfolio/](../13-portfolio/).  
+- Link [factor-risk.md](factor-risk) and [../13-portfolio/](13-portfolio/).  
 - Portfolio ES/drawdown as composition metrics.  
 - Keep RESEARCH / PLANNED boundaries clear.
 
@@ -90,8 +90,8 @@ Portfolio aggregation ≠ profitability.
 
 ## Related
 
-- [factor-risk.md](12-risk/factor-risk)  
-- [var.md](12-risk/var)  
-- [expected-shortfall.md](12-risk/expected-shortfall)  
-- [../13-portfolio/portfolio-construction.md](../13-portfolio/portfolio-construction.md)  
-- [risk-overview.md](12-risk/risk-overview)  
+- [factor-risk.md](factor-risk)  
+- [var.md](var)  
+- [expected-shortfall.md](expected-shortfall)  
+- [../13-portfolio/portfolio-construction.md](13-portfolio/portfolio-construction)  
+- [risk-overview.md](risk-overview)  

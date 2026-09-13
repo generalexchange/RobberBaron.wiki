@@ -6,7 +6,7 @@
 
 > **Status:** RESEARCH / PLANNED. No marketplace code, payments, or listings exist in this repository.  
 > **Brand:** Robber Baron  
-> **Companions:** [`../15-model-validation/verification.md`](../15-model-validation/verification.md), [`../18-compute-economics/`](../18-compute-economics/), [`../16-research/research-disclaimer.md`](../16-research/research-disclaimer.md)
+> **Companions:** [`../15-model-validation/verification.md`](15-model-validation/verification), [`../18-compute-economics/`](18-compute-economics/), [`../16-research/research-disclaimer.md`](16-research/research-disclaimer)
 
 ---
 
@@ -20,26 +20,26 @@ The marketplace concept is a **distribution and discovery layer** for research a
 
 | Document | Role |
 |----------|------|
-| [marketplace-concept.md](17-strategy-marketplace/marketplace-concept) | What the marketplace is / is not |
-| [model-registry.md](17-strategy-marketplace/model-registry) | Model catalog |
-| [strategy-registry.md](17-strategy-marketplace/strategy-registry) | Strategy catalog |
-| [verification.md](17-strategy-marketplace/verification) | Marketplace verification display |
-| [model-health.md](17-strategy-marketplace/model-health) | Health on listings |
-| [creator-economy.md](17-strategy-marketplace/creator-economy) | Creator incentives |
-| [licensing.md](17-strategy-marketplace/licensing) | License patterns |
-| [signal-consumption.md](17-strategy-marketplace/signal-consumption) | How signals are consumed |
-| [model-lifecycle.md](17-strategy-marketplace/model-lifecycle) | Model states over time |
-| [strategy-lifecycle.md](17-strategy-marketplace/strategy-lifecycle) | Strategy states over time |
-| [auditability.md](17-strategy-marketplace/auditability) | Audit trails |
-| [marketplace-economics.md](17-strategy-marketplace/marketplace-economics) | Fees, credits, value exchange |
+| [marketplace-concept.md](marketplace-concept) | What the marketplace is / is not |
+| [model-registry.md](model-registry) | Model catalog |
+| [strategy-registry.md](strategy-registry) | Strategy catalog |
+| [verification.md](verification) | Marketplace verification display |
+| [model-health.md](model-health) | Health on listings |
+| [creator-economy.md](creator-economy) | Creator incentives |
+| [licensing.md](licensing) | License patterns |
+| [signal-consumption.md](signal-consumption) | How signals are consumed |
+| [model-lifecycle.md](model-lifecycle) | Model states over time |
+| [strategy-lifecycle.md](strategy-lifecycle) | Strategy states over time |
+| [auditability.md](auditability) | Audit trails |
+| [marketplace-economics.md](marketplace-economics) | Fees, credits, value exchange |
 
 ---
 
 ## Related
 
-- [`../15-model-validation/`](../15-model-validation/)  
-- [`../18-compute-economics/usdc-settlement.md`](../18-compute-economics/usdc-settlement.md)  
-- [`../26-policies/what-robber-baron-should-not-become.md`](../26-policies/what-robber-baron-should-not-become.md)  
+- [`../15-model-validation/`](15-model-validation/)  
+- [`../18-compute-economics/usdc-settlement.md`](18-compute-economics/usdc-settlement)  
+- [`../26-policies/what-robber-baron-should-not-become.md`](26-policies/what-robber-baron-should-not-become)  
 
 ---
 

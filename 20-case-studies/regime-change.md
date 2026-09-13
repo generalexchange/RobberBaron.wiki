@@ -1,4 +1,4 @@
-# Case Study: Regime Change
+﻿# Case Study: Regime Change
 
 > **Status:** RESEARCH narrative  
 > **As of:** documentation pass 2026-09
@@ -50,4 +50,4 @@ Out-of-regime degradation must be reported. A single pooled Sharpe is not eviden
 
 ## CONCLUSION
 
-Regime change is a first-class threat to financial ML. Robber Baron validation should include cross-regime stress as default. See [`../07-financial-machine-learning/regime-detection.md`](../07-financial-machine-learning/regime-detection.md) and [`../05-time-series/regime-models.md`](../05-time-series/regime-models.md).
+Regime change is a first-class threat to financial ML. Robber Baron validation should include cross-regime stress as default. See [`../07-financial-machine-learning/regime-detection.md`](07-financial-machine-learning/regime-detection) and [`../05-time-series/regime-models.md`](05-time-series/regime-models).

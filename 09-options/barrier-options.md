@@ -55,6 +55,6 @@ Closed forms exist under GBM for some continuous barriers; generally use MC, PDE
 
 ## Related
 
-- [exotic-options.md](09-options/exotic-options)  
-- [monte-carlo-options.md](09-options/monte-carlo-options)  
-- [higher-order-greeks.md](09-options/higher-order-greeks)  
+- [exotic-options.md](exotic-options)  
+- [monte-carlo-options.md](monte-carlo-options)  
+- [higher-order-greeks.md](higher-order-greeks)  

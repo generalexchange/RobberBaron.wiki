@@ -1,4 +1,4 @@
-# Risk Literature
+﻿# Risk Literature
 
 > **Status:** RESEARCH survey  
 > **As of:** documentation pass 2026-09
@@ -37,5 +37,5 @@ Regulatory and practitioner stress-testing literature (various OFFICIAL-DOCUMENT
 
 ## Cross-links
 
-- [`../12-risk/`](../12-risk/)  
-- [`../20-case-studies/portfolio-risk.md`](../20-case-studies/portfolio-risk.md)  
+- [`../12-risk/`](12-risk/)  
+- [`../20-case-studies/portfolio-risk.md`](20-case-studies/portfolio-risk)  

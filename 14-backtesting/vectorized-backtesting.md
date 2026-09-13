@@ -2,7 +2,7 @@
 
 > **Status:** RESEARCH / PLANNED. Implementation status: **PLANNED**.  
 > **Brand:** Robber Baron  
-> **Companions:** [`event-driven-backtesting.md`](14-backtesting/event-driven-backtesting), [`lookahead-bias.md`](14-backtesting/lookahead-bias), [`execution-assumptions.md`](14-backtesting/execution-assumptions)
+> **Companions:** [`event-driven-backtesting.md`](event-driven-backtesting), [`lookahead-bias.md`](lookahead-bias), [`execution-assumptions.md`](execution-assumptions)
 
 ---
 
@@ -40,7 +40,7 @@ Use vectorized methods as a **microscope for hypotheses**, not as a courtroom fo
 
 - Using \(r_t\) with signal that embeds close\(_{t}\) information without lag  
 - Rescaling weights with full-sample volatility (look-ahead vol)  
-- Ranking with future delisting knowledge ([`survivorship-bias.md`](14-backtesting/survivorship-bias))  
+- Ranking with future delisting knowledge ([`survivorship-bias.md`](survivorship-bias))  
 - “Costs = 0” as default  
 
 ### Role in Robber Baron (PLANNED)
@@ -73,7 +73,7 @@ Vectorization is an implementation detail of computing \(\{r_{p,t}\}\); it does 
 
 ## Robber Baron use case (PLANNED)
 
-**Intent:** Provide a fast path for research notebooks with automated leakage linting (forbidden same-bar patterns). Final strategy cards still require cost stress and walk-forward. See [`../16-research/research-notebooks.md`](../16-research/research-notebooks.md).
+**Intent:** Provide a fast path for research notebooks with automated leakage linting (forbidden same-bar patterns). Final strategy cards still require cost stress and walk-forward. See [`../16-research/research-notebooks.md`](16-research/research-notebooks).
 
 **Implementation status:** **PLANNED**.
 
@@ -81,9 +81,9 @@ Vectorization is an implementation detail of computing \(\{r_{p,t}\}\); it does 
 
 ## Related pages
 
-- [`transaction-costs.md`](14-backtesting/transaction-costs)  
-- [`data-snooping.md`](14-backtesting/data-snooping)  
-- [`../07-financial-machine-learning/leakage.md`](../07-financial-machine-learning/leakage.md)  
+- [`transaction-costs.md`](transaction-costs)  
+- [`data-snooping.md`](data-snooping)  
+- [`../07-financial-machine-learning/leakage.md`](07-financial-machine-learning/leakage)  
 
 ---
 

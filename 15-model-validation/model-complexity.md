@@ -2,7 +2,7 @@
 
 > **Status:** RESEARCH / PLANNED. Implementation status: **PLANNED**.  
 > **Brand:** Robber Baron  
-> **Companions:** [`../14-backtesting/overfitting.md`](../14-backtesting/overfitting.md), [`model-comparison.md`](15-model-validation/model-comparison), [`../06-machine-learning/model-selection.md`](../06-machine-learning/model-selection.md)
+> **Companions:** [`../14-backtesting/overfitting.md`](14-backtesting/overfitting), [`model-comparison.md`](model-comparison), [`../06-machine-learning/model-selection.md`](06-machine-learning/model-selection)
 
 ---
 
@@ -26,7 +26,7 @@
 
 ### Occam pressure (intent)
 
-Prefer the simpler model when skill deltas are negligible under uncertainty. Document complexity taxes when scoring ([`strategy-score.md`](15-model-validation/strategy-score)).
+Prefer the simpler model when skill deltas are negligible under uncertainty. Document complexity taxes when scoring ([`strategy-score.md`](strategy-score)).
 
 > **RESEARCH NOTE**
 > Complexity is not evil; *unbudgeted* complexity is.
@@ -49,8 +49,8 @@ Generalization bounds schematically increase with capacity measures \(\mathfrak{
 
 ## Related pages
 
-- [`uncertainty.md`](15-model-validation/uncertainty)  
-- [`../07-financial-machine-learning/regularization.md`](../07-financial-machine-learning/regularization.md)  
+- [`uncertainty.md`](uncertainty)  
+- [`../07-financial-machine-learning/regularization.md`](07-financial-machine-learning/regularization)  
 
 ---
 

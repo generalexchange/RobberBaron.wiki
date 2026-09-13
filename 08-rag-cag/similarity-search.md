@@ -2,7 +2,7 @@
 
 > **Status:** RESEARCH / PLANNED. Implementation status: **PLANNED**.
 >
-> Brand: **Robber Baron**. Companions: [`vector-search.md`](08-rag-cag/vector-search), [`embeddings.md`](08-rag-cag/embeddings), [`../06-machine-learning/knn.md`](../06-machine-learning/knn.md), [`association-clustering.md`](08-rag-cag/association-clustering), [`../05-time-series/forecasting.md`](../05-time-series/forecasting.md), [`../07-financial-machine-learning/leakage.md`](../07-financial-machine-learning/leakage.md).
+> Brand: **Robber Baron**. Companions: [`vector-search.md`](vector-search), [`embeddings.md`](embeddings), [`../06-machine-learning/knn.md`](06-machine-learning/knn), [`association-clustering.md`](association-clustering), [`../05-time-series/forecasting.md`](05-time-series/forecasting), [`../07-financial-machine-learning/leakage.md`](07-financial-machine-learning/leakage).
 
 ---
 
@@ -83,8 +83,8 @@ with \(\mathrm{agg}\) empirical distribution or weighted kernel. Score with prop
 
 ## Related pages
 
-- [`anomaly-detection.md`](08-rag-cag/anomaly-detection)  
-- [`../07-financial-machine-learning/regime-detection.md`](../07-financial-machine-learning/regime-detection.md)  
+- [`anomaly-detection.md`](anomaly-detection)  
+- [`../07-financial-machine-learning/regime-detection.md`](07-financial-machine-learning/regime-detection)  
 
 ---
 

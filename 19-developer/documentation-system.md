@@ -70,7 +70,7 @@ Almost all engine behavior is **PLANNED** or **RESEARCH** as of 2026-09.
 
 ## Cross-linking
 
-Prefer relative links between docs. When mapping code ↔ docs, state clearly if **code paths do not exist yet** ([code-to-documentation-mapping.md](19-developer/code-to-documentation-mapping)).
+Prefer relative links between docs. When mapping code ↔ docs, state clearly if **code paths do not exist yet** ([code-to-documentation-mapping.md](code-to-documentation-mapping)).
 
 ---
 
@@ -82,8 +82,8 @@ Mermaid is preferred for flows. Diagrams describe **intent** unless labeled as r
 
 ## Related docs
 
-- [`../README.md`](https://github.com/generalexchange/RobberBaron/blob/main/README.md) — master index  
-- [implementation-map.md](19-developer/implementation-map)  
+- [`../README.md`](README) — master index  
+- [implementation-map.md](implementation-map)  
 
 ---
 

@@ -63,4 +63,4 @@ versus what was “paid for” via implied—again, an approximation under assum
 
 ## Related
 
-- [delta.md](09-options/delta) · [theta.md](09-options/theta) · [vega.md](09-options/vega)  
+- [delta.md](delta) · [theta.md](theta) · [vega.md](vega)  

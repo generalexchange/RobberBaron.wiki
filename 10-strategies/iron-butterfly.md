@@ -52,4 +52,4 @@ Density of \(\hat{F}\) near ATM vs wings; MC pin vs jump mixtures; compare condo
 
 ## Related
 
-- [iron-condor.md](10-strategies/iron-condor) · [butterfly.md](10-strategies/butterfly) · [straddle.md](10-strategies/straddle)  
+- [iron-condor.md](iron-condor) · [butterfly.md](butterfly) · [straddle.md](straddle)  

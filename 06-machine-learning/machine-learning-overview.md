@@ -2,7 +2,7 @@
 
 > **Status:** RESEARCH / PLANNED. No ML runtime in this repository.
 >
-> Brand: **Robber Baron**. Companions: [`supervised-learning.md`](06-machine-learning/supervised-learning), [`unsupervised-learning.md`](06-machine-learning/unsupervised-learning), [`model-selection.md`](06-machine-learning/model-selection), [`../07-financial-machine-learning/financial-ml-overview.md`](../07-financial-machine-learning/financial-ml-overview.md), [`../00-overview/philosophy.md`](../00-overview/philosophy.md).
+> Brand: **Robber Baron**. Companions: [`supervised-learning.md`](supervised-learning), [`unsupervised-learning.md`](unsupervised-learning), [`model-selection.md`](model-selection), [`../07-financial-machine-learning/financial-ml-overview.md`](07-financial-machine-learning/financial-ml-overview), [`../00-overview/philosophy.md`](00-overview/philosophy).
 
 ---
 
@@ -34,7 +34,7 @@ Robber Baron’s overview stance:
 
 - **Tabular:** trees/linear often strong; deep nets not automatic winners  
 - **Sequence:** ARIMA/GARCH/state-space vs RNNs/transformers/foundation models  
-- **Text/context:** embeddings + RAG/CAG ([`../08-rag-cag/README.md`](../08-rag-cag/README.md))—assistive, not numeric oracles  
+- **Text/context:** embeddings + RAG/CAG ([`../08-rag-cag/README.md`](08-rag-cag/README))—assistive, not numeric oracles  
 
 ### Experiment skeleton (PLANNED)
 
@@ -58,7 +58,7 @@ Generalization theory (VC, Rademacher, PAC-Bayes—name-level) motivates capacit
 
 ### Forecast framing
 
-Prefer learning \(P_\theta(Y\mid X)\) or quantiles rather than only \(\arg\max\) class labels when outputs feed Monte Carlo ([ADR-008](../01-architecture/adr/ADR-008-ml-as-forecast-not-trade-oracle.md)).
+Prefer learning \(P_\theta(Y\mid X)\) or quantiles rather than only \(\arg\max\) class labels when outputs feed Monte Carlo ([ADR-008](01-architecture/adr/ADR-008-ml-as-forecast-not-trade-oracle)).
 
 ---
 
@@ -88,9 +88,9 @@ Prefer learning \(P_\theta(Y\mid X)\) or quantiles rather than only \(\arg\max\)
 
 ## Related pages
 
-- [`ensembles.md`](06-machine-learning/ensembles)  
-- [`../05-time-series/forecasting.md`](../05-time-series/forecasting.md)  
-- [`../07-financial-machine-learning/overfitting.md`](../07-financial-machine-learning/overfitting.md)  
+- [`ensembles.md`](ensembles)  
+- [`../05-time-series/forecasting.md`](05-time-series/forecasting)  
+- [`../07-financial-machine-learning/overfitting.md`](07-financial-machine-learning/overfitting)  
 
 ---
 

@@ -2,7 +2,7 @@
 
 > **Status:** RESEARCH / PLANNED. Implementation status: **PLANNED**.  
 > **Brand:** Robber Baron  
-> **Companions:** [`verification.md`](15-model-validation/verification), [`quantitative-research-checklist.md`](15-model-validation/quantitative-research-checklist), [`numerical-accuracy.md`](15-model-validation/numerical-accuracy)
+> **Companions:** [`verification.md`](verification), [`quantitative-research-checklist.md`](quantitative-research-checklist), [`numerical-accuracy.md`](numerical-accuracy)
 
 ---
 
@@ -54,7 +54,7 @@
 ### Continuous tests (any tier)
 
 - Data revision mismatch detection  
-- Dependency vulnerability / secret scans (see [`../26-policies/security-and-secrets.md`](../26-policies/security-and-secrets.md))  
+- Dependency vulnerability / secret scans (see [`../26-policies/security-and-secrets.md`](26-policies/security-and-secrets))  
 - Numeric invariant checks  
 
 ---
@@ -75,8 +75,8 @@ Each test is a predicate \(g_j(E)\in\{0,1\}\) (or graded score later). Tier poli
 
 ## Related pages
 
-- [`research-integrity.md`](15-model-validation/research-integrity)  
-- [`../16-research/experiment-registry.md`](../16-research/experiment-registry.md)  
+- [`research-integrity.md`](research-integrity)  
+- [`../16-research/experiment-registry.md`](16-research/experiment-registry)  
 
 ---
 

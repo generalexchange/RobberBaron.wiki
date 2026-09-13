@@ -104,7 +104,7 @@ with correlation \(\rho\). Popular for smile parameterization in rates/FX; used 
 
 ### Dupire local volatility
 
-Under diffusion assumptions, \(\sigma_{\mathrm{loc}}(K,T)\) is identified from the continuum of European calls (see [volatility-surface.md](09-options/volatility-surface)).
+Under diffusion assumptions, \(\sigma_{\mathrm{loc}}(K,T)\) is identified from the continuum of European calls (see [volatility-surface.md](volatility-surface)).
 
 ### Forward variance
 
@@ -117,7 +117,7 @@ Variance swap / log-contract ideas link fair variance to an integral of OTM opti
 
 ## Related
 
-- [implied-volatility.md](09-options/implied-volatility)  
-- [calibration.md](09-options/calibration)  
-- [jump-risk.md](09-options/jump-risk)  
-- [../11-monte-carlo/geometric-brownian-motion.md](../11-monte-carlo/geometric-brownian-motion.md)  
+- [implied-volatility.md](implied-volatility)  
+- [calibration.md](calibration)  
+- [jump-risk.md](jump-risk)  
+- [../11-monte-carlo/geometric-brownian-motion.md](11-monte-carlo/geometric-brownian-motion)  

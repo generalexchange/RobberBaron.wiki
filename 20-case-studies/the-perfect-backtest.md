@@ -1,4 +1,4 @@
-# Case Study: The Perfect Backtest
+﻿# Case Study: The Perfect Backtest
 
 > **Status:** RESEARCH narrative  
 > **As of:** documentation pass 2026-09  
@@ -85,4 +85,4 @@ A strategy with strong in-sample PnL after “careful” coding is ready for cap
 
 ## CONCLUSION
 
-Robber Baron must treat the “perfect backtest” as a **bug class**, not a goal. Validation tooling (PLANNED) should make leakage and fantasy fills harder to ship than to catch. See also [`../07-financial-machine-learning/leakage.md`](../07-financial-machine-learning/leakage.md) and [`../14-backtesting/`](../14-backtesting/).
+Robber Baron must treat the “perfect backtest” as a **bug class**, not a goal. Validation tooling (PLANNED) should make leakage and fantasy fills harder to ship than to catch. See also [`../07-financial-machine-learning/leakage.md`](07-financial-machine-learning/leakage) and [`../14-backtesting/`](14-backtesting/).

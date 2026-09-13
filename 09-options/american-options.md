@@ -53,6 +53,6 @@ V_t = \operatorname*{ess\,sup}_{\tau\in\mathcal{T}_{[t,T]}}
 
 ## Related
 
-- [early-exercise.md](09-options/early-exercise)  
-- [european-options.md](09-options/european-options)  
-- [binomial-trees.md](09-options/binomial-trees)  
+- [early-exercise.md](early-exercise)  
+- [european-options.md](european-options)  
+- [binomial-trees.md](binomial-trees)  

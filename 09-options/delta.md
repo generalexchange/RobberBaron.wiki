@@ -58,4 +58,4 @@ Dual delta / strike derivatives appear in density extraction: \(\partial C/\part
 
 ## Related
 
-- [gamma.md](09-options/gamma) · [greeks.md](09-options/greeks) · [black-scholes.md](09-options/black-scholes)  
+- [gamma.md](gamma) · [greeks.md](greeks) · [black-scholes.md](black-scholes)  

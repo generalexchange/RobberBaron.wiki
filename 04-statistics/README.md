@@ -4,7 +4,7 @@
 >
 > Brand: **Robber Baron**. Upstream: Floppydisk market state. Downstream: forecasts, Monte Carlo, strategy, risk.
 >
-> Companions: [`../00-overview/philosophy.md`](../00-overview/philosophy.md), [`../00-overview/research-methodology.md`](../00-overview/research-methodology.md), [`../05-time-series/README.md`](../05-time-series/README.md), [`../06-machine-learning/README.md`](../06-machine-learning/README.md).
+> Companions: [`../00-overview/philosophy.md`](00-overview/philosophy), [`../00-overview/research-methodology.md`](00-overview/research-methodology), [`../05-time-series/README.md`](05-time-series/README), [`../06-machine-learning/README.md`](06-machine-learning/README).
 
 ---
 
@@ -43,19 +43,19 @@ Status badges on every page: **PLANNED** (software), **RESEARCH** (knowledge bin
 
 | Document | Focus |
 |----------|-------|
-| [descriptive-statistics.md](04-statistics/descriptive-statistics) | Location, scale, shape, empirical summaries |
-| [probability.md](04-statistics/probability) | Sample spaces, measures, random variables |
-| [distributions.md](04-statistics/distributions) | Families used in finance and their misuse |
-| [conditional-probability.md](04-statistics/conditional-probability) | Conditioning, Bayes’ rule as bookkeeping |
-| [bayesian-statistics.md](04-statistics/bayesian-statistics) | Priors, posteriors, predictive distributions |
-| [hypothesis-testing.md](04-statistics/hypothesis-testing) | Tests as decision procedures under error rates |
-| [confidence-intervals.md](04-statistics/confidence-intervals) | Interval estimation and misinterpretation |
-| [correlation.md](04-statistics/correlation) | Dependence summaries and pitfalls |
-| [covariance.md](04-statistics/covariance) | Second moments, portfolios, instability |
-| [regression.md](04-statistics/regression) | Linear models as conditional expectation engines |
-| [robust-statistics.md](04-statistics/robust-statistics) | Outliers, heavy tails, breakdown |
-| [resampling.md](04-statistics/resampling) | Permutation and related resampling ideas |
-| [bootstrap.md](04-statistics/bootstrap) | Bootstrap uncertainty—with serial dependence caveats |
+| [descriptive-statistics.md](descriptive-statistics) | Location, scale, shape, empirical summaries |
+| [probability.md](probability) | Sample spaces, measures, random variables |
+| [distributions.md](distributions) | Families used in finance and their misuse |
+| [conditional-probability.md](conditional-probability) | Conditioning, Bayes’ rule as bookkeeping |
+| [bayesian-statistics.md](bayesian-statistics) | Priors, posteriors, predictive distributions |
+| [hypothesis-testing.md](hypothesis-testing) | Tests as decision procedures under error rates |
+| [confidence-intervals.md](confidence-intervals) | Interval estimation and misinterpretation |
+| [correlation.md](correlation) | Dependence summaries and pitfalls |
+| [covariance.md](covariance) | Second moments, portfolios, instability |
+| [regression.md](regression) | Linear models as conditional expectation engines |
+| [robust-statistics.md](robust-statistics) | Outliers, heavy tails, breakdown |
+| [resampling.md](resampling) | Permutation and related resampling ideas |
+| [bootstrap.md](bootstrap) | Bootstrap uncertainty—with serial dependence caveats |
 
 ---
 
@@ -77,10 +77,10 @@ Statistics does not end at “mean and std.” It ends when uncertainty is carri
 
 ## Cross-domain links
 
-- Time dependence and forecasting: [`../05-time-series/README.md`](../05-time-series/README.md)  
-- Learning algorithms that *use* these ideas: [`../06-machine-learning/README.md`](../06-machine-learning/README.md)  
-- Finance-specific validation hazards: [`../07-financial-machine-learning/README.md`](../07-financial-machine-learning/README.md)  
-- Walk-forward ADR: [`../01-architecture/adr/ADR-010-walk-forward-validation.md`](../01-architecture/adr/ADR-010-walk-forward-validation.md)  
+- Time dependence and forecasting: [`../05-time-series/README.md`](05-time-series/README)  
+- Learning algorithms that *use* these ideas: [`../06-machine-learning/README.md`](06-machine-learning/README)  
+- Finance-specific validation hazards: [`../07-financial-machine-learning/README.md`](07-financial-machine-learning/README)  
+- Walk-forward ADR: [`../01-architecture/adr/ADR-010-walk-forward-validation.md`](01-architecture/adr/ADR-010-walk-forward-validation)  
 
 ---
 

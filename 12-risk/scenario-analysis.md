@@ -75,7 +75,7 @@ Probabilistic scenario mixtures \(\sum_j p_j L^{(j)}\) become discrete risk meas
 
 - Scenario packs attached to strategy evaluation reports.  
 - Reverse-stress search as research tooling.  
-- Cross-link [stress-testing.md](12-risk/stress-testing) and [sensitivity-analysis.md](12-risk/sensitivity-analysis).  
+- Cross-link [stress-testing.md](stress-testing) and [sensitivity-analysis.md](sensitivity-analysis).  
 - Keep PLANNED: no live trading directives from scenario tables.
 
 Scenario literacy ≠ profitability.
@@ -84,8 +84,8 @@ Scenario literacy ≠ profitability.
 
 ## Related
 
-- [stress-testing.md](12-risk/stress-testing)  
-- [sensitivity-analysis.md](12-risk/sensitivity-analysis)  
-- [factor-risk.md](12-risk/factor-risk)  
-- [../11-monte-carlo/monte-carlo-overview.md](../11-monte-carlo/monte-carlo-overview.md)  
-- [risk-overview.md](12-risk/risk-overview)  
+- [stress-testing.md](stress-testing)  
+- [sensitivity-analysis.md](sensitivity-analysis)  
+- [factor-risk.md](factor-risk)  
+- [../11-monte-carlo/monte-carlo-overview.md](11-monte-carlo/monte-carlo-overview)  
+- [risk-overview.md](risk-overview)  

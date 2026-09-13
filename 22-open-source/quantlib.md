@@ -67,7 +67,7 @@ It is the standing answer to “should we write our own date library for bonds/o
 | Attribution | Retain copyright notices |
 | Not legal advice | Counsel when productizing |
 
-Anchored also in [license-analysis.md](22-open-source/license-analysis) and [comparison-matrix.md](22-open-source/comparison-matrix).
+Anchored also in [license-analysis.md](license-analysis) and [comparison-matrix.md](comparison-matrix).
 
 ---
 
@@ -123,7 +123,7 @@ Use QuantLib calendars/day counts for schedule generation; price a European opti
 
 **High selective.** Essential reference dependency candidate for derivatives correctness; not the whole of Robber Baron.
 
-Related: [`../09-options/`](../09-options/), [`../11-monte-carlo/`](../11-monte-carlo/), [gs-quant-case-study.md](22-open-source/gs-quant-case-study), ADR-002 / ADR-007.
+Related: [`../09-options/`](09-options/), [`../11-monte-carlo/`](11-monte-carlo/), [gs-quant-case-study.md](gs-quant-case-study), ADR-002 / ADR-007.
 
 ---
 

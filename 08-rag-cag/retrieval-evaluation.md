@@ -2,7 +2,7 @@
 
 > **Status:** RESEARCH / PLANNED. Implementation status: **PLANNED**.
 >
-> Brand: **Robber Baron**. Companions: [`rag.md`](08-rag-cag/rag), [`vector-search.md`](08-rag-cag/vector-search), [`llm-role.md`](08-rag-cag/llm-role), [`../07-financial-machine-learning/walk-forward-validation.md`](../07-financial-machine-learning/walk-forward-validation.md).
+> Brand: **Robber Baron**. Companions: [`rag.md`](rag), [`vector-search.md`](vector-search), [`llm-role.md`](llm-role), [`../07-financial-machine-learning/walk-forward-validation.md`](07-financial-machine-learning/walk-forward-validation).
 
 ---
 
@@ -49,8 +49,8 @@ Binary relevance \(r_{q,d}\in\{0,1\}\); ranked list metrics standard IR. Faithfu
 
 ## Related pages
 
-- [`document-processing.md`](08-rag-cag/document-processing)  
-- [`financial-context.md`](08-rag-cag/financial-context)  
+- [`document-processing.md`](document-processing)  
+- [`financial-context.md`](financial-context)  
 
 ---
 

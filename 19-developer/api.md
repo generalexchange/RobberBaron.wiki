@@ -71,16 +71,16 @@ Path names are **placeholders**. Final routing may differ; what must not differ 
 
 ## Compatibility with GS Quant study
 
-Studying GS Quant’s open-source surface is useful for **packaging and domain modeling ideas**. It is not a license to clone proprietary Marquee APIs or claim affiliation. See [`../22-open-source/gs-quant.md`](../22-open-source/gs-quant.md).
+Studying GS Quant’s open-source surface is useful for **packaging and domain modeling ideas**. It is not a license to clone proprietary Marquee APIs or claim affiliation. See [`../22-open-source/gs-quant.md`](22-open-source/gs-quant).
 
 ---
 
 ## Related docs
 
-- [sdk.md](19-developer/sdk) — planned clients  
-- [configuration.md](19-developer/configuration)  
-- [security.md](19-developer/security)  
-- [`../01-architecture/service-boundaries.md`](../01-architecture/service-boundaries.md)  
+- [sdk.md](sdk) — planned clients  
+- [configuration.md](configuration)  
+- [security.md](security)  
+- [`../01-architecture/service-boundaries.md`](01-architecture/service-boundaries)  
 
 ---
 

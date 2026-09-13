@@ -75,6 +75,6 @@ If a label uses returns from `t` to `t+h`, features at `t` must not include info
 
 ## 5. Related
 
-- [tick-data.md](03-market-data/tick-data)  
-- [equities.md](03-market-data/equities)  
-- [../02-floppydisk/canonical-market-state.md](../02-floppydisk/canonical-market-state.md)  
+- [tick-data.md](tick-data)  
+- [equities.md](equities)  
+- [../02-floppydisk/canonical-market-state.md](02-floppydisk/canonical-market-state)  

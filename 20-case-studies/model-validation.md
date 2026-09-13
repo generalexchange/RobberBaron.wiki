@@ -1,4 +1,4 @@
-# Case Study: Model Validation
+﻿# Case Study: Model Validation
 
 > **Status:** RESEARCH narrative  
 > **As of:** documentation pass 2026-09
@@ -53,4 +53,4 @@ A validated result must be reproducible from config + data as-of + code hash. If
 
 ## CONCLUSION
 
-Model validation is a product feature of Robber Baron, not an academic afterthought. See [`../15-model-validation/`](../15-model-validation/) and [`../07-financial-machine-learning/walk-forward-validation.md`](../07-financial-machine-learning/walk-forward-validation.md).
+Model validation is a product feature of Robber Baron, not an academic afterthought. See [`../15-model-validation/`](15-model-validation/) and [`../07-financial-machine-learning/walk-forward-validation.md`](07-financial-machine-learning/walk-forward-validation).

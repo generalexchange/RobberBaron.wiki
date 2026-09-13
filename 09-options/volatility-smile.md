@@ -7,7 +7,7 @@
 
 ## Simple View
 
-The **volatility smile** is the pattern that IV is often **higher for low and high strikes** than for near-ATM strikes (a U-shape), especially in FX and some equities. Equity index markets often show a strong **skew** (downside puts richer) rather than a symmetric smile—see [volatility-skew.md](09-options/volatility-skew).
+The **volatility smile** is the pattern that IV is often **higher for low and high strikes** than for near-ATM strikes (a U-shape), especially in FX and some equities. Equity index markets often show a strong **skew** (downside puts richer) rather than a symmetric smile—see [volatility-skew.md](volatility-skew).
 
 Black–Scholes assumes flat vol; the smile is empirical evidence that the world is not BS.
 
@@ -63,7 +63,7 @@ Calibration seeks parameters \(\theta\) minimizing a weighted distance:
 \theta^\star \in \arg\min_\theta \sum_i \omega_i\big(\sigma_{\mathrm{imp}}^{\mathrm{model}}(K_i;\theta)-\sigma_{\mathrm{imp}}^{\mathrm{mkt}}(K_i)\big)^2
 \]
 
-(or price-space analogues). See [calibration.md](09-options/calibration).
+(or price-space analogues). See [calibration.md](calibration).
 
 ### Wing asymptotics (Gatheral / Lee, sketch)
 
@@ -76,6 +76,6 @@ Lee’s moment formula links wing slopes of IV to the tails of the risk-neutral 
 
 ## Related
 
-- [volatility-skew.md](09-options/volatility-skew)  
-- [fat-tails.md](09-options/fat-tails)  
-- [volatility.md](09-options/volatility)  
+- [volatility-skew.md](volatility-skew)  
+- [fat-tails.md](fat-tails)  
+- [volatility.md](volatility)  

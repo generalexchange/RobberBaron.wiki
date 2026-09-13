@@ -2,7 +2,7 @@
 
 > **Status:** RESEARCH / PLANNED. Implementation status: **PLANNED**.  
 > **Brand:** Robber Baron  
-> **Companions:** [`README.md`](14-backtesting/README), [`failure-modes.md`](14-backtesting/failure-modes), [`../00-overview/philosophy.md`](../00-overview/philosophy.md), [`../15-model-validation/economic-validation.md`](../15-model-validation/economic-validation.md)
+> **Companions:** [`README.md`](README), [`failure-modes.md`](failure-modes), [`../00-overview/philosophy.md`](00-overview/philosophy), [`../15-model-validation/economic-validation.md`](15-model-validation/economic-validation)
 
 ---
 
@@ -18,7 +18,7 @@ It is not:
 - Permission to skip costs, liquidity, or point-in-time data
 
 > **IMPORTANT**
-> In Robber Baron, backtests feed **research results**. They do not mint profitability certificates. See [`../15-model-validation/verification.md`](../15-model-validation/verification.md).
+> In Robber Baron, backtests feed **research results**. They do not mint profitability certificates. See [`../15-model-validation/verification.md`](15-model-validation/verification).
 
 Think of a backtest as a **laboratory experiment on historical tape**, not as a time machine with perfect foresight.
 
@@ -30,17 +30,17 @@ Think of a backtest as a **laboratory experiment on historical tape**, not as a 
 
 | Layer | Question | Related |
 |-------|----------|---------|
-| Signals / forecasts | What did the model claim at \(t\)? | [`../06-machine-learning/`](../06-machine-learning/) |
-| Strategy mapping | How did forecasts become holdings? | [`../10-strategies/`](../10-strategies/) |
-| Execution | When and at what price did fills occur? | [`execution-model.md`](14-backtesting/execution-model) |
-| Costs | What frictions were charged? | [`transaction-costs.md`](14-backtesting/transaction-costs) |
-| Risk | What pathwise risk accrued? | [`../12-risk/`](../12-risk/) |
-| Validation | Did the protocol survive integrity checks? | [`../15-model-validation/`](../15-model-validation/) |
+| Signals / forecasts | What did the model claim at \(t\)? | [`../06-machine-learning/`](06-machine-learning/) |
+| Strategy mapping | How did forecasts become holdings? | [`../10-strategies/`](10-strategies/) |
+| Execution | When and at what price did fills occur? | [`execution-model.md`](execution-model) |
+| Costs | What frictions were charged? | [`transaction-costs.md`](transaction-costs) |
+| Risk | What pathwise risk accrued? | [`../12-risk/`](12-risk/) |
+| Validation | Did the protocol survive integrity checks? | [`../15-model-validation/`](15-model-validation/) |
 
 ### Two families of engines
 
-1. **Event-driven** — advance a clock; process events (bars, ticks, corporate actions, orders). Higher fidelity; higher cost. See [`event-driven-backtesting.md`](14-backtesting/event-driven-backtesting).  
-2. **Vectorized** — apply holdings and returns as arrays. Fast screening; easier to lie about latency. See [`vectorized-backtesting.md`](14-backtesting/vectorized-backtesting).
+1. **Event-driven** — advance a clock; process events (bars, ticks, corporate actions, orders). Higher fidelity; higher cost. See [`event-driven-backtesting.md`](event-driven-backtesting).  
+2. **Vectorized** — apply holdings and returns as arrays. Fast screening; easier to lie about latency. See [`vectorized-backtesting.md`](vectorized-backtesting).
 
 > **WARNING**
 > Vectorized convenience is not an excuse to skip fill timing. If you mark-to-market at the same bar you “decide,” you may have smuggled lookahead.
@@ -88,7 +88,7 @@ A backtest estimates functionals of \(\{W_t\}\) (or of P&L / drawdown processes)
 
 ### Protocol identity
 
-Two runs with different \(\mathcal{A}\) are not comparable without a bridge study. Robber Baron’s planned experiment registry will hash protocol configs so “same strategy, different costs” cannot be silently conflated. See [`../16-research/experiment-registry.md`](../16-research/experiment-registry.md).
+Two runs with different \(\mathcal{A}\) are not comparable without a bridge study. Robber Baron’s planned experiment registry will hash protocol configs so “same strategy, different costs” cannot be silently conflated. See [`../16-research/experiment-registry.md`](16-research/experiment-registry).
 
 ---
 
@@ -102,11 +102,11 @@ Two runs with different \(\mathcal{A}\) are not comparable without a bridge stud
 
 ## Related pages
 
-- [`event-driven-backtesting.md`](14-backtesting/event-driven-backtesting)  
-- [`vectorized-backtesting.md`](14-backtesting/vectorized-backtesting)  
-- [`failure-modes.md`](14-backtesting/failure-modes)  
-- [`../15-model-validation/validation-framework.md`](../15-model-validation/validation-framework.md)  
-- [`../02-floppydisk/point-in-time-data.md`](../02-floppydisk/point-in-time-data.md)  
+- [`event-driven-backtesting.md`](event-driven-backtesting)  
+- [`vectorized-backtesting.md`](vectorized-backtesting)  
+- [`failure-modes.md`](failure-modes)  
+- [`../15-model-validation/validation-framework.md`](15-model-validation/validation-framework)  
+- [`../02-floppydisk/point-in-time-data.md`](02-floppydisk/point-in-time-data)  
 
 ---
 

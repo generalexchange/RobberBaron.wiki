@@ -82,9 +82,9 @@ Until those fields exist, prefer silence over invented speedups.
 
 ## Related docs
 
-- [rust.md](19-developer/rust), [python.md](19-developer/python)  
-- [`../11-monte-carlo/monte-carlo-performance.md`](../11-monte-carlo/monte-carlo-performance.md)  
-- [`../18-compute-economics/`](../18-compute-economics/)  
+- [rust.md](rust), [python.md](python)  
+- [`../11-monte-carlo/monte-carlo-performance.md`](11-monte-carlo/monte-carlo-performance)  
+- [`../18-compute-economics/`](18-compute-economics/)  
 
 ---
 

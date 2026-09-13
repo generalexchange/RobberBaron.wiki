@@ -83,7 +83,7 @@ Risk premia, jumps, and discrete hedging effects wedge them apart. Robber Baronâ
 
 ## Related
 
-- [volatility-surface.md](09-options/volatility-surface)  
-- [volatility-smile.md](09-options/volatility-smile)  
-- [black-scholes.md](09-options/black-scholes)  
-- [volatility.md](09-options/volatility)  
+- [volatility-surface.md](volatility-surface)  
+- [volatility-smile.md](volatility-smile)  
+- [black-scholes.md](black-scholes)  
+- [volatility.md](volatility)  

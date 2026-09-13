@@ -93,7 +93,7 @@ with terminal \(V(T,S)=g(S)\).
 
 ## Related
 
-- [implied-volatility.md](09-options/implied-volatility)  
-- [binomial-trees.md](09-options/binomial-trees)  
-- [greeks.md](09-options/greeks)  
-- [risk-neutral-vs-real-world.md](09-options/risk-neutral-vs-real-world)  
+- [implied-volatility.md](implied-volatility)  
+- [binomial-trees.md](binomial-trees)  
+- [greeks.md](greeks)  
+- [risk-neutral-vs-real-world.md](risk-neutral-vs-real-world)  

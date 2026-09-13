@@ -2,7 +2,7 @@
 
 > **Status:** RESEARCH / PLANNED leakage tests. Implementation status: **PLANNED**.
 >
-> Brand: **Robber Baron**. Companions: [`features.md`](07-financial-machine-learning/features), [`labels.md`](07-financial-machine-learning/labels), [`purged-cv.md`](07-financial-machine-learning/purged-cv), [`../02-floppydisk/point-in-time-data.md`](../02-floppydisk/point-in-time-data.md), [`../04-statistics/conditional-probability.md`](../04-statistics/conditional-probability.md).
+> Brand: **Robber Baron**. Companions: [`features.md`](features), [`labels.md`](labels), [`purged-cv.md`](purged-cv), [`../02-floppydisk/point-in-time-data.md`](02-floppydisk/point-in-time-data), [`../04-statistics/conditional-probability.md`](04-statistics/conditional-probability).
 
 ---
 
@@ -60,9 +60,9 @@ Legal predictor: \(f_t\) must be \(\mathcal{F}_t\)-measurable for filtration of 
 
 ## Related pages
 
-- [`embargo.md`](07-financial-machine-learning/embargo)  
-- [`overfitting.md`](07-financial-machine-learning/overfitting)  
-- [`../05-time-series/kalman-filter.md`](../05-time-series/kalman-filter.md) (smoother leakage)  
+- [`embargo.md`](embargo)  
+- [`overfitting.md`](overfitting)  
+- [`../05-time-series/kalman-filter.md`](05-time-series/kalman-filter) (smoother leakage)  
 
 ---
 

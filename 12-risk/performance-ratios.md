@@ -62,7 +62,7 @@ Sharpe (one form):
 
 Estimated \(\widehat{\mathrm{SR}}\) is noisy; significance tests exist (Lo, etc.) under assumptions easily broken by serial correlation and selection bias.
 
-Multiple testing across strategies inflates the maximum observed Sharpe—see [../14-backtesting/data-snooping.md](../14-backtesting/data-snooping.md).
+Multiple testing across strategies inflates the maximum observed Sharpe—see [../14-backtesting/data-snooping.md](14-backtesting/data-snooping).
 
 ---
 
@@ -91,8 +91,8 @@ A ratio ≠ profitability.
 
 ## Related
 
-- [drawdown.md](12-risk/drawdown)  
-- [expected-shortfall.md](12-risk/expected-shortfall)  
-- [kelly.md](12-risk/kelly)  
-- [../14-backtesting/overfitting.md](../14-backtesting/overfitting.md)  
-- [risk-overview.md](12-risk/risk-overview)  
+- [drawdown.md](drawdown)  
+- [expected-shortfall.md](expected-shortfall)  
+- [kelly.md](kelly)  
+- [../14-backtesting/overfitting.md](14-backtesting/overfitting)  
+- [risk-overview.md](risk-overview)  

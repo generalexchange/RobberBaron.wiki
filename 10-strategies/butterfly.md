@@ -54,4 +54,4 @@ Score under concentrated \(\hat{F}\) vs diffuse \(\hat{F}\); include discrete se
 
 ## Related
 
-- [iron-butterfly.md](10-strategies/iron-butterfly) · [vertical-spreads.md](10-strategies/vertical-spreads)  
+- [iron-butterfly.md](iron-butterfly) · [vertical-spreads.md](vertical-spreads)  

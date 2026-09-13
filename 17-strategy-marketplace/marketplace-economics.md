@@ -2,7 +2,7 @@
 
 > **Status:** RESEARCH / PLANNED. Implementation status: **PLANNED**.  
 > **Brand:** Robber Baron  
-> **Companions:** [`creator-economy.md`](17-strategy-marketplace/creator-economy), [`../18-compute-economics/`](../18-compute-economics/), [`licensing.md`](17-strategy-marketplace/licensing)
+> **Companions:** [`creator-economy.md`](creator-economy), [`../18-compute-economics/`](18-compute-economics/), [`licensing.md`](licensing)
 
 ---
 
@@ -25,7 +25,7 @@ Marketplace economics covers how value moves among creators, consumers, and the 
 | Compute credits | Bundled research jobs |
 | Platform fee | Facilitation (**TBD**) |
 
-Settlement may eventually involve USDC rails as a **settlement layer**—not as the numerical engine. See [`../18-compute-economics/usdc-settlement.md`](../18-compute-economics/usdc-settlement.md).
+Settlement may eventually involve USDC rails as a **settlement layer**—not as the numerical engine. See [`../18-compute-economics/usdc-settlement.md`](18-compute-economics/usdc-settlement).
 
 ### Non-goals
 
@@ -36,14 +36,14 @@ Settlement may eventually involve USDC rails as a **settlement layer**—not as 
 
 ## Mathematical View
 
-Let price schedule \(\pi\) map SKUs to invoices. Platform designs \(\pi\) subject to incentive constraints in [`creator-economy.md`](17-strategy-marketplace/creator-economy). Economic viability ≠ statistical validation.
+Let price schedule \(\pi\) map SKUs to invoices. Platform designs \(\pi\) subject to incentive constraints in [`creator-economy.md`](creator-economy). Economic viability ≠ statistical validation.
 
 ---
 
 ## Related pages
 
-- [`../18-compute-economics/usage-credits.md`](../18-compute-economics/usage-credits.md)  
-- [`verification.md`](17-strategy-marketplace/verification)  
+- [`../18-compute-economics/usage-credits.md`](18-compute-economics/usage-credits)  
+- [`verification.md`](verification)  
 
 ---
 

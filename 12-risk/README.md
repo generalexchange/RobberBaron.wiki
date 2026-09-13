@@ -20,31 +20,31 @@ Risk converts path clouds into **decision-relevant summaries**: tails, drawdowns
 
 | Document | Role |
 |----------|------|
-| [risk-overview.md](12-risk/risk-overview) | Risk philosophy in Robber Baron |
-| [var.md](12-risk/var) | Value-at-Risk |
-| [cvar.md](12-risk/cvar) | Conditional VaR |
-| [expected-shortfall.md](12-risk/expected-shortfall) | Expected shortfall |
-| [stress-testing.md](12-risk/stress-testing) | Stress tests |
-| [scenario-analysis.md](12-risk/scenario-analysis) | Named scenarios |
-| [sensitivity-analysis.md](12-risk/sensitivity-analysis) | Local sensitivities |
-| [drawdown.md](12-risk/drawdown) | Drawdown paths |
-| [tail-risk.md](12-risk/tail-risk) | Tail focus |
-| [factor-risk.md](12-risk/factor-risk) | Factor lenses |
-| [beta.md](12-risk/beta) | Beta methods (PLANNED) |
-| [portfolio-risk.md](12-risk/portfolio-risk) | Portfolio aggregation |
-| [options-risk.md](12-risk/options-risk) | Options-specific risk |
-| [liquidity-risk.md](12-risk/liquidity-risk) | Liquidity |
-| [model-risk.md](12-risk/model-risk) | Model risk |
-| [performance-ratios.md](12-risk/performance-ratios) | Sharpe/Sortino/Calmar weaknesses |
-| [kelly.md](12-risk/kelly) | Kelly + estimation error danger |
+| [risk-overview.md](risk-overview) | Risk philosophy in Robber Baron |
+| [var.md](var) | Value-at-Risk |
+| [cvar.md](cvar) | Conditional VaR |
+| [expected-shortfall.md](expected-shortfall) | Expected shortfall |
+| [stress-testing.md](stress-testing) | Stress tests |
+| [scenario-analysis.md](scenario-analysis) | Named scenarios |
+| [sensitivity-analysis.md](sensitivity-analysis) | Local sensitivities |
+| [drawdown.md](drawdown) | Drawdown paths |
+| [tail-risk.md](tail-risk) | Tail focus |
+| [factor-risk.md](factor-risk) | Factor lenses |
+| [beta.md](beta) | Beta methods (PLANNED) |
+| [portfolio-risk.md](portfolio-risk) | Portfolio aggregation |
+| [options-risk.md](options-risk) | Options-specific risk |
+| [liquidity-risk.md](liquidity-risk) | Liquidity |
+| [model-risk.md](model-risk) | Model risk |
+| [performance-ratios.md](performance-ratios) | Sharpe/Sortino/Calmar weaknesses |
+| [kelly.md](kelly) | Kelly + estimation error danger |
 
 ---
 
 ## Related
 
-- [../11-monte-carlo/](../11-monte-carlo/)  
-- [../10-strategies/objective-functions.md](../10-strategies/objective-functions.md)  
-- [../13-portfolio/](../13-portfolio/)  
+- [../11-monte-carlo/](11-monte-carlo/)  
+- [../10-strategies/objective-functions.md](10-strategies/objective-functions)  
+- [../13-portfolio/](13-portfolio/)  
 
 ---
 

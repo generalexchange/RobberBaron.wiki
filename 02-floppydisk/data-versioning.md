@@ -71,6 +71,6 @@ flowchart TB
 
 ## 5. Related
 
-- [data-provenance.md](02-floppydisk/data-provenance)  
-- [data-layer.md](02-floppydisk/data-layer)  
-- [../01-architecture/adr/ADR-001-floppydisk-data-layer.md](../01-architecture/adr/ADR-001-floppydisk-data-layer.md)  
+- [data-provenance.md](data-provenance)  
+- [data-layer.md](data-layer)  
+- [../01-architecture/adr/ADR-001-floppydisk-data-layer.md](01-architecture/adr/ADR-001-floppydisk-data-layer)  

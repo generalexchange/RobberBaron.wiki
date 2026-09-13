@@ -1,4 +1,4 @@
-# Case Study: Options Pricing
+﻿# Case Study: Options Pricing
 
 > **Status:** RESEARCH narrative  
 > **As of:** documentation pass 2026-09
@@ -52,4 +52,4 @@ Pricing modules must state measure, assumptions, and calibration residuals. Cros
 
 ## CONCLUSION
 
-Options pricing in Robber Baron is infrastructure for **strategy evaluation**, not a claim of arb. See [`../09-options/`](../09-options/) and literature summaries in [`../21-literature/options-literature.md`](../21-literature/options-literature.md).
+Options pricing in Robber Baron is infrastructure for **strategy evaluation**, not a claim of arb. See [`../09-options/`](09-options/) and literature summaries in [`../21-literature/options-literature.md`](21-literature/options-literature).

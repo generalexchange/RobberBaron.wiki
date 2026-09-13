@@ -2,7 +2,7 @@
 
 > **Status:** RESEARCH / PLANNED evaluation track. Implementation status: **PLANNED**. No weights, APIs, or benchmark numbers are claimed as running inside this repository.
 >
-> Brand: **Robber Baron**. Companions: [`transformers.md`](06-machine-learning/transformers), [`neural-networks.md`](06-machine-learning/neural-networks), [`../05-time-series/forecasting.md`](../05-time-series/forecasting.md), [`../05-time-series/arma.md`](../05-time-series/arma.md), [`../05-time-series/garch.md`](../05-time-series/garch.md), [`../05-time-series/stationarity.md`](../05-time-series/stationarity.md), [`../07-financial-machine-learning/walk-forward-validation.md`](../07-financial-machine-learning/walk-forward-validation.md).
+> Brand: **Robber Baron**. Companions: [`transformers.md`](transformers), [`neural-networks.md`](neural-networks), [`../05-time-series/forecasting.md`](05-time-series/forecasting), [`../05-time-series/arma.md`](05-time-series/arma), [`../05-time-series/garch.md`](05-time-series/garch), [`../05-time-series/stationarity.md`](05-time-series/stationarity), [`../07-financial-machine-learning/walk-forward-validation.md`](07-financial-machine-learning/walk-forward-validation).
 
 ---
 
@@ -31,8 +31,8 @@ For each target/horizon/universe:
 
 1. Naive (last value / seasonal naive as applicable)  
 2. Historical mean / expanding mean  
-3. ARIMA/ARMA family ([`../05-time-series/arima.md`](../05-time-series/arima.md))  
-4. GARCH family when forecasting volatility ([`../05-time-series/garch.md`](../05-time-series/garch.md))  
+3. ARIMA/ARMA family ([`../05-time-series/arima.md`](05-time-series/arima))  
+4. GARCH family when forecasting volatility ([`../05-time-series/garch.md`](05-time-series/garch))  
 5. Ridge / linear on lagged features  
 6. Optional: GBM on tabular lags  
 
@@ -154,7 +154,7 @@ with \(x\) a context window and \(y\) a horizon window. Tokenization maps real v
 
 ## Interpretation
 
-Prefer forecast-error analytics and residual diagnostics over attention aesthetics. Economic narrative must come from humans, not token heatmaps ([`../08-rag-cag/llm-role.md`](../08-rag-cag/llm-role.md)).
+Prefer forecast-error analytics and residual diagnostics over attention aesthetics. Economic narrative must come from humans, not token heatmaps ([`../08-rag-cag/llm-role.md`](08-rag-cag/llm-role)).
 
 ## Computational cost
 
@@ -179,11 +179,11 @@ High relative to ARIMA/GARCH; batch carefully; consider distillation only after 
 
 ## Related pages
 
-- [`transformers.md`](06-machine-learning/transformers)  
-- [`model-selection.md`](06-machine-learning/model-selection)  
-- [`../05-time-series/forecasting.md`](../05-time-series/forecasting.md)  
-- [`../07-financial-machine-learning/overfitting.md`](../07-financial-machine-learning/overfitting.md)  
-- [`../01-architecture/adr/ADR-008-ml-as-forecast-not-trade-oracle.md`](../01-architecture/adr/ADR-008-ml-as-forecast-not-trade-oracle.md)  
+- [`transformers.md`](transformers)  
+- [`model-selection.md`](model-selection)  
+- [`../05-time-series/forecasting.md`](05-time-series/forecasting)  
+- [`../07-financial-machine-learning/overfitting.md`](07-financial-machine-learning/overfitting)  
+- [`../01-architecture/adr/ADR-008-ml-as-forecast-not-trade-oracle.md`](01-architecture/adr/ADR-008-ml-as-forecast-not-trade-oracle)  
 
 ---
 

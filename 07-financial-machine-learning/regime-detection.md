@@ -2,7 +2,7 @@
 
 > **Status:** RESEARCH / PLANNED. Implementation status: **PLANNED**.
 >
-> Brand: **Robber Baron**. Companions: [`../05-time-series/regime-models.md`](../05-time-series/regime-models.md), [`feature-drift.md`](07-financial-machine-learning/feature-drift), [`model-drift.md`](07-financial-machine-learning/model-drift), [`../06-machine-learning/unsupervised-learning.md`](../06-machine-learning/unsupervised-learning.md), [`walk-forward-validation.md`](07-financial-machine-learning/walk-forward-validation).
+> Brand: **Robber Baron**. Companions: [`../05-time-series/regime-models.md`](05-time-series/regime-models), [`feature-drift.md`](feature-drift), [`model-drift.md`](model-drift), [`../06-machine-learning/unsupervised-learning.md`](06-machine-learning/unsupervised-learning), [`walk-forward-validation.md`](walk-forward-validation).
 
 ---
 
@@ -28,7 +28,7 @@ Markets change weather. **Regime detection** estimates which weather you are in�
 
 ### Methods
 
-Vol quantiles; Markov-switching ([`../05-time-series/regime-models.md`](../05-time-series/regime-models.md)); clustering on PIT descriptors; RAG “similar crisis” tags ([`../08-rag-cag/similarity-search.md`](../08-rag-cag/similarity-search.md)) as context—not numeric truth.
+Vol quantiles; Markov-switching ([`../05-time-series/regime-models.md`](05-time-series/regime-models)); clustering on PIT descriptors; RAG “similar crisis” tags ([`../08-rag-cag/similarity-search.md`](08-rag-cag/similarity-search)) as context—not numeric truth.
 
 ---
 
@@ -48,8 +48,8 @@ Latent \(S_t\); filtered \(P(S_t\mid\mathcal{F}_t)\). Conditioning forecast eval
 
 ## Related pages
 
-- [`../05-time-series/regime-models.md`](../05-time-series/regime-models.md)  
-- [`causality-vs-prediction.md`](07-financial-machine-learning/causality-vs-prediction)  
+- [`../05-time-series/regime-models.md`](05-time-series/regime-models)  
+- [`causality-vs-prediction.md`](causality-vs-prediction)  
 
 ---
 

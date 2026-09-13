@@ -1,4 +1,4 @@
-# Books Index
+﻿# Books Index
 
 > **As of:** documentation pass 2026-09
 

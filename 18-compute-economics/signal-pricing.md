@@ -2,7 +2,7 @@
 
 > **Status:** RESEARCH / PLANNED. Implementation status: **PLANNED**.  
 > **Brand:** Robber Baron  
-> **Companions:** [`../17-strategy-marketplace/signal-consumption.md`](../17-strategy-marketplace/signal-consumption.md), [`model-pricing.md`](18-compute-economics/model-pricing)
+> **Companions:** [`../17-strategy-marketplace/signal-consumption.md`](17-strategy-marketplace/signal-consumption), [`model-pricing.md`](model-pricing)
 
 ---
 
@@ -37,8 +37,8 @@ Stream price may be \(F + \sum_t c(s_t)\) with fixed \(F\) and marginal \(c\).
 
 ## Related pages
 
-- [`usdc-settlement.md`](18-compute-economics/usdc-settlement)  
-- [`../17-strategy-marketplace/marketplace-economics.md`](../17-strategy-marketplace/marketplace-economics.md)  
+- [`usdc-settlement.md`](usdc-settlement)  
+- [`../17-strategy-marketplace/marketplace-economics.md`](17-strategy-marketplace/marketplace-economics)  
 
 ---
 

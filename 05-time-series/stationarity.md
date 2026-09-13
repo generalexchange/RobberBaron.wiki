@@ -2,7 +2,7 @@
 
 > **Status:** RESEARCH / PLANNED stationarity diagnostics in research QC. Not implemented as code here.
 >
-> Brand: **Robber Baron**. Companions: [`autocorrelation.md`](05-time-series/autocorrelation), [`arima.md`](05-time-series/arima), [`cointegration.md`](05-time-series/cointegration), [`forecasting.md`](05-time-series/forecasting), [`../07-financial-machine-learning/model-drift.md`](../07-financial-machine-learning/model-drift.md).
+> Brand: **Robber Baron**. Companions: [`autocorrelation.md`](autocorrelation), [`arima.md`](arima), [`cointegration.md`](cointegration), [`forecasting.md`](forecasting), [`../07-financial-machine-learning/model-drift.md`](07-financial-machine-learning/model-drift).
 
 ---
 
@@ -53,7 +53,7 @@ Process \(\{X_t\}\) weakly stationary if \(\mathbb{E}|X_t|^2<\infty\), \(\mathbb
 
 ### Unit roots
 
-Random walk \(X_t=X_{t-1}+\varepsilon_t\) is not stationary; \(\Delta X_t\) may be. ARIMA models encode integration order \(d\) ([`arima.md`](05-time-series/arima)).
+Random walk \(X_t=X_{t-1}+\varepsilon_t\) is not stationary; \(\Delta X_t\) may be. ARIMA models encode integration order \(d\) ([`arima.md`](arima)).
 
 ### Why finance breaks textbook stationarity
 
@@ -68,7 +68,7 @@ Random walk \(X_t=X_{t-1}+\varepsilon_t\) is not stationary; \(\Delta X_t\) may 
 
 - Pre-model QC gates  
 - Choosing level vs return modeling  
-- Detecting drift of feature distributions ([`../07-financial-machine-learning/feature-drift.md`](../07-financial-machine-learning/feature-drift.md))  
+- Detecting drift of feature distributions ([`../07-financial-machine-learning/feature-drift.md`](07-financial-machine-learning/feature-drift))  
 
 ---
 
@@ -90,9 +90,9 @@ Random walk \(X_t=X_{t-1}+\varepsilon_t\) is not stationary; \(\Delta X_t\) may 
 
 ## Related pages
 
-- [`arima.md`](05-time-series/arima)  
-- [`regime-models.md`](05-time-series/regime-models)  
-- [`../06-machine-learning/time-series-foundation-models.md`](../06-machine-learning/time-series-foundation-models.md)  
+- [`arima.md`](arima)  
+- [`regime-models.md`](regime-models)  
+- [`../06-machine-learning/time-series-foundation-models.md`](06-machine-learning/time-series-foundation-models)  
 
 ---
 

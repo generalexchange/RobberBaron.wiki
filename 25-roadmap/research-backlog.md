@@ -2,7 +2,7 @@
 
 > **Status:** RESEARCH backlog. Living list of open questions.  
 > **Brand:** Robber Baron  
-> **Companions:** [`../00-overview/research-methodology.md`](../00-overview/research-methodology.md), [`medium-term.md`](25-roadmap/medium-term)
+> **Companions:** [`../00-overview/research-methodology.md`](00-overview/research-methodology), [`medium-term.md`](medium-term)
 
 ---
 
@@ -49,9 +49,9 @@ Topics that need **scientific or design resolution** before or while building—
 
 ## Related pages
 
-- [`../15-model-validation/uncertainty.md`](../15-model-validation/uncertainty.md)  
-- [`../14-backtesting/failure-modes.md`](../14-backtesting/failure-modes.md)  
-- [`../16-research/research-questions.md`](../16-research/research-questions.md)  
+- [`../15-model-validation/uncertainty.md`](15-model-validation/uncertainty)  
+- [`../14-backtesting/failure-modes.md`](14-backtesting/failure-modes)  
+- [`../16-research/research-questions.md`](16-research/research-questions)  
 
 ---
 

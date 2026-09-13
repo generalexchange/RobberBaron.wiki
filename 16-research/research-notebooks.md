@@ -2,7 +2,7 @@
 
 > **Status:** RESEARCH / PLANNED. Implementation status: **PLANNED**.  
 > **Brand:** Robber Baron  
-> **Companions:** [`research-workflow.md`](16-research/research-workflow), [`deterministic-research.md`](16-research/deterministic-research), [`../14-backtesting/vectorized-backtesting.md`](../14-backtesting/vectorized-backtesting.md)
+> **Companions:** [`research-workflow.md`](research-workflow), [`deterministic-research.md`](deterministic-research), [`../14-backtesting/vectorized-backtesting.md`](14-backtesting/vectorized-backtesting)
 
 ---
 
@@ -37,8 +37,8 @@ Notebook execution defines an unordered (often) operator composition; confirmato
 
 ## Related pages
 
-- [`../15-model-validation/experiment-card-template.md`](../15-model-validation/experiment-card-template.md)  
-- [`local-compute.md`](16-research/local-compute)  
+- [`../15-model-validation/experiment-card-template.md`](15-model-validation/experiment-card-template)  
+- [`local-compute.md`](local-compute)  
 
 ---
 

@@ -54,7 +54,7 @@ flowchart TB
 - **Tail-heavy:** deliberately oversample extreme strata for ES / barrier hits, then reweight carefully.
 
 > **RESEARCH NOTE**
-> Stratifying one margin of a high-dimensional path leaves other directions crude. Pair with Brownian-bridge constructions, [latin-hypercube.md](11-monte-carlo/latin-hypercube), or [quasi-monte-carlo.md](11-monte-carlo/quasi-monte-carlo) when dimension grows.
+> Stratifying one margin of a high-dimensional path leaves other directions crude. Pair with Brownian-bridge constructions, [latin-hypercube.md](latin-hypercube), or [quasi-monte-carlo.md](quasi-monte-carlo) when dimension grows.
 
 > **WARNING**
 > Do not “stratify after the fact” by discarding paths. That changes the measure silently and biases risk metrics.
@@ -112,8 +112,8 @@ For geometric Brownian motion driven by a single terminal \(Z\sim\mathcal{N}(0,1
 Robber Baron’s Monte Carlo engine may stratify:
 
 - Terminal driving noise when evaluating European-style strategy settlements under \(\hat{F}\).  
-- Loss-region bins when estimating [expected shortfall](../12-risk/expected-shortfall.md) of strategy \(\Pi\).  
-- Model-parameter strata in [model-risk](../12-risk/model-risk.md) sweeps (distinct from path MC).
+- Loss-region bins when estimating [expected shortfall](12-risk/expected-shortfall) of strategy \(\Pi\).  
+- Model-parameter strata in [model-risk](12-risk/model-risk) sweeps (distinct from path MC).
 
 Always report: stratum definition, \(K_i\), estimated within-stratum variances, and that metrics are **under the stated generator**—not market promises. Verification that stratified MC runs ≠ profitability.
 
@@ -121,9 +121,9 @@ Always report: stratum definition, \(K_i\), estimated within-stratum variances, 
 
 ## Related
 
-- [latin-hypercube.md](11-monte-carlo/latin-hypercube)  
-- [variance-reduction.md](11-monte-carlo/variance-reduction)  
-- [importance-sampling.md](11-monte-carlo/importance-sampling)  
-- [path-generation.md](11-monte-carlo/path-generation)  
-- [confidence-intervals.md](11-monte-carlo/confidence-intervals)  
-- [monte-carlo-overview.md](11-monte-carlo/monte-carlo-overview)  
+- [latin-hypercube.md](latin-hypercube)  
+- [variance-reduction.md](variance-reduction)  
+- [importance-sampling.md](importance-sampling)  
+- [path-generation.md](path-generation)  
+- [confidence-intervals.md](confidence-intervals)  
+- [monte-carlo-overview.md](monte-carlo-overview)  

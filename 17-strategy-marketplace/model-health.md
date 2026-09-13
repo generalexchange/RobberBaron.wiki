@@ -2,7 +2,7 @@
 
 > **Status:** RESEARCH / PLANNED. Implementation status: **PLANNED**.  
 > **Brand:** Robber Baron  
-> **Companions:** [`../15-model-validation/model-health.md`](../15-model-validation/model-health.md), [`model-lifecycle.md`](17-strategy-marketplace/model-lifecycle)
+> **Companions:** [`../15-model-validation/model-health.md`](15-model-validation/model-health), [`model-lifecycle.md`](model-lifecycle)
 
 ---
 
@@ -31,8 +31,8 @@ Auto-unlisting on severe integrity failure is desired behavior (**PLANNED**).
 
 ## Related pages
 
-- [`verification.md`](17-strategy-marketplace/verification)  
-- [`../16-research/observability.md`](../16-research/observability.md)  
+- [`verification.md`](verification)  
+- [`../16-research/observability.md`](16-research/observability)  
 
 ---
 

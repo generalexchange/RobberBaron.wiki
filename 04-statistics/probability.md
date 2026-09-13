@@ -2,7 +2,7 @@
 
 > **Status:** RESEARCH foundations / PLANNED probabilistic forecast contracts. No runtime probability engine is implemented in this repository.
 >
-> Brand: **Robber Baron**. Companions: [`distributions.md`](04-statistics/distributions), [`conditional-probability.md`](04-statistics/conditional-probability), [`bayesian-statistics.md`](04-statistics/bayesian-statistics), [`../00-overview/philosophy.md`](../00-overview/philosophy.md).
+> Brand: **Robber Baron**. Companions: [`distributions.md`](distributions), [`conditional-probability.md`](conditional-probability), [`bayesian-statistics.md`](bayesian-statistics), [`../00-overview/philosophy.md`](00-overview/philosophy).
 
 ---
 
@@ -15,7 +15,7 @@ A **random experiment** has outcomes; a **probability** assigns weight to events
 In Robber Baron language: a forecast is not a single price. It is—when the stack is honest—a **probability law over future observables** given an information set \(\mathcal{I}_t\).
 
 > **IMPORTANT**
-> “80% confident” in product copy is meaningless unless it maps to a calibrated probability or a clearly defined interval procedure. See [`../07-financial-machine-learning/calibration.md`](../07-financial-machine-learning/calibration.md) (PLANNED).
+> “80% confident” in product copy is meaningless unless it maps to a calibrated probability or a clearly defined interval procedure. See [`../07-financial-machine-learning/calibration.md`](07-financial-machine-learning/calibration) (PLANNED).
 
 ---
 
@@ -34,8 +34,8 @@ In Robber Baron language: a forecast is not a single price. It is—when the sta
 
 ### Two cultures (both needed)
 
-1. **Frequentist operationalism** — probability as long-run frequency under a stable mechanism; intervals and tests control error rates ([`confidence-intervals.md`](04-statistics/confidence-intervals), [`hypothesis-testing.md`](04-statistics/hypothesis-testing)).  
-2. **Bayesian belief updating** — probability as coherent degrees of belief updated by data ([`bayesian-statistics.md`](04-statistics/bayesian-statistics)).
+1. **Frequentist operationalism** — probability as long-run frequency under a stable mechanism; intervals and tests control error rates ([`confidence-intervals.md`](confidence-intervals), [`hypothesis-testing.md`](hypothesis-testing)).  
+2. **Bayesian belief updating** — probability as coherent degrees of belief updated by data ([`bayesian-statistics.md`](bayesian-statistics)).
 
 Robber Baron does not pick a religion. It picks **contracts**: every numeric claim must declare which culture produced it and what would falsify it.
 
@@ -48,7 +48,7 @@ Robber Baron does not pick a religion. It picks **contracts**: every numeric cla
 - Continuous: returns, spreads, durations  
 - Mixed: zero-inflated volumes, jumps with continuous diffusion between  
 
-Always state the **clock**: calendar time, event time, volume time ([`../03-market-data/bars.md`](../03-market-data/bars.md)).
+Always state the **clock**: calendar time, event time, volume time ([`../03-market-data/bars.md`](03-market-data/bars)).
 
 ---
 
@@ -97,11 +97,11 @@ when second moments exist. Financial returns often strain higher-moment existenc
 - **In distribution:** \(X_n \Rightarrow X\) (weak convergence)  
 - **In \(L^p\):** \(\mathbb{E}|X_n-X|^p\to 0\)
 
-Central limit theorems speak in distributional convergence of normalized sums; bootstrap validity theorems do too ([`bootstrap.md`](04-statistics/bootstrap)).
+Central limit theorems speak in distributional convergence of normalized sums; bootstrap validity theorems do too ([`bootstrap.md`](bootstrap)).
 
 ### Conditional expectation (preview)
 
-\(\mathbb{E}[Y\mid \mathcal{G}]\) is the \(\mathcal{G}\)-measurable random variable that best approximates \(Y\) in \(L^2\) (when square-integrable). Regression is estimation of \(\mathbb{E}[Y\mid X=x]\) under modeling assumptions ([`regression.md`](04-statistics/regression), [`conditional-probability.md`](04-statistics/conditional-probability)).
+\(\mathbb{E}[Y\mid \mathcal{G}]\) is the \(\mathcal{G}\)-measurable random variable that best approximates \(Y\) in \(L^2\) (when square-integrable). Regression is estimation of \(\mathbb{E}[Y\mid X=x]\) under modeling assumptions ([`regression.md`](regression), [`conditional-probability.md`](conditional-probability)).
 
 ---
 
@@ -115,7 +115,7 @@ Central limit theorems speak in distributional convergence of normalized sums; b
 | Monte Carlo | Sampling from a specified measure (model risk remains) |
 | Strategy | Decision rules as functionals of predictive laws |
 
-Architecture intent: ML produces forecast structure, not trade oracles—see [`../01-architecture/adr/ADR-008-ml-as-forecast-not-trade-oracle.md`](../01-architecture/adr/ADR-008-ml-as-forecast-not-trade-oracle.md).
+Architecture intent: ML produces forecast structure, not trade oracles—see [`../01-architecture/adr/ADR-008-ml-as-forecast-not-trade-oracle.md`](01-architecture/adr/ADR-008-ml-as-forecast-not-trade-oracle).
 
 ---
 
@@ -145,10 +145,10 @@ Representing laws: parametric \(O(1)\) summaries; empirical measures \(O(n)\); p
 
 ## Related pages
 
-- [`distributions.md`](04-statistics/distributions)  
-- [`conditional-probability.md`](04-statistics/conditional-probability)  
-- [`bayesian-statistics.md`](04-statistics/bayesian-statistics)  
-- [`../07-financial-machine-learning/probability-forecasting.md`](../07-financial-machine-learning/probability-forecasting.md)  
+- [`distributions.md`](distributions)  
+- [`conditional-probability.md`](conditional-probability)  
+- [`bayesian-statistics.md`](bayesian-statistics)  
+- [`../07-financial-machine-learning/probability-forecasting.md`](07-financial-machine-learning/probability-forecasting)  
 
 ---
 

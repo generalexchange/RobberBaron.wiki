@@ -1,4 +1,4 @@
-# Case Study: Historical State Similarity
+﻿# Case Study: Historical State Similarity
 
 > **Status:** RESEARCH narrative  
 > **As of:** documentation pass 2026-09
@@ -53,4 +53,4 @@ Analog methods must beat or inform baselines on pre-registered probabilistic sco
 
 ## CONCLUSION
 
-Historical similarity is a **scenario tool** inside OBSERVE → SIMULATE, not a prophecy. Tie to [`../08-rag-cag/`](../08-rag-cag/) for context retrieval discipline.
+Historical similarity is a **scenario tool** inside OBSERVE → SIMULATE, not a prophecy. Tie to [`../08-rag-cag/`](08-rag-cag/) for context retrieval discipline.

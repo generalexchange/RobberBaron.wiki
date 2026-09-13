@@ -93,9 +93,9 @@ Honest intervals ≠ profitability.
 
 ## Related
 
-- [convergence.md](11-monte-carlo/convergence)  
-- [variance-reduction.md](11-monte-carlo/variance-reduction)  
-- [../12-risk/var.md](../12-risk/var.md)  
-- [../12-risk/expected-shortfall.md](../12-risk/expected-shortfall.md)  
-- [../04-statistics/confidence-intervals.md](../04-statistics/confidence-intervals.md)  
-- [monte-carlo-overview.md](11-monte-carlo/monte-carlo-overview)  
+- [convergence.md](convergence)  
+- [variance-reduction.md](variance-reduction)  
+- [../12-risk/var.md](12-risk/var)  
+- [../12-risk/expected-shortfall.md](12-risk/expected-shortfall)  
+- [../04-statistics/confidence-intervals.md](04-statistics/confidence-intervals)  
+- [monte-carlo-overview.md](monte-carlo-overview)  

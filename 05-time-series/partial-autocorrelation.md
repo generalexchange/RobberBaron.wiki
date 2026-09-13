@@ -2,7 +2,7 @@
 
 > **Status:** RESEARCH / PLANNED PACF diagnostics. Not implemented in-repo.
 >
-> Brand: **Robber Baron**. Companions: [`autocorrelation.md`](05-time-series/autocorrelation), [`arma.md`](05-time-series/arma), [`arima.md`](05-time-series/arima).
+> Brand: **Robber Baron**. Companions: [`autocorrelation.md`](autocorrelation), [`arma.md`](arma), [`arima.md`](arima).
 
 ---
 
@@ -64,8 +64,8 @@ For causal AR(\(p\)): \(\phi_{hh}=0\) for \(h>p\) in population.
 
 ## Related pages
 
-- [`arma.md`](05-time-series/arma)  
-- [`autocorrelation.md`](05-time-series/autocorrelation)  
+- [`arma.md`](arma)  
+- [`autocorrelation.md`](autocorrelation)  
 
 ---
 

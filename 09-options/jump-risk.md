@@ -51,6 +51,6 @@ where \(N\) is Poisson with intensity \(\lambda\) and \(J\) is the jump size dis
 
 ## Related
 
-- [fat-tails.md](09-options/fat-tails)  
-- [../11-monte-carlo/stochastic-processes.md](../11-monte-carlo/stochastic-processes.md)  
-- [../12-risk/tail-risk.md](../12-risk/tail-risk.md)  
+- [fat-tails.md](fat-tails)  
+- [../11-monte-carlo/stochastic-processes.md](11-monte-carlo/stochastic-processes)  
+- [../12-risk/tail-risk.md](12-risk/tail-risk)  

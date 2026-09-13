@@ -33,6 +33,6 @@ Efficient frontier from quadratic programs when \(\Sigma\succ 0\). Black–Litte
 
 ## Related
 
-- [optimization.md](13-portfolio/optimization)  
-- [risk-parity.md](13-portfolio/risk-parity)  
-- [../12-risk/performance-ratios.md](../12-risk/performance-ratios.md)  
+- [optimization.md](optimization)  
+- [risk-parity.md](risk-parity)  
+- [../12-risk/performance-ratios.md](12-risk/performance-ratios)  

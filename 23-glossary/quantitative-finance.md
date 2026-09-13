@@ -1,4 +1,4 @@
-# Glossary: Quantitative Finance
+﻿# Glossary: Quantitative Finance
 
 > **As of:** documentation pass 2026-09
 

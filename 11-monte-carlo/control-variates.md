@@ -94,7 +94,7 @@ For strategy research under a real-world forecast \(\hat{\mathbb{P}}\), controls
 - Accelerate pricing / marking of path-dependent research claims when a nearby closed form exists.  
 - Stabilize Monte Carlo estimates of expected strategy P&amp;L under parametric generators with known moments (e.g. \(\mathbb{E}[S_T]\) under GBM).  
 - Always separate **MC SE** from **model risk**; never publish fake Sharpe from controlled means.  
-- Cross-check with [antithetic-variates.md](11-monte-carlo/antithetic-variates) and [importance-sampling.md](11-monte-carlo/importance-sampling).
+- Cross-check with [antithetic-variates.md](antithetic-variates) and [importance-sampling.md](importance-sampling).
 
 Verification that control variates reduce SE ≠ profitability.
 
@@ -102,9 +102,9 @@ Verification that control variates reduce SE ≠ profitability.
 
 ## Related
 
-- [variance-reduction.md](11-monte-carlo/variance-reduction)  
-- [antithetic-variates.md](11-monte-carlo/antithetic-variates)  
-- [importance-sampling.md](11-monte-carlo/importance-sampling)  
-- [../09-options/black-scholes.md](../09-options/black-scholes.md)  
-- [confidence-intervals.md](11-monte-carlo/confidence-intervals)  
-- [monte-carlo-overview.md](11-monte-carlo/monte-carlo-overview)  
+- [variance-reduction.md](variance-reduction)  
+- [antithetic-variates.md](antithetic-variates)  
+- [importance-sampling.md](importance-sampling)  
+- [../09-options/black-scholes.md](09-options/black-scholes)  
+- [confidence-intervals.md](confidence-intervals)  
+- [monte-carlo-overview.md](monte-carlo-overview)  

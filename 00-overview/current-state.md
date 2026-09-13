@@ -45,8 +45,8 @@ Think of the repository as a labeled warehouse with a complete catalog on the wa
 
 What you *can* do today:
 
-1. Read the root [`README.md`](../../README.md).
-2. Navigate the encyclopedia via [`../README.md`](https://github.com/generalexchange/RobberBaron/blob/main/README.md) and this overview set.
+1. Read the root [`README.md`](README).
+2. Navigate the encyclopedia via [`../README.md`](README) and this overview set.
 3. Understand the intended role of Robber Baron relative to Floppydisk and General.exchange.
 
 What you *cannot* do today:
@@ -266,12 +266,12 @@ The root `README.md` states (paraphrased):
 
 | Document | How to use it given current state |
 |----------|-----------------------------------|
-| [`what-is-robber-baron.md`](00-overview/what-is-robber-baron) | Product definition & pipeline — treat as **PLANNED** / **RESEARCH** |
-| [`philosophy.md`](00-overview/philosophy) | Epistemic constraints — **RESEARCH**, binding on future work |
-| [`terminology.md`](00-overview/terminology) | Canonical vocabulary — **RESEARCH**, adopt when coding starts |
-| [`system-map.md`](00-overview/system-map) | Architecture — **PLANNED** diagrams, not deployment reality |
-| [`research-methodology.md`](00-overview/research-methodology) | How experiments should be run — **PLANNED** process |
-| [`README.md`](00-overview/README) | Index of this section |
+| [`what-is-robber-baron.md`](what-is-robber-baron) | Product definition & pipeline — treat as **PLANNED** / **RESEARCH** |
+| [`philosophy.md`](philosophy) | Epistemic constraints — **RESEARCH**, binding on future work |
+| [`terminology.md`](terminology) | Canonical vocabulary — **RESEARCH**, adopt when coding starts |
+| [`system-map.md`](system-map) | Architecture — **PLANNED** diagrams, not deployment reality |
+| [`research-methodology.md`](research-methodology) | How experiments should be run — **PLANNED** process |
+| [`README.md`](README) | Index of this section |
 
 ---
 

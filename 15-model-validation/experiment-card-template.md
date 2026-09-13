@@ -2,7 +2,7 @@
 
 > **Status:** RESEARCH / PLANNED. Template for future artifacts. Implementation status: **PLANNED**.  
 > **Brand:** Robber Baron  
-> **Companions:** [`../16-research/experiment-design.md`](../16-research/experiment-design.md), [`../16-research/experiment-registry.md`](../16-research/experiment-registry.md), [`research-integrity.md`](15-model-validation/research-integrity)
+> **Companions:** [`../16-research/experiment-design.md`](16-research/experiment-design), [`../16-research/experiment-registry.md`](16-research/experiment-registry), [`research-integrity.md`](research-integrity)
 
 ---
 
@@ -76,8 +76,8 @@ An **experiment card** captures the hypothesis, protocol, search budget, results
 
 ## Related pages
 
-- [`quantitative-research-checklist.md`](15-model-validation/quantitative-research-checklist)  
-- [`../16-research/research-lineage.md`](../16-research/research-lineage.md)  
+- [`quantitative-research-checklist.md`](quantitative-research-checklist)  
+- [`../16-research/research-lineage.md`](16-research/research-lineage)  
 
 ---
 

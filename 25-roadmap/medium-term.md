@@ -2,7 +2,7 @@
 
 > **Status:** PLANNED intent. Not a schedule commitment.  
 > **Brand:** Robber Baron  
-> **Depends on:** [`near-term.md`](25-roadmap/near-term)
+> **Depends on:** [`near-term.md`](near-term)
 
 ---
 
@@ -16,14 +16,14 @@ Medium-term builds the **quant loop**: features → models → forecasts → Mon
 
 | Theme | Docs home |
 |-------|-----------|
-| Event + vectorized backtests | [`../14-backtesting/`](../14-backtesting/) |
-| MC uncertainty engine | [`../11-monte-carlo/`](../11-monte-carlo/), ADR-007 |
-| Walk-forward harness | ADR-010, [`../15-model-validation/`](../15-model-validation/) |
-| Verification tiers (automated subset) | [`../15-model-validation/verification.md`](../15-model-validation/verification.md) |
-| Experiment registry v0 | [`../16-research/experiment-registry.md`](../16-research/experiment-registry.md) |
-| Strategy engine sketch | [`../10-strategies/`](../10-strategies/) |
-| Risk functionals on paths | [`../12-risk/`](../12-risk/) |
-| Local compute ergonomics | [`../16-research/local-compute.md`](../16-research/local-compute.md) |
+| Event + vectorized backtests | [`../14-backtesting/`](14-backtesting/) |
+| MC uncertainty engine | [`../11-monte-carlo/`](11-monte-carlo/), ADR-007 |
+| Walk-forward harness | ADR-010, [`../15-model-validation/`](15-model-validation/) |
+| Verification tiers (automated subset) | [`../15-model-validation/verification.md`](15-model-validation/verification) |
+| Experiment registry v0 | [`../16-research/experiment-registry.md`](16-research/experiment-registry) |
+| Strategy engine sketch | [`../10-strategies/`](10-strategies/) |
+| Risk functionals on paths | [`../12-risk/`](12-risk/) |
+| Local compute ergonomics | [`../16-research/local-compute.md`](16-research/local-compute) |
 
 ### Quality bar
 
@@ -41,8 +41,8 @@ Medium-term targets faithful estimators of \(\Phi(\pi; P, \mathcal{D})\) under d
 
 ## Related pages
 
-- [`long-term.md`](25-roadmap/long-term)  
-- [`research-backlog.md`](25-roadmap/research-backlog)  
+- [`long-term.md`](long-term)  
+- [`research-backlog.md`](research-backlog)  
 
 ---
 

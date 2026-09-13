@@ -2,7 +2,7 @@
 
 > **Status:** RESEARCH / PLANNED. Implementation status: **PLANNED**.
 >
-> Brand: **Robber Baron**. Companions: [`decision-trees.md`](06-machine-learning/decision-trees), [`ensembles.md`](06-machine-learning/ensembles), [`gradient-boosting.md`](06-machine-learning/gradient-boosting), [`../07-financial-machine-learning/feature-importance.md`](../07-financial-machine-learning/feature-importance.md).
+> Brand: **Robber Baron**. Companions: [`decision-trees.md`](decision-trees), [`ensembles.md`](ensembles), [`gradient-boosting.md`](gradient-boosting), [`../07-financial-machine-learning/feature-importance.md`](07-financial-machine-learning/feature-importance).
 
 ---
 
@@ -86,8 +86,8 @@ Permutation importance on time validation; treeSHAP possible but expensive and a
 
 ## Related pages
 
-- [`gradient-boosting.md`](06-machine-learning/gradient-boosting)  
-- [`ensembles.md`](06-machine-learning/ensembles)  
+- [`gradient-boosting.md`](gradient-boosting)  
+- [`ensembles.md`](ensembles)  
 
 ---
 

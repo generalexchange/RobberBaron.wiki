@@ -2,7 +2,7 @@
 
 > **Status:** RESEARCH / PLANNED. Implementation status: **PLANNED**.
 >
-> Brand: **Robber Baron**. Companions: [`embargo.md`](07-financial-machine-learning/embargo), [`walk-forward-validation.md`](07-financial-machine-learning/walk-forward-validation), [`labels.md`](07-financial-machine-learning/labels), [`leakage.md`](07-financial-machine-learning/leakage), [`../06-machine-learning/model-selection.md`](../06-machine-learning/model-selection.md).
+> Brand: **Robber Baron**. Companions: [`embargo.md`](embargo), [`walk-forward-validation.md`](walk-forward-validation), [`labels.md`](labels), [`leakage.md`](leakage), [`../06-machine-learning/model-selection.md`](06-machine-learning/model-selection).
 >
 > **Citation note:** Purged CV is associated with López de Prado’s financial ML methodology (2018, conceptual citation). Explanation below is original operational intent for Robber Baron.
 
@@ -18,7 +18,7 @@ Standard K-fold assumes exchangeable rows. Overlapping financial labels share fu
 
 1. Materialize each sample’s label interval \([t, t+h^\star]\) (including barrier end)  
 2. For a test fold with intervals \(\mathcal{T}\), drop train rows that intersect \(\mathcal{T}\)  
-3. Optionally apply embargo ([`embargo.md`](07-financial-machine-learning/embargo))  
+3. Optionally apply embargo ([`embargo.md`](embargo))  
 4. Fit only on remaining train rows  
 5. Score on test fold  
 
@@ -60,8 +60,8 @@ Let sample \(i\) carry time support \(S_i\subset \mathbb{R}_+\). Folds \(F_k\) p
 
 ## Related pages
 
-- [`embargo.md`](07-financial-machine-learning/embargo)  
-- [`multiple-testing.md`](07-financial-machine-learning/multiple-testing)  
+- [`embargo.md`](embargo)  
+- [`multiple-testing.md`](multiple-testing)  
 
 ---
 

@@ -2,7 +2,7 @@
 
 > **Status:** RESEARCH / PLANNED. Implementation status: **PLANNED**.  
 > **Brand:** Robber Baron  
-> **Companions:** [`validation-framework.md`](15-model-validation/validation-framework), [`../00-overview/research-methodology.md`](../00-overview/research-methodology.md), [`../17-strategy-marketplace/`](../17-strategy-marketplace/)
+> **Companions:** [`validation-framework.md`](validation-framework), [`../00-overview/research-methodology.md`](00-overview/research-methodology), [`../17-strategy-marketplace/`](17-strategy-marketplace/)
 
 ---
 
@@ -44,7 +44,7 @@ ResearchResult {
 - Demotions propagate  
 
 > **IMPORTANT**
-> Shipping a ResearchResult is not shipping a brokerage order. See [`../26-policies/brokerage-boundary.md`](../26-policies/brokerage-boundary.md).
+> Shipping a ResearchResult is not shipping a brokerage order. See [`../26-policies/brokerage-boundary.md`](26-policies/brokerage-boundary).
 
 ---
 
@@ -64,8 +64,8 @@ ResearchResult serializes the claim tuple and evidence \(E\) such that \(\mathca
 
 ## Related pages
 
-- [`../16-research/research-narratives.md`](../16-research/research-narratives.md)  
-- [`../01-architecture/adr/ADR-003-general-exchange-downstream.md`](../01-architecture/adr/ADR-003-general-exchange-downstream.md)  
+- [`../16-research/research-narratives.md`](16-research/research-narratives)  
+- [`../01-architecture/adr/ADR-003-general-exchange-downstream.md`](01-architecture/adr/ADR-003-general-exchange-downstream)  
 
 ---
 

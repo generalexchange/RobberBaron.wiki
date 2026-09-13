@@ -2,7 +2,7 @@
 
 > **Status:** RESEARCH / PLANNED. Implementation status: **PLANNED**.  
 > **Brand:** Robber Baron  
-> **Companions:** [`verification-tests.md`](15-model-validation/verification-tests), [`validation-framework.md`](15-model-validation/validation-framework), [`../17-strategy-marketplace/verification.md`](../17-strategy-marketplace/verification.md)
+> **Companions:** [`verification-tests.md`](verification-tests), [`validation-framework.md`](validation-framework), [`../17-strategy-marketplace/verification.md`](17-strategy-marketplace/verification)
 
 ---
 
@@ -15,7 +15,7 @@ Robber Baron assigns research artifacts a **verification tier** reflecting how m
 > Even **ROBBER BARON VERIFIED** means: *this artifact met Robber Baron’s published verification standards under a declared protocol.*  
 > It does **not** mean: *this will make money in live markets.*
 
-Misusing tier language as a profitability promise violates research integrity ([`research-integrity.md`](15-model-validation/research-integrity)).
+Misusing tier language as a profitability promise violates research integrity ([`research-integrity.md`](research-integrity)).
 
 ---
 
@@ -28,7 +28,7 @@ Misusing tier language as a profitability promise violates research integrity ([
 | **VALIDATED** | Statistical + economic batteries under walk-forward / OOS discipline; baselines; cards complete | Fold reports, cost stress, trial ledger |
 | **ROBBER BARON VERIFIED** | Highest bar: nested validation, robustness/stress panels, independent reproducibility, review sign-off, sealed holdout or equivalent policy | Full archive + human review + marketplace-grade disclosure |
 
-Exact automated checklists live in [`verification-tests.md`](15-model-validation/verification-tests) and will be versioned when implemented. **Do not invent fake pass-rate metrics here.**
+Exact automated checklists live in [`verification-tests.md`](verification-tests) and will be versioned when implemented. **Do not invent fake pass-rate metrics here.**
 
 ```mermaid
 flowchart LR
@@ -48,10 +48,10 @@ flowchart LR
 
 ### Demotion
 
-Tiers are not permanent. Data revision, protocol drift, health regressions, or integrity findings can demote artifacts. See [`model-health.md`](15-model-validation/model-health).
+Tiers are not permanent. Data revision, protocol drift, health regressions, or integrity findings can demote artifacts. See [`model-health.md`](model-health).
 
 > **WARNING**
-> Marketplace surfaces must display the non-profitability disclaimer adjacent to tier badges. See [`../16-research/research-disclaimer.md`](../16-research/research-disclaimer.md).
+> Marketplace surfaces must display the non-profitability disclaimer adjacent to tier badges. See [`../16-research/research-disclaimer.md`](16-research/research-disclaimer).
 
 ---
 
@@ -77,9 +77,9 @@ T = \mathcal{P}_v(E) \in \{\mathrm{U},\mathrm{T},\mathrm{V},\mathrm{RBV}\}.
 
 ## Related pages
 
-- [`strategy-score.md`](15-model-validation/strategy-score)  
-- [`../14-backtesting/failure-modes.md`](../14-backtesting/failure-modes.md)  
-- [`../00-overview/philosophy.md`](../00-overview/philosophy.md)  
+- [`strategy-score.md`](strategy-score)  
+- [`../14-backtesting/failure-modes.md`](14-backtesting/failure-modes)  
+- [`../00-overview/philosophy.md`](00-overview/philosophy)  
 
 ---
 

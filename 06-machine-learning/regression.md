@@ -1,8 +1,8 @@
 ﻿# Regression (Machine Learning)
 
-> **Status:** RESEARCH / PLANNED. Implementation status: **PLANNED**. Complements classical [`../04-statistics/regression.md`](../04-statistics/regression.md).
+> **Status:** RESEARCH / PLANNED. Implementation status: **PLANNED**. Complements classical [`../04-statistics/regression.md`](04-statistics/regression).
 >
-> Brand: **Robber Baron**. Companions: [`lasso.md`](06-machine-learning/lasso), [`ridge.md`](06-machine-learning/ridge), [`gradient-boosting.md`](06-machine-learning/gradient-boosting), [`neural-networks.md`](06-machine-learning/neural-networks), [`../05-time-series/forecasting.md`](../05-time-series/forecasting.md).
+> Brand: **Robber Baron**. Companions: [`lasso.md`](lasso), [`ridge.md`](ridge), [`gradient-boosting.md`](gradient-boosting), [`neural-networks.md`](neural-networks), [`../05-time-series/forecasting.md`](05-time-series/forecasting).
 
 ---
 
@@ -59,9 +59,9 @@ Quantile regression: \(\ell_\tau(u)=u(\tau-\mathbf{1}_{u<0})\).
 
 ## Related pages
 
-- [`classification.md`](06-machine-learning/classification)  
-- [`elastic-net.md`](06-machine-learning/elastic-net)  
-- [`../07-financial-machine-learning/probability-forecasting.md`](../07-financial-machine-learning/probability-forecasting.md)  
+- [`classification.md`](classification)  
+- [`elastic-net.md`](elastic-net)  
+- [`../07-financial-machine-learning/probability-forecasting.md`](07-financial-machine-learning/probability-forecasting)  
 
 ---
 

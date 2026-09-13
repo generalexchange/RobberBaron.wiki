@@ -50,7 +50,7 @@ flowchart TB
 > For options with discrete monitoring, the simulation grid should include monitoring dates—not merely a uniform mesh that skips fixings.
 
 > **WARNING**
-> Lookahead in pathwise strategies (using \(S_{t+1}\) at decision \(t\)) recreates [lookahead-bias.md](../14-backtesting/lookahead-bias.md) inside the simulator.
+> Lookahead in pathwise strategies (using \(S_{t+1}\) at decision \(t\)) recreates [lookahead-bias.md](14-backtesting/lookahead-bias) inside the simulator.
 
 ---
 
@@ -95,9 +95,9 @@ Correct path plumbing ≠ profitability.
 
 ## Related
 
-- [brownian-motion.md](11-monte-carlo/brownian-motion)  
-- [geometric-brownian-motion.md](11-monte-carlo/geometric-brownian-motion)  
-- [stochastic-processes.md](11-monte-carlo/stochastic-processes)  
-- [pseudo-random-numbers.md](11-monte-carlo/pseudo-random-numbers)  
-- [parallel-simulation.md](11-monte-carlo/parallel-simulation)  
-- [monte-carlo-overview.md](11-monte-carlo/monte-carlo-overview)  
+- [brownian-motion.md](brownian-motion)  
+- [geometric-brownian-motion.md](geometric-brownian-motion)  
+- [stochastic-processes.md](stochastic-processes)  
+- [pseudo-random-numbers.md](pseudo-random-numbers)  
+- [parallel-simulation.md](parallel-simulation)  
+- [monte-carlo-overview.md](monte-carlo-overview)  

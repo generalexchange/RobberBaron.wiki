@@ -53,6 +53,6 @@ Normal baselines underestimate \(\mathbb{P}(|r|>k\sigma)\) for large \(k\) in mo
 
 ## Related
 
-- [extreme-value-theory.md](09-options/extreme-value-theory)  
-- [volatility-smile.md](09-options/volatility-smile)  
-- [../12-risk/cvar.md](../12-risk/cvar.md)  
+- [extreme-value-theory.md](extreme-value-theory)  
+- [volatility-smile.md](volatility-smile)  
+- [../12-risk/cvar.md](12-risk/cvar)  

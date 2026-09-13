@@ -2,7 +2,7 @@
 
 > **Status:** RESEARCH / PLANNED. Implementation status: **PLANNED**.  
 > **Brand:** Robber Baron  
-> **Companions:** [`compute-metering.md`](18-compute-economics/compute-metering), [`usdc-settlement.md`](18-compute-economics/usdc-settlement), [`../17-strategy-marketplace/marketplace-economics.md`](../17-strategy-marketplace/marketplace-economics.md)
+> **Companions:** [`compute-metering.md`](compute-metering), [`usdc-settlement.md`](usdc-settlement), [`../17-strategy-marketplace/marketplace-economics.md`](17-strategy-marketplace/marketplace-economics)
 
 ---
 
@@ -40,8 +40,8 @@ Balance \(B_{t+1} = B_t + g_t - c(u_t)\) with grants \(g_t\) and cost map \(c\).
 
 ## Related pages
 
-- [`compute-pricing.md`](18-compute-economics/compute-pricing)  
-- [`../26-policies/security-and-secrets.md`](../26-policies/security-and-secrets.md)  
+- [`compute-pricing.md`](compute-pricing)  
+- [`../26-policies/security-and-secrets.md`](26-policies/security-and-secrets)  
 
 ---
 

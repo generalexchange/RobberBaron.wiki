@@ -51,16 +51,16 @@ Many folders (`03-market-data`, `04-statistics`, `05-time-series`, `08-rag-cag`,
 If implementation chooses different path names:
 
 1. Update this mapping  
-2. Update [implementation-map.md](19-developer/implementation-map)  
+2. Update [implementation-map.md](implementation-map)  
 3. Do not leave docs pointing at abandoned fictional paths as if current  
 
 ---
 
 ## Related docs
 
-- [implementation-map.md](19-developer/implementation-map)  
-- [documentation-system.md](19-developer/documentation-system)  
-- [`../00-overview/current-state.md`](../00-overview/current-state.md)  
+- [implementation-map.md](implementation-map)  
+- [documentation-system.md](documentation-system)  
+- [`../00-overview/current-state.md`](00-overview/current-state)  
 
 ---
 

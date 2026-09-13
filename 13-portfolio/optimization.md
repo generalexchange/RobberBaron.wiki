@@ -42,6 +42,6 @@ Convex problems (mean-variance with PSD \(\Sigma\)) are tractable; ES optimizati
 
 ## Related
 
-- [mean-variance.md](13-portfolio/mean-variance)  
-- [risk-parity.md](13-portfolio/risk-parity)  
-- [../10-strategies/objective-functions.md](../10-strategies/objective-functions.md)  
+- [mean-variance.md](mean-variance)  
+- [risk-parity.md](risk-parity)  
+- [../10-strategies/objective-functions.md](10-strategies/objective-functions)  

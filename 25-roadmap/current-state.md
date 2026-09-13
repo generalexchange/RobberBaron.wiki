@@ -7,7 +7,7 @@
 
 ## Canonical source
 
-**Read first:** [`../00-overview/current-state.md`](../00-overview/current-state.md)
+**Read first:** [`../00-overview/current-state.md`](00-overview/current-state)
 
 That audit is the source of truth: as of its writing, Robber Baron has **no computational engine code**—no packages, tests, CI, or runnable backtests/Monte Carlo in this repository. Documentation (including this roadmap set) is being authored as RESEARCH / PLANNED intent.
 
@@ -30,16 +30,16 @@ That audit is the source of truth: as of its writing, Robber Baron has **no comp
 
 ## Practical View — How to use this section
 
-1. Check [`../00-overview/current-state.md`](../00-overview/current-state.md) before claiming IMPLEMENTED.  
-2. Sequence work via [`near-term.md`](25-roadmap/near-term) → [`medium-term.md`](25-roadmap/medium-term) → [`long-term.md`](25-roadmap/long-term).  
-3. Park open science questions in [`research-backlog.md`](25-roadmap/research-backlog).  
+1. Check [`../00-overview/current-state.md`](00-overview/current-state) before claiming IMPLEMENTED.  
+2. Sequence work via [`near-term.md`](near-term) → [`medium-term.md`](medium-term) → [`long-term.md`](long-term).  
+3. Park open science questions in [`research-backlog.md`](research-backlog).  
 
 ---
 
 ## Related pages
 
-- [`../00-overview/system-map.md`](../00-overview/system-map.md)  
-- [`near-term.md`](25-roadmap/near-term)  
+- [`../00-overview/system-map.md`](00-overview/system-map)  
+- [`near-term.md`](near-term)  
 
 ---
 

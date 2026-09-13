@@ -68,8 +68,8 @@ Equities are calendar creatures: regular hours, pre/post, half-days, holiday sch
 | ADR vs ordinary confusion | Currency and entitlement errors |
 | Using last tick as “close” in thin names | Microstructure noise as signal |
 
-Corporate actions deep dive: [corporate-actions.md](03-market-data/corporate-actions).  
-PIT: [../02-floppydisk/point-in-time-data.md](../02-floppydisk/point-in-time-data.md).
+Corporate actions deep dive: [corporate-actions.md](corporate-actions).  
+PIT: [../02-floppydisk/point-in-time-data.md](02-floppydisk/point-in-time-data).
 
 ---
 
@@ -81,6 +81,6 @@ Equities feed canonical state → features (returns, vol, cross-sectional ranks)
 
 ## 6. Related
 
-- [options.md](03-market-data/options)  
-- [bars.md](03-market-data/bars)  
-- [corporate-actions.md](03-market-data/corporate-actions)  
+- [options.md](options)  
+- [bars.md](bars)  
+- [corporate-actions.md](corporate-actions)  

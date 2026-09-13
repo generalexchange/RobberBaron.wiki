@@ -67,7 +67,7 @@ For Robber Baron research: calibration objectives, distributional transforms, an
 - **Verify** the LICENSE for the pinned release; retain copyright notices.
 - Compatible in spirit with the planned permissive core stack; still not legal advice.
 
-See [license-analysis.md](22-open-source/license-analysis).
+See [license-analysis.md](license-analysis).
 
 ---
 
@@ -96,7 +96,7 @@ Use `scipy.stats` for textbook distributions; `optimize.minimize` for small para
 1. **Proven solvers + domain wrappers.** Robber Baron should own the objective function’s economic meaning; SciPy owns the steps.
 2. **Document convergence criteria** in research artifacts (iteration counts, gradient norms, restart seeds).
 3. **Do not hide failures.** A failed optimize is a result; coercing it into a “best effort” parameter set without flags is misconduct.
-4. **Boundary with QuantLib:** numerical kernels here; instrument schedules/pricing engines there ([quantlib.md](22-open-source/quantlib)).
+4. **Boundary with QuantLib:** numerical kernels here; instrument schedules/pricing engines there ([quantlib.md](quantlib)).
 
 ---
 
@@ -126,7 +126,7 @@ Use `scipy.stats` for textbook distributions; `optimize.minimize` for small para
 
 **High.** SciPy is the default answer to “do we need a custom numerical method?” until profiling or domain constraints say otherwise.
 
-Related: [numpy.md](22-open-source/numpy), [statsmodels.md](22-open-source/statsmodels), [quantlib.md](22-open-source/quantlib), [`../09-options/calibration.md`](../09-options/calibration.md).
+Related: [numpy.md](numpy), [statsmodels.md](statsmodels), [quantlib.md](quantlib), [`../09-options/calibration.md`](09-options/calibration).
 
 ---
 

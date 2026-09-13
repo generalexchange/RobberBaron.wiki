@@ -2,7 +2,7 @@
 
 > **Status:** RESEARCH / PLANNED. Implementation status: **PLANNED**.
 >
-> Brand: **Robber Baron**. Companions: [`../06-machine-learning/ridge.md`](../06-machine-learning/ridge.md), [`../06-machine-learning/lasso.md`](../06-machine-learning/lasso.md), [`../06-machine-learning/elastic-net.md`](../06-machine-learning/elastic-net.md), [`overfitting.md`](07-financial-machine-learning/overfitting), [`../04-statistics/bayesian-statistics.md`](../04-statistics/bayesian-statistics.md).
+> Brand: **Robber Baron**. Companions: [`../06-machine-learning/ridge.md`](06-machine-learning/ridge), [`../06-machine-learning/lasso.md`](06-machine-learning/lasso), [`../06-machine-learning/elastic-net.md`](06-machine-learning/elastic-net), [`overfitting.md`](overfitting), [`../04-statistics/bayesian-statistics.md`](04-statistics/bayesian-statistics).
 
 ---
 
@@ -46,8 +46,8 @@ Equivalent to constrained ERM. Bayesian priors encode \(\Omega\). Pathologies re
 
 ## Related pages
 
-- [`overfitting.md`](07-financial-machine-learning/overfitting)  
-- [`../06-machine-learning/model-selection.md`](../06-machine-learning/model-selection.md)  
+- [`overfitting.md`](overfitting)  
+- [`../06-machine-learning/model-selection.md`](06-machine-learning/model-selection)  
 
 ---
 

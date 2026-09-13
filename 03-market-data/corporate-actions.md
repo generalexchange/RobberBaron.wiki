@@ -65,7 +65,7 @@ Robber Baron should not worship a single vendor “adj close.” Policies must b
 | Spinoffs | Price allocation method? |
 | Mergers | Cash vs stock terms; when switch entity? |
 
-CMS keys include `policy_version` ([../02-floppydisk/canonical-market-state.md](../02-floppydisk/canonical-market-state.md)).
+CMS keys include `policy_version` ([../02-floppydisk/canonical-market-state.md](02-floppydisk/canonical-market-state)).
 
 ---
 
@@ -99,7 +99,7 @@ Splits and some mergers change option contract specifications (strike, multiplie
 
 ## 7. Related
 
-- [equities.md](03-market-data/equities)  
-- [options.md](03-market-data/options)  
-- [../02-floppydisk/point-in-time-data.md](../02-floppydisk/point-in-time-data.md)  
-- [../02-floppydisk/historical-data.md](../02-floppydisk/historical-data.md)  
+- [equities.md](equities)  
+- [options.md](options)  
+- [../02-floppydisk/point-in-time-data.md](02-floppydisk/point-in-time-data)  
+- [../02-floppydisk/historical-data.md](02-floppydisk/historical-data)  

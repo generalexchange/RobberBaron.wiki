@@ -94,9 +94,9 @@ Drawdown diagnostics ≠ profitability.
 
 ## Related
 
-- [expected-shortfall.md](12-risk/expected-shortfall)  
-- [var.md](12-risk/var)  
-- [tail-risk.md](12-risk/tail-risk)  
-- [performance-ratios.md](12-risk/performance-ratios)  
-- [../11-monte-carlo/path-generation.md](../11-monte-carlo/path-generation.md)  
-- [risk-overview.md](12-risk/risk-overview)  
+- [expected-shortfall.md](expected-shortfall)  
+- [var.md](var)  
+- [tail-risk.md](tail-risk)  
+- [performance-ratios.md](performance-ratios)  
+- [../11-monte-carlo/path-generation.md](11-monte-carlo/path-generation)  
+- [risk-overview.md](risk-overview)  

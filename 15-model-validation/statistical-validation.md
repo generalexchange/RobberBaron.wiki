@@ -2,7 +2,7 @@
 
 > **Status:** RESEARCH / PLANNED. Implementation status: **PLANNED**.  
 > **Brand:** Robber Baron  
-> **Companions:** [`statistical-significance.md`](15-model-validation/statistical-significance), [`calibration.md`](15-model-validation/calibration), [`baselines.md`](15-model-validation/baselines)
+> **Companions:** [`statistical-significance.md`](statistical-significance), [`calibration.md`](calibration), [`baselines.md`](baselines)
 
 ---
 
@@ -66,9 +66,9 @@ For forecasts \(\hat F_t\) of \(Y_{t+h}\), expected score \(S(\hat F, Y)\). Skil
 
 ## Related pages
 
-- [`economic-validation.md`](15-model-validation/economic-validation)  
-- [`../04-statistics/hypothesis-testing.md`](../04-statistics/hypothesis-testing.md)  
-- [`../07-financial-machine-learning/probability-forecasting.md`](../07-financial-machine-learning/probability-forecasting.md)  
+- [`economic-validation.md`](economic-validation)  
+- [`../04-statistics/hypothesis-testing.md`](04-statistics/hypothesis-testing)  
+- [`../07-financial-machine-learning/probability-forecasting.md`](07-financial-machine-learning/probability-forecasting)  
 
 ---
 

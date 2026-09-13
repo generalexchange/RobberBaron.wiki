@@ -63,7 +63,7 @@ It addresses the “pandas is elegant until the panel is huge” problem.
 - **Verify** the LICENSE file for the exact version pinned.
 - Generally integration-friendly for a planned permissive core; still not legal advice.
 
-See [license-analysis.md](22-open-source/license-analysis).
+See [license-analysis.md](license-analysis).
 
 ---
 
@@ -82,7 +82,7 @@ Use Polars for large CSV/Parquet loads and group aggregations where pandas feels
 ### Level 3 — Deep
 
 - Design pipelines as **query plans** with known schemas at each stage.
-- Benchmark against DuckDB SQL for the same workload ([duckdb.md](22-open-source/duckdb))—sometimes SQL wins on clarity.
+- Benchmark against DuckDB SQL for the same workload ([duckdb.md](duckdb))—sometimes SQL wins on clarity.
 - Avoid dual-writing the same feature logic in pandas *and* Polars without tests proving equivalence.
 
 ---
@@ -121,7 +121,7 @@ Use Polars for large CSV/Parquet loads and group aggregations where pandas feels
 
 **High as optional sibling** to pandas in the conceptual stack. Not mandatory on day one of research tooling, but strategically important for scale.
 
-Related: [pandas.md](22-open-source/pandas), [duckdb.md](22-open-source/duckdb), [comparison-matrix.md](22-open-source/comparison-matrix).
+Related: [pandas.md](pandas), [duckdb.md](duckdb), [comparison-matrix.md](comparison-matrix).
 
 ---
 

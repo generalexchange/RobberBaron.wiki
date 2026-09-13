@@ -65,9 +65,9 @@ These are review failures even before code exists.
 
 ## Related docs
 
-- [testing.md](19-developer/testing)  
-- [security.md](19-developer/security)  
-- [`../00-overview/current-state.md`](../00-overview/current-state.md)  
+- [testing.md](testing)  
+- [security.md](security)  
+- [`../00-overview/current-state.md`](00-overview/current-state)  
 
 ---
 

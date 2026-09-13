@@ -1,4 +1,4 @@
-# Foundational Papers
+﻿# Foundational Papers
 
 > **Status:** RESEARCH survey  
 > **As of:** documentation pass 2026-09
@@ -68,4 +68,4 @@
 
 ## How to cite in Robber Baron docs
 
-Use author–year–title in prose; put DOI/URL in [`../24-references/sources.yaml`](../24-references/sources.yaml) when known. Prefer PRIMARY sources when naming algorithms (e.g., “Heston (1993) SV”).
+Use author–year–title in prose; put DOI/URL in [`../24-references/sources.yaml`](24-references/sources.yaml) when known. Prefer PRIMARY sources when naming algorithms (e.g., “Heston (1993) SV”).

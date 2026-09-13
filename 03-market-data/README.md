@@ -21,23 +21,23 @@ Status badges on each page mark knowledge vs ingestion readiness.
 
 | Document | Focus |
 |----------|-------|
-| [equities.md](03-market-data/equities) | Shares, sessions, universes |
-| [options.md](03-market-data/options) | Chains, quotes, strategy hooks |
-| [futures.md](03-market-data/futures) | Term structure, rolls |
-| [fixed-income.md](03-market-data/fixed-income) | Bonds, curves, conventions |
-| [fx.md](03-market-data/fx) | Pairs, forwards, fixings |
-| [commodities.md](03-market-data/commodities) | Curves, seasonality, inventories |
-| [crypto.md](03-market-data/crypto) | Venue fragmentation, perps |
+| [equities.md](equities) | Shares, sessions, universes |
+| [options.md](options) | Chains, quotes, strategy hooks |
+| [futures.md](futures) | Term structure, rolls |
+| [fixed-income.md](fixed-income) | Bonds, curves, conventions |
+| [fx.md](fx) | Pairs, forwards, fixings |
+| [commodities.md](commodities) | Curves, seasonality, inventories |
+| [crypto.md](crypto) | Venue fragmentation, perps |
 
 ## Market structure & representations
 
 | Document | Focus |
 |----------|-------|
-| [market-microstructure.md](03-market-data/market-microstructure) | Books, fees, auctions, impact |
-| [order-flow.md](03-market-data/order-flow) | Flow features and interpretation hazards |
-| [tick-data.md](03-market-data/tick-data) | Fine-grained trades/quotes |
-| [bars.md](03-market-data/bars) | Aggregation policies |
-| [corporate-actions.md](03-market-data/corporate-actions) | Splits, dividends, M&amp;A clocks |
+| [market-microstructure.md](market-microstructure) | Books, fees, auctions, impact |
+| [order-flow.md](order-flow) | Flow features and interpretation hazards |
+| [tick-data.md](tick-data) | Fine-grained trades/quotes |
+| [bars.md](bars) | Aggregation policies |
+| [corporate-actions.md](corporate-actions) | Splits, dividends, M&amp;A clocks |
 
 ---
 
@@ -45,9 +45,9 @@ Status badges on each page mark knowledge vs ingestion readiness.
 
 These domains only become trustworthy under Floppydisk PIT, provenance, quality, and versioning:
 
-- [../02-floppydisk/point-in-time-data.md](../02-floppydisk/point-in-time-data.md)  
-- [../02-floppydisk/data-layer.md](../02-floppydisk/data-layer.md)  
-- [../01-architecture/architecture.md](../01-architecture/architecture.md)  
+- [../02-floppydisk/point-in-time-data.md](02-floppydisk/point-in-time-data)  
+- [../02-floppydisk/data-layer.md](02-floppydisk/data-layer)  
+- [../01-architecture/architecture.md](01-architecture/architecture)  
 
 ---
 

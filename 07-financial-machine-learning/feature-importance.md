@@ -2,7 +2,7 @@
 
 > **Status:** RESEARCH / PLANNED. Implementation status: **PLANNED**.
 >
-> Brand: **Robber Baron**. Companions: [`features.md`](07-financial-machine-learning/features), [`causality-vs-prediction.md`](07-financial-machine-learning/causality-vs-prediction), [`../06-machine-learning/feature-selection.md`](../06-machine-learning/feature-selection.md), [`../06-machine-learning/random-forests.md`](../06-machine-learning/random-forests.md), [`multiple-testing.md`](07-financial-machine-learning/multiple-testing).
+> Brand: **Robber Baron**. Companions: [`features.md`](features), [`causality-vs-prediction.md`](causality-vs-prediction), [`../06-machine-learning/feature-selection.md`](06-machine-learning/feature-selection), [`../06-machine-learning/random-forests.md`](06-machine-learning/random-forests), [`multiple-testing.md`](multiple-testing).
 
 ---
 
@@ -42,8 +42,8 @@ Permutation importance estimates increase in loss when breaking \(X_j\)’s rela
 
 ## Related pages
 
-- [`leakage.md`](07-financial-machine-learning/leakage)  
-- [`causality-vs-prediction.md`](07-financial-machine-learning/causality-vs-prediction)  
+- [`leakage.md`](leakage)  
+- [`causality-vs-prediction.md`](causality-vs-prediction)  
 
 ---
 

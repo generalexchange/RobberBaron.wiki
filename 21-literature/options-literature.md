@@ -1,4 +1,4 @@
-# Options Literature
+﻿# Options Literature
 
 > **Status:** RESEARCH survey  
 > **As of:** documentation pass 2026-09

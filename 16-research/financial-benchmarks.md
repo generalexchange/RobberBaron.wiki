@@ -2,7 +2,7 @@
 
 > **Status:** RESEARCH / PLANNED. Implementation status: **PLANNED**.  
 > **Brand:** Robber Baron  
-> **Companions:** [`benchmark-suite.md`](16-research/benchmark-suite), [`../03-market-data/`](../03-market-data/), [`../07-financial-machine-learning/`](../07-financial-machine-learning/)
+> **Companions:** [`benchmark-suite.md`](benchmark-suite), [`../03-market-data/`](03-market-data/), [`../07-financial-machine-learning/`](07-financial-machine-learning/)
 
 ---
 
@@ -38,8 +38,8 @@ Each task specifies law of evaluation data, admissible info sets, and score \(S\
 
 ## Related pages
 
-- [`../15-model-validation/calibration.md`](../15-model-validation/calibration.md)  
-- [`../14-backtesting/transaction-costs.md`](../14-backtesting/transaction-costs.md)  
+- [`../15-model-validation/calibration.md`](15-model-validation/calibration)  
+- [`../14-backtesting/transaction-costs.md`](14-backtesting/transaction-costs)  
 
 ---
 

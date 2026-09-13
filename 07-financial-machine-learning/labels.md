@@ -2,7 +2,7 @@
 
 > **Status:** RESEARCH / PLANNED label builders. Implementation status: **PLANNED**.
 >
-> Brand: **Robber Baron**. Companions: [`features.md`](07-financial-machine-learning/features), [`leakage.md`](07-financial-machine-learning/leakage), [`purged-cv.md`](07-financial-machine-learning/purged-cv), [`../06-machine-learning/classification.md`](../06-machine-learning/classification.md), [`../03-market-data/bars.md`](../03-market-data/bars.md).
+> Brand: **Robber Baron**. Companions: [`features.md`](features), [`leakage.md`](leakage), [`purged-cv.md`](purged-cv), [`../06-machine-learning/classification.md`](06-machine-learning/classification), [`../03-market-data/bars.md`](03-market-data/bars).
 >
 > **Citation note:** Triple-barrier and meta-labeling ideas are associated with López de Prado (2018) and related talks/papers. Below is an **original conceptual explanation** for Robber Baron researchers—not a reproduction of book prose, figures, or code.
 
@@ -57,7 +57,7 @@ Primary model proposes a side (or trade candidate). A secondary model predicts w
 
 ## Mathematical View
 
-Labels are maps \(L: \text{paths}\times\text{config}\to \mathcal{Y}\). Overlap: if \(L_t\) and \(L_{t+1}\) share future path segments, \(\mathrm{Cov}(L_t,L_{t+1})\neq 0\) strongly—hence purged CV ([`purged-cv.md`](07-financial-machine-learning/purged-cv)).
+Labels are maps \(L: \text{paths}\times\text{config}\to \mathcal{Y}\). Overlap: if \(L_t\) and \(L_{t+1}\) share future path segments, \(\mathrm{Cov}(L_t,L_{t+1})\neq 0\) strongly—hence purged CV ([`purged-cv.md`](purged-cv)).
 
 Sample weights may downweight overlapping or trivial barriers—weighting schemes are RESEARCH choices to pre-register.
 
@@ -88,9 +88,9 @@ Label base rates stable enough? Era shifts? Barrier touch frequencies by regime?
 
 ## Related pages
 
-- [`embargo.md`](07-financial-machine-learning/embargo)  
-- [`probability-forecasting.md`](07-financial-machine-learning/probability-forecasting)  
-- [`../05-time-series/mean-reversion.md`](../05-time-series/mean-reversion.md)  
+- [`embargo.md`](embargo)  
+- [`probability-forecasting.md`](probability-forecasting)  
+- [`../05-time-series/mean-reversion.md`](05-time-series/mean-reversion)  
 
 ---
 

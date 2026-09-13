@@ -2,7 +2,7 @@
 
 > **Status:** RESEARCH / PLANNED. Implementation status: **PLANNED**.  
 > **Brand:** Robber Baron  
-> **Companions:** [`../00-overview/research-methodology.md`](../00-overview/research-methodology.md), [`hypothesis-development.md`](16-research/hypothesis-development), [`experiment-registry.md`](16-research/experiment-registry)
+> **Companions:** [`../00-overview/research-methodology.md`](00-overview/research-methodology), [`hypothesis-development.md`](hypothesis-development), [`experiment-registry.md`](experiment-registry)
 
 ---
 
@@ -31,7 +31,7 @@ flowchart LR
 
 | Stage | Primary artifact |
 |-------|------------------|
-| Question | Entry in [`research-questions.md`](16-research/research-questions) style |
+| Question | Entry in [`research-questions.md`](research-questions) style |
 | Hypothesis | Hypothesis block on experiment card |
 | Design | Protocol hash |
 | Execute | Run records + provenance |
@@ -39,7 +39,7 @@ flowchart LR
 | Archive | Immutable bundle |
 | Decide | accept / reject / park / revise |
 
-Operational details: tracking ([`experiment-tracking.md`](16-research/experiment-tracking)), notebooks ([`research-notebooks.md`](16-research/research-notebooks)), lineage ([`research-lineage.md`](16-research/research-lineage)).
+Operational details: tracking ([`experiment-tracking.md`](experiment-tracking)), notebooks ([`research-notebooks.md`](research-notebooks)), lineage ([`research-lineage.md`](research-lineage)).
 
 ---
 
@@ -59,8 +59,8 @@ Workflow is a state machine over claims \(C_t\) with transitions gated by predic
 
 ## Related pages
 
-- [`../15-model-validation/validation-framework.md`](../15-model-validation/validation-framework.md)  
-- [`research-disclaimer.md`](16-research/research-disclaimer)  
+- [`../15-model-validation/validation-framework.md`](15-model-validation/validation-framework)  
+- [`research-disclaimer.md`](research-disclaimer)  
 
 ---
 

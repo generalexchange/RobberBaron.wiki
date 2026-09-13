@@ -2,7 +2,7 @@
 
 > **Status:** RESEARCH / PLANNED. Implementation status: **PLANNED**.  
 > **Brand:** Robber Baron  
-> **Companions:** [`execution-assumptions.md`](14-backtesting/execution-assumptions), [`slippage.md`](14-backtesting/slippage), [`liquidity.md`](14-backtesting/liquidity), [`event-driven-backtesting.md`](14-backtesting/event-driven-backtesting)
+> **Companions:** [`execution-assumptions.md`](execution-assumptions), [`slippage.md`](slippage), [`liquidity.md`](liquidity), [`event-driven-backtesting.md`](event-driven-backtesting)
 
 ---
 
@@ -11,7 +11,7 @@
 An **execution model** is the software (or mathematical) component that turns portfolio intents into simulated fills and costs under a named assumption set. It is the bridge between “I want this position” and “here is what the ledger did.”
 
 > **IMPORTANT**
-> Robber Baron is not a broker. The execution model is for **research evaluation**, not order routing to live markets. See [`../26-policies/brokerage-boundary.md`](../26-policies/brokerage-boundary.md).
+> Robber Baron is not a broker. The execution model is for **research evaluation**, not order routing to live markets. See [`../26-policies/brokerage-boundary.md`](26-policies/brokerage-boundary).
 
 ---
 
@@ -81,9 +81,9 @@ Robber Baron will version \(\theta\) and forbid silent mutation mid-search.
 
 ## Related pages
 
-- [`transaction-costs.md`](14-backtesting/transaction-costs)  
-- [`../11-monte-carlo/ml-monte-carlo.md`](../11-monte-carlo/ml-monte-carlo.md)  
-- [`../17-strategy-marketplace/signal-consumption.md`](../17-strategy-marketplace/signal-consumption.md)  
+- [`transaction-costs.md`](transaction-costs)  
+- [`../11-monte-carlo/ml-monte-carlo.md`](11-monte-carlo/ml-monte-carlo)  
+- [`../17-strategy-marketplace/signal-consumption.md`](17-strategy-marketplace/signal-consumption)  
 
 ---
 

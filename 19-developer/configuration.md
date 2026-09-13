@@ -89,9 +89,9 @@ Every research run should persist:
 
 ## Related docs
 
-- [security.md](19-developer/security)  
-- [api.md](19-developer/api)  
-- [`../02-floppydisk/`](../02-floppydisk/)  
+- [security.md](security)  
+- [api.md](api)  
+- [`../02-floppydisk/`](02-floppydisk/)  
 
 ---
 

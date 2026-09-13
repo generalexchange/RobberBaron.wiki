@@ -2,7 +2,7 @@
 
 > **Status:** RESEARCH / PLANNED. Implementation status: **PLANNED**.
 >
-> Brand: **Robber Baron**. Companions: [`ridge.md`](06-machine-learning/ridge), [`elastic-net.md`](06-machine-learning/elastic-net), [`feature-selection.md`](06-machine-learning/feature-selection), [`../04-statistics/regression.md`](../04-statistics/regression.md), [`../07-financial-machine-learning/regularization.md`](../07-financial-machine-learning/regularization.md).
+> Brand: **Robber Baron**. Companions: [`ridge.md`](ridge), [`elastic-net.md`](elastic-net), [`feature-selection.md`](feature-selection), [`../04-statistics/regression.md`](04-statistics/regression), [`../07-financial-machine-learning/regularization.md`](07-financial-machine-learning/regularization).
 
 ---
 
@@ -84,9 +84,9 @@ Low–moderate; path algorithms efficient for large \(p\).
 
 ## Related pages
 
-- [`ridge.md`](06-machine-learning/ridge)  
-- [`elastic-net.md`](06-machine-learning/elastic-net)  
-- [`feature-selection.md`](06-machine-learning/feature-selection)  
+- [`ridge.md`](ridge)  
+- [`elastic-net.md`](elastic-net)  
+- [`feature-selection.md`](feature-selection)  
 
 ---
 

@@ -50,4 +50,4 @@ Place strikes on \(\hat{F}\) quantiles; compare short strangle vs iron condor (c
 
 ## Related
 
-- [straddle.md](10-strategies/straddle) · [iron-condor.md](10-strategies/iron-condor)  
+- [straddle.md](straddle) · [iron-condor.md](iron-condor)  

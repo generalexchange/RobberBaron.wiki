@@ -2,7 +2,7 @@
 
 > **Status:** RESEARCH / PLANNED. Implementation status: **PLANNED**.
 >
-> Brand: **Robber Baron**. Companions: [`probability-forecasting.md`](07-financial-machine-learning/probability-forecasting), [`walk-forward-validation.md`](07-financial-machine-learning/walk-forward-validation), [`model-drift.md`](07-financial-machine-learning/model-drift), [`../04-statistics/confidence-intervals.md`](../04-statistics/confidence-intervals.md).
+> Brand: **Robber Baron**. Companions: [`probability-forecasting.md`](probability-forecasting), [`walk-forward-validation.md`](walk-forward-validation), [`model-drift.md`](model-drift), [`../04-statistics/confidence-intervals.md`](04-statistics/confidence-intervals).
 
 ---
 
@@ -41,8 +41,8 @@ Perfect calibration: \(\mathbb{E}[Y\mid \hat p]= \hat p\) a.s. Empirical: bin \(
 
 ## Related pages
 
-- [`probability-forecasting.md`](07-financial-machine-learning/probability-forecasting)  
-- [`../06-machine-learning/classification.md`](../06-machine-learning/classification.md)  
+- [`probability-forecasting.md`](probability-forecasting)  
+- [`../06-machine-learning/classification.md`](06-machine-learning/classification)  
 
 ---
 

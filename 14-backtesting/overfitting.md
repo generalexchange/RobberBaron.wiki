@@ -2,7 +2,7 @@
 
 > **Status:** RESEARCH / PLANNED. Implementation status: **PLANNED**.  
 > **Brand:** Robber Baron  
-> **Companions:** [`../07-financial-machine-learning/overfitting.md`](../07-financial-machine-learning/overfitting.md), [`data-snooping.md`](14-backtesting/data-snooping), [`failure-modes.md`](14-backtesting/failure-modes)
+> **Companions:** [`../07-financial-machine-learning/overfitting.md`](07-financial-machine-learning/overfitting), [`data-snooping.md`](data-snooping), [`failure-modes.md`](failure-modes)
 
 ---
 
@@ -13,7 +13,7 @@ In backtesting, **overfitting** means the decision rule has been tuned so tightl
 The equity curve becomes a sculpture of the past.
 
 > **IMPORTANT**
-> This page focuses on *simulation* overfitting. Broader ML overfitting is covered in [`../07-financial-machine-learning/overfitting.md`](../07-financial-machine-learning/overfitting.md).
+> This page focuses on *simulation* overfitting. Broader ML overfitting is covered in [`../07-financial-machine-learning/overfitting.md`](07-financial-machine-learning/overfitting).
 
 ---
 
@@ -37,9 +37,9 @@ The equity curve becomes a sculpture of the past.
 
 ### Defenses
 
-- Nested walk-forward ([`walk-forward.md`](14-backtesting/walk-forward))  
+- Nested walk-forward ([`walk-forward.md`](walk-forward))  
 - Parameter stability plots  
-- Complexity penalties ([`../15-model-validation/model-complexity.md`](../15-model-validation/model-complexity.md))  
+- Complexity penalties ([`../15-model-validation/model-complexity.md`](15-model-validation/model-complexity))  
 - Economic friction stress  
 - Baselines that are hard to beat honestly  
 
@@ -62,7 +62,7 @@ where \(M\) counts search multiplicity. Robber Baron will implement documented h
 
 ## Robber Baron use case (PLANNED)
 
-**Intent:** Strategy score incorporates complexity and search burden; high backtest Sharpe alone cannot reach high verification tiers. See [`../15-model-validation/strategy-score.md`](../15-model-validation/strategy-score.md).
+**Intent:** Strategy score incorporates complexity and search burden; high backtest Sharpe alone cannot reach high verification tiers. See [`../15-model-validation/strategy-score.md`](15-model-validation/strategy-score).
 
 **Implementation status:** **PLANNED**.
 
@@ -70,8 +70,8 @@ where \(M\) counts search multiplicity. Robber Baron will implement documented h
 
 ## Related pages
 
-- [`selection-bias.md`](14-backtesting/selection-bias)  
-- [`../15-model-validation/robustness.md`](../15-model-validation/robustness.md)  
+- [`selection-bias.md`](selection-bias)  
+- [`../15-model-validation/robustness.md`](15-model-validation/robustness)  
 
 ---
 

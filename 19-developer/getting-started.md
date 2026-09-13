@@ -26,7 +26,7 @@
 
 You do **not** need a local build toolchain to contribute to documentation. For eventual code work (PLANNED), expect:
 
-- Comfort with quantitative finance concepts at glossary level ([`../23-glossary/`](../23-glossary/))
+- Comfort with quantitative finance concepts at glossary level ([`../23-glossary/`](23-glossary/))
 - Familiarity with Python scientific stack concepts (NumPy → SciPy → pandas/Polars → statsmodels → scikit-learn)
 - Willingness to treat Monte Carlo and risk as first-class, not afterthoughts
 - Discipline around point-in-time data and leakage (see financial ML docs)
@@ -37,11 +37,11 @@ Optional later (when code lands): Rust toolchain, Apple Core ML tooling for on-d
 
 ## First hour reading path
 
-1. [`../00-overview/current-state.md`](../00-overview/current-state.md) — calibrate what exists  
-2. [`../00-overview/what-is-robber-baron.md`](../00-overview/what-is-robber-baron.md) — product definition  
-3. [`../00-overview/philosophy.md`](../00-overview/philosophy.md) — claim discipline  
-4. [`../01-architecture/architecture.md`](../01-architecture/architecture.md) — planned system shape  
-5. This section’s [implementation-map.md](19-developer/implementation-map) — where modules *will* live  
+1. [`../00-overview/current-state.md`](00-overview/current-state) — calibrate what exists  
+2. [`../00-overview/what-is-robber-baron.md`](00-overview/what-is-robber-baron) — product definition  
+3. [`../00-overview/philosophy.md`](00-overview/philosophy) — claim discipline  
+4. [`../01-architecture/architecture.md`](01-architecture/architecture) — planned system shape  
+5. This section’s [implementation-map.md](implementation-map) — where modules *will* live  
 6. Pick a domain deep-dive matching your interest (options, MC, risk, or financial ML)
 
 ```mermaid
@@ -78,9 +78,9 @@ Until then, treat any command blocks in other docs as **illustrative intent**, n
 | Mode | How to help now |
 |------|-----------------|
 | Documentation | Improve clarity, fix contradictions, add citations |
-| Literature / survey | Expand [`../21-literature/`](../21-literature/) and [`../24-references/`](../24-references/) with honest summaries |
+| Literature / survey | Expand [`../21-literature/`](21-literature/) and [`../24-references/`](24-references/) with honest summaries |
 | Open-source survey | Keep license notes accurate; mark “verify before vendoring” |
-| Case studies | Narrative failure modes and research discipline ([`../20-case-studies/`](../20-case-studies/)) |
+| Case studies | Narrative failure modes and research discipline ([`../20-case-studies/`](20-case-studies/)) |
 | Spec sharpening | Tighten PLANNED interfaces in this section without inventing implementations |
 
 ---
@@ -97,9 +97,9 @@ Until then, treat any command blocks in other docs as **illustrative intent**, n
 
 ## Next documents
 
-- [documentation-system.md](19-developer/documentation-system) — labels and doc hygiene  
-- [python.md](19-developer/python) / [rust.md](19-developer/rust) / [coreml.md](19-developer/coreml) — language conventions  
-- [`../22-open-source/README.md`](../22-open-source/README.md) — stack and licenses  
+- [documentation-system.md](documentation-system) — labels and doc hygiene  
+- [python.md](python) / [rust.md](rust) / [coreml.md](coreml) — language conventions  
+- [`../22-open-source/README.md`](22-open-source/README) — stack and licenses  
 
 ---
 

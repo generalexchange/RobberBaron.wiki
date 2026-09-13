@@ -26,7 +26,7 @@ In Robber Baron language: LHS is a map-drawing tool for **uncertainty quantifica
 | Parameter UQ | \((\mu,\sigma,\lambda,\ldots)\) | Model-risk / sensitivity grids |
 | Noise design | Uniform → Gaussian factors | Mild variance reduction vs IID |
 
-For path finance with \(d=\) (factors × time steps) large, plain LHS often loses to well-designed [quasi-monte-carlo.md](11-monte-carlo/quasi-monte-carlo) with Brownian bridging. Prefer LHS for **parameter** hypercubes and low-\(d\) scenario designs.
+For path finance with \(d=\) (factors × time steps) large, plain LHS often loses to well-designed [quasi-monte-carlo.md](quasi-monte-carlo) with Brownian bridging. Prefer LHS for **parameter** hypercubes and low-\(d\) scenario designs.
 
 ```mermaid
 flowchart LR
@@ -89,7 +89,7 @@ Map to target margins: \(X^{(i)}_j=F_j^{-1}(U^{(i)}_j)\). For expectation estima
 ## How Robber Baron Might Use This (PLANNED)
 
 - Build model-risk hypercubes around forecast generators (vol, jump, drift knobs) feeding strategy evaluation.  
-- Couple with [sensitivity-analysis.md](../12-risk/sensitivity-analysis.md) and [scenario-analysis.md](../12-risk/scenario-analysis.md).  
+- Couple with [sensitivity-analysis.md](12-risk/sensitivity-analysis) and [scenario-analysis.md](12-risk/scenario-analysis).  
 - Prefer QMC + bridging for high-dimensional path integrals; prefer LHS for parameter UQ.  
 - Report designs and nested \(K\); never claim LHS “proves” an edge.
 
@@ -99,9 +99,9 @@ Verification of the UQ pipeline ≠ profitability.
 
 ## Related
 
-- [stratified-sampling.md](11-monte-carlo/stratified-sampling)  
-- [quasi-monte-carlo.md](11-monte-carlo/quasi-monte-carlo)  
-- [variance-reduction.md](11-monte-carlo/variance-reduction)  
-- [../12-risk/model-risk.md](../12-risk/model-risk.md)  
-- [../12-risk/sensitivity-analysis.md](../12-risk/sensitivity-analysis.md)  
-- [monte-carlo-overview.md](11-monte-carlo/monte-carlo-overview)  
+- [stratified-sampling.md](stratified-sampling)  
+- [quasi-monte-carlo.md](quasi-monte-carlo)  
+- [variance-reduction.md](variance-reduction)  
+- [../12-risk/model-risk.md](12-risk/model-risk)  
+- [../12-risk/sensitivity-analysis.md](12-risk/sensitivity-analysis)  
+- [monte-carlo-overview.md](monte-carlo-overview)  

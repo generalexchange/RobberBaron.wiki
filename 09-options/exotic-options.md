@@ -53,6 +53,6 @@ where \(\mathbf{Z}\) may include other risk factors. Identification and hedging 
 
 ## Related
 
-- [barrier-options.md](09-options/barrier-options)  
-- [payoff-functions.md](09-options/payoff-functions)  
-- [../10-strategies/multi-leg-strategies.md](../10-strategies/multi-leg-strategies.md)  
+- [barrier-options.md](barrier-options)  
+- [payoff-functions.md](payoff-functions)  
+- [../10-strategies/multi-leg-strategies.md](10-strategies/multi-leg-strategies)  

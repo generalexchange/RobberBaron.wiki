@@ -17,7 +17,7 @@
 | Vega | Sensitivity to volatility |
 | Rho | Sensitivity to interest rates |
 
-Higher-order Greeks (vanna, volga, …) matter when shocks are large or when hedging is incomplete—see [higher-order-greeks.md](09-options/higher-order-greeks).
+Higher-order Greeks (vanna, volga, …) matter when shocks are large or when hedging is incomplete—see [higher-order-greeks.md](higher-order-greeks).
 
 ---
 
@@ -86,6 +86,6 @@ Under BS dynamics and continuous delta-hedging, the \((dS)^2\) term interacts wi
 
 ## Related
 
-- [delta.md](09-options/delta) · [gamma.md](09-options/gamma) · [theta.md](09-options/theta) · [vega.md](09-options/vega) · [rho.md](09-options/rho)  
-- [higher-order-greeks.md](09-options/higher-order-greeks)  
-- [black-scholes.md](09-options/black-scholes)  
+- [delta.md](delta) · [gamma.md](gamma) · [theta.md](theta) · [vega.md](vega) · [rho.md](rho)  
+- [higher-order-greeks.md](higher-order-greeks)  
+- [black-scholes.md](black-scholes)  

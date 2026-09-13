@@ -78,7 +78,7 @@ For options, spread \(s(K,\tau)\) often increases with moneyness distance and de
 
 - Cost model module required for strategy evaluation badges.  
 - Liquidity stress column beside ES.  
-- Cross-link [../14-backtesting/liquidity.md](../14-backtesting/liquidity.md) and [../14-backtesting/slippage.md](../14-backtesting/slippage.md).  
+- Cross-link [../14-backtesting/liquidity.md](14-backtesting/liquidity) and [../14-backtesting/slippage.md](14-backtesting/slippage).  
 - Treat capacity as RESEARCH unknown unless measured.
 
 Liquidity honesty ≠ profitability.
@@ -87,8 +87,8 @@ Liquidity honesty ≠ profitability.
 
 ## Related
 
-- [options-risk.md](12-risk/options-risk)  
-- [stress-testing.md](12-risk/stress-testing)  
-- [../14-backtesting/transaction-costs.md](../14-backtesting/transaction-costs.md)  
-- [../14-backtesting/liquidity.md](../14-backtesting/liquidity.md)  
-- [risk-overview.md](12-risk/risk-overview)  
+- [options-risk.md](options-risk)  
+- [stress-testing.md](stress-testing)  
+- [../14-backtesting/transaction-costs.md](14-backtesting/transaction-costs)  
+- [../14-backtesting/liquidity.md](14-backtesting/liquidity)  
+- [risk-overview.md](risk-overview)  

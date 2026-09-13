@@ -32,5 +32,5 @@ General.exchange is the product surface for users. It needs research outputs (th
 
 ## Related
 
-- [../service-boundaries.md](../service-boundaries.md)  
-- [ADR-002](01-architecture/adr/ADR-002-robber-baron-owns-quant-computation)  
+- [../service-boundaries.md](service-boundaries)  
+- [ADR-002](ADR-002-robber-baron-owns-quant-computation)  

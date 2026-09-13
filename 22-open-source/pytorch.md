@@ -62,7 +62,7 @@ Role in RB: optional DL path feeding **forecast distributions**, not order route
 
 - **Commonly cited:** BSD-style (PyTorch license family)—**verify** the exact LICENSE for the version you pin.
 - Retain notices; track third-party CUDA/cuDNN terms separately when distributing binaries.
-- See [license-analysis.md](22-open-source/license-analysis).
+- See [license-analysis.md](license-analysis).
 
 ---
 
@@ -91,7 +91,7 @@ Use PyTorch only after sklearn/boosting baselines exist; train a small MLP on st
 1. **DL is a module, not the identity of Robber Baron.**
 2. **Export boundaries matter:** research PyTorch → validated forecast artifact → strategy layer.
 3. **Determinism settings** are part of the protocol when claiming reproducibility.
-4. **JAX vs PyTorch:** pick one primary DL stack for the team unless there is a clear split (see [jax.md](22-open-source/jax)).
+4. **JAX vs PyTorch:** pick one primary DL stack for the team unless there is a clear split (see [jax.md](jax)).
 
 ---
 
@@ -118,7 +118,7 @@ Use PyTorch only after sklearn/boosting baselines exist; train a small MLP on st
 
 **Medium–high optional.** Central if deep forecasting becomes a research pillar; otherwise keep classical stack primary.
 
-Related: [jax.md](22-open-source/jax), [scikit-learn.md](22-open-source/scikit-learn), [`../06-machine-learning/transformers.md`](../06-machine-learning/transformers.md), ADR-006 / ADR-008.
+Related: [jax.md](jax), [scikit-learn.md](scikit-learn), [`../06-machine-learning/transformers.md`](06-machine-learning/transformers), ADR-006 / ADR-008.
 
 ---
 

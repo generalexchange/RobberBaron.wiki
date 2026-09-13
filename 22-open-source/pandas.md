@@ -63,7 +63,7 @@ It is the ergonomic layer between raw arrays and statistical/ML estimators.
 
 - **Commonly cited:** BSD-style (permissive).
 - **Verify** pinned release LICENSE; retain notices.
-- See [license-analysis.md](22-open-source/license-analysis).
+- See [license-analysis.md](license-analysis).
 
 ---
 
@@ -123,7 +123,7 @@ Load bars, set a DatetimeIndex, compute returns with explicit `pct_change` and d
 
 **Very high** for research prototyping and for teaching the stack slogan in human-readable form.
 
-Related: [polars.md](22-open-source/polars), [duckdb.md](22-open-source/duckdb), [`../02-floppydisk/point-in-time-data.md`](../02-floppydisk/point-in-time-data.md), [`../07-financial-machine-learning/leakage.md`](../07-financial-machine-learning/leakage.md).
+Related: [polars.md](polars), [duckdb.md](duckdb), [`../02-floppydisk/point-in-time-data.md`](02-floppydisk/point-in-time-data), [`../07-financial-machine-learning/leakage.md`](07-financial-machine-learning/leakage).
 
 ---
 

@@ -59,7 +59,7 @@ It operationalizes the boosting lineage popularized by Friedman (2001).
 
 - **Commonly cited:** Apache-2.0.
 - Keep NOTICE/attribution; verify pinned release.
-- See [license-analysis.md](22-open-source/license-analysis).
+- See [license-analysis.md](license-analysis).
 
 ---
 
@@ -86,8 +86,8 @@ Compare XGBoost classifier/regressor to logistic/Elastic Net under one walk-forw
 ## Architecture lessons
 
 1. **Boosting is a learner, not a strategy.**
-2. **Pair with Optuna carefully**—outer-loop HPO needs nested validation ([optuna.md](22-open-source/optuna)).
-3. **LightGBM vs XGBoost:** evaluate empirically; don’t dual-maintain forever without reason ([lightgbm.md](22-open-source/lightgbm)).
+2. **Pair with Optuna carefully**—outer-loop HPO needs nested validation ([optuna.md](optuna)).
+3. **LightGBM vs XGBoost:** evaluate empirically; don’t dual-maintain forever without reason ([lightgbm.md](lightgbm)).
 4. **RB owns labels, costs, and validation**; XGBoost owns trees.
 
 ---
@@ -113,7 +113,7 @@ Compare XGBoost classifier/regressor to logistic/Elastic Net under one walk-forw
 
 **High optional** for classical financial ML feature sets.
 
-Related: [lightgbm.md](22-open-source/lightgbm), [scikit-learn.md](22-open-source/scikit-learn), [optuna.md](22-open-source/optuna), [`../07-financial-machine-learning/`](../07-financial-machine-learning/).
+Related: [lightgbm.md](lightgbm), [scikit-learn.md](scikit-learn), [optuna.md](optuna), [`../07-financial-machine-learning/`](07-financial-machine-learning/).
 
 ---
 

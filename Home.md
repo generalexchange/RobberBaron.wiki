@@ -12,7 +12,7 @@
 
 **GS Quant note:** Robber Baron studies GS Quant ([Apache-2.0](https://github.com/goldmansachs/gs-quant)) as an architectural reference. **Not** affiliated with or endorsed by Goldman Sachs. Never copy proprietary GS material. Never say “Goldman Sachs-grade.”
 
-Root product README: [`../README.md`](https://github.com/generalexchange/RobberBaron/blob/main/README.md).
+Root product README: [`../README.md`](README).
 
 ---
 
@@ -50,33 +50,33 @@ flowchart LR
 
 | # | Section | Path | Role |
 |---|---------|------|------|
-| 00 | Overview | [`00-overview/`](00-overview/README) | What RB is; current state; philosophy |
-| 01 | Architecture | [`01-architecture/`](01-architecture/README) | System design + ADRs |
-| 02 | Floppydisk | [`02-floppydisk/`](02-floppydisk/README) | Data layer contracts (EXTERNAL) |
-| 03 | Market data | [`03-market-data/`](03-market-data/README) | Asset-class data knowledge |
-| 04 | Statistics | [`04-statistics/`](04-statistics/README) | Probability & inference |
-| 05 | Time series | [`05-time-series/`](05-time-series/README) | TS / vol / regimes |
-| 06 | Machine learning | [`06-machine-learning/`](06-machine-learning/README) | Classical & modern ML |
-| 07 | Financial ML | [`07-financial-machine-learning/`](07-financial-machine-learning/README) | Leakage, labels, walk-forward |
-| 08 | RAG / CAG | [`08-rag-cag/`](08-rag-cag/README) | Context retrieval (non-oracle) |
-| 09 | Options | [`09-options/`](09-options/README) | Pricing, greeks, vol surfaces |
-| 10 | Strategies | [`10-strategies/`](10-strategies/README) | Structures & selection |
-| 11 | Monte Carlo | [`11-monte-carlo/`](11-monte-carlo/README) | Uncertainty engine |
-| 12 | Risk | [`12-risk/`](12-risk/README) | VaR/ES, tails, ratios |
-| 13 | Portfolio | [`13-portfolio/`](13-portfolio/README) | Construction & exposure |
-| 14 | Backtesting | [`14-backtesting/`](14-backtesting/README) | Honest historical simulation |
-| 15 | Model validation | [`15-model-validation/`](15-model-validation/README) | Evidence standards |
-| 16 | Research | [`16-research/`](16-research/README) | Research ops & artifacts |
-| 17 | Strategy marketplace | [`17-strategy-marketplace/`](17-strategy-marketplace/README) | Registries & packaging (**PLANNED**) |
-| 18 | Compute economics | [`18-compute-economics/`](18-compute-economics/README) | Metering & settlement themes (**PLANNED**) |
-| 19 | Developer | [`19-developer/`](19-developer/README) | **PLANNED** eng conventions (no APIs/tests yet) |
-| 20 | Case studies | [`20-case-studies/`](20-case-studies/README) | Narrative failure modes & methods |
-| 21 | Literature | [`21-literature/`](21-literature/README) | Surveys & citations |
-| 22 | Open source | [`22-open-source/`](22-open-source/README) | Stack, GS Quant study, licenses |
-| 23 | Glossary | [`23-glossary/`](23-glossary/README) | Term definitions |
-| 24 | References | [`24-references/`](24-references/README) | Bibliography + [`sources.yaml`](24-references/sources.yaml) |
-| 25 | Roadmap | [`25-roadmap/`](25-roadmap/README) | Build sequencing |
-| 26 | Policies | [`26-policies/`](26-policies/README) | Secrets, brokerage, anti-goals, disclaimer, attribution |
+| 00 | Overview | [`00-overview/`](00-overview/) | What RB is; current state; philosophy |
+| 01 | Architecture | [`01-architecture/`](01-architecture/) | System design + ADRs |
+| 02 | Floppydisk | [`02-floppydisk/`](02-floppydisk/) | Data layer contracts (EXTERNAL) |
+| 03 | Market data | [`03-market-data/`](03-market-data/) | Asset-class data knowledge |
+| 04 | Statistics | [`04-statistics/`](04-statistics/) | Probability & inference |
+| 05 | Time series | [`05-time-series/`](05-time-series/) | TS / vol / regimes |
+| 06 | Machine learning | [`06-machine-learning/`](06-machine-learning/) | Classical & modern ML |
+| 07 | Financial ML | [`07-financial-machine-learning/`](07-financial-machine-learning/) | Leakage, labels, walk-forward |
+| 08 | RAG / CAG | [`08-rag-cag/`](08-rag-cag/) | Context retrieval (non-oracle) |
+| 09 | Options | [`09-options/`](09-options/) | Pricing, greeks, vol surfaces |
+| 10 | Strategies | [`10-strategies/`](10-strategies/) | Structures & selection |
+| 11 | Monte Carlo | [`11-monte-carlo/`](11-monte-carlo/) | Uncertainty engine |
+| 12 | Risk | [`12-risk/`](12-risk/) | VaR/ES, tails, ratios |
+| 13 | Portfolio | [`13-portfolio/`](13-portfolio/) | Construction & exposure |
+| 14 | Backtesting | [`14-backtesting/`](14-backtesting/) | Honest historical simulation |
+| 15 | Model validation | [`15-model-validation/`](15-model-validation/) | Evidence standards |
+| 16 | Research | [`16-research/`](16-research/) | Research ops & artifacts |
+| 17 | Strategy marketplace | [`17-strategy-marketplace/`](17-strategy-marketplace/) | Registries & packaging (**PLANNED**) |
+| 18 | Compute economics | [`18-compute-economics/`](18-compute-economics/) | Metering & settlement themes (**PLANNED**) |
+| 19 | Developer | [`19-developer/`](19-developer/) | **PLANNED** eng conventions (no APIs/tests yet) |
+| 20 | Case studies | [`20-case-studies/`](20-case-studies/) | Narrative failure modes & methods |
+| 21 | Literature | [`21-literature/`](21-literature/) | Surveys & citations |
+| 22 | Open source | [`22-open-source/`](22-open-source/) | Stack, GS Quant study, licenses |
+| 23 | Glossary | [`23-glossary/`](23-glossary/) | Term definitions |
+| 24 | References | [`24-references/`](24-references/) | Bibliography + [`sources.yaml`](24-references/sources.yaml) |
+| 25 | Roadmap | [`25-roadmap/`](25-roadmap/) | Build sequencing |
+| 26 | Policies | [`26-policies/`](26-policies/) | Secrets, brokerage, anti-goals, disclaimer, attribution |
 
 Every section has a `README.md` index.
 
@@ -90,25 +90,25 @@ Every section has a `README.md` index.
 2. [`00-overview/philosophy.md`](00-overview/philosophy)  
 3. [`00-overview/current-state.md`](00-overview/current-state) — honesty about empty code  
 4. [`26-policies/research-disclaimer.md`](26-policies/research-disclaimer)  
-5. [`23-glossary/`](23-glossary/README) as needed  
+5. [`23-glossary/`](23-glossary/) as needed  
 6. One case study: [`20-case-studies/monte-carlo-vs-point-forecast.md`](20-case-studies/monte-carlo-vs-point-forecast)  
 
 ### Quants / researchers
 
 1. [`00-overview/research-methodology.md`](00-overview/research-methodology)  
 2. [`01-architecture/architecture.md`](01-architecture/architecture)  
-3. Domain deep-dives: [`09-options/`](09-options/README), [`11-monte-carlo/`](11-monte-carlo/README), [`12-risk/`](12-risk/README)  
-4. Validation: [`14-backtesting/`](14-backtesting/README), [`15-model-validation/`](15-model-validation/README)  
-5. [`21-literature/`](21-literature/README) + [`24-references/`](24-references/README)  
+3. Domain deep-dives: [`09-options/`](09-options/), [`11-monte-carlo/`](11-monte-carlo/), [`12-risk/`](12-risk/)  
+4. Validation: [`14-backtesting/`](14-backtesting/), [`15-model-validation/`](15-model-validation/)  
+5. [`21-literature/`](21-literature/) + [`24-references/`](24-references/)  
 6. Integrity case study: [`20-case-studies/the-perfect-backtest.md`](20-case-studies/the-perfect-backtest)  
 
 ### ML engineers
 
-1. [`06-machine-learning/`](06-machine-learning/README) → [`07-financial-machine-learning/`](07-financial-machine-learning/README)  
-2. ADR-008 / ADR-010 under [`01-architecture/adr/`](01-architecture/adr/README)  
-3. [`15-model-validation/`](15-model-validation/README)  
+1. [`06-machine-learning/`](06-machine-learning/) → [`07-financial-machine-learning/`](07-financial-machine-learning/)  
+2. ADR-008 / ADR-010 under [`01-architecture/adr/`](01-architecture/adr/)  
+3. [`15-model-validation/`](15-model-validation/)  
 4. [`20-case-studies/ml-vs-simple-model.md`](20-case-studies/ml-vs-simple-model) + [`ml-strategy.md`](20-case-studies/ml-strategy)  
-5. Stack: [`22-open-source/`](22-open-source/README) (`NumPy→…→sklearn→Robber Baron`)  
+5. Stack: [`22-open-source/`](22-open-source/) (`NumPy→…→sklearn→Robber Baron`)  
 
 ### Developers / systems engineers
 
@@ -117,8 +117,8 @@ Every section has a `README.md` index.
 3. [`19-developer/api.md`](19-developer/api) / [`testing.md`](19-developer/testing) — conventions **PLANNED**; runtime **does not exist yet**  
 4. [`01-architecture/python-rust-coreml.md`](01-architecture/python-rust-coreml)  
 5. [`22-open-source/gs-quant.md`](22-open-source/gs-quant) + [`license-analysis.md`](22-open-source/license-analysis)  
-6. [`26-policies/`](26-policies/README) — especially [`contributor-attribution.md`](26-policies/contributor-attribution) and [`security-and-secrets.md`](26-policies/security-and-secrets)  
-7. [`25-roadmap/`](25-roadmap/README)  
+6. [`26-policies/`](26-policies/) — especially [`contributor-attribution.md`](26-policies/contributor-attribution) and [`security-and-secrets.md`](26-policies/security-and-secrets)  
+7. [`25-roadmap/`](25-roadmap/)  
 
 ---
 

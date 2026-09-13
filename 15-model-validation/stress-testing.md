@@ -2,7 +2,7 @@
 
 > **Status:** RESEARCH / PLANNED. Implementation status: **PLANNED**.  
 > **Brand:** Robber Baron  
-> **Companions:** [`../12-risk/stress-testing.md`](../12-risk/stress-testing.md), [`../12-risk/scenario-analysis.md`](../12-risk/scenario-analysis.md), [`robustness.md`](15-model-validation/robustness)
+> **Companions:** [`../12-risk/stress-testing.md`](12-risk/stress-testing), [`../12-risk/scenario-analysis.md`](12-risk/scenario-analysis), [`robustness.md`](robustness)
 
 ---
 
@@ -50,8 +50,8 @@ Scenarios \(\{\omega^{(s)}\}\) induce functionals \(\Phi_s = \Phi(\pi; \omega^{(
 
 ## Related pages
 
-- [`../11-monte-carlo/`](../11-monte-carlo/)  
-- [`economic-validation.md`](15-model-validation/economic-validation)  
+- [`../11-monte-carlo/`](11-monte-carlo/)  
+- [`economic-validation.md`](economic-validation)  
 
 ---
 

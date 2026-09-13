@@ -1,4 +1,4 @@
-# Statistics Literature
+﻿# Statistics Literature
 
 > **Status:** RESEARCH survey  
 > **As of:** documentation pass 2026-09

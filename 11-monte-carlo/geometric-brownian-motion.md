@@ -49,7 +49,7 @@ flowchart LR
 > Align \((\mu,\sigma)\) with the **evaluation measure**: real-world forecast vs risk-neutral pricing. Mixing them silently is a research bug (see ADR-008 spirit).
 
 > **WARNING**
-> Calibrating \(\sigma\) to historical realized vol and then treating GBM paths as “the” future distribution ignores vol-of-vol and jumps—understates [tail-risk.md](../12-risk/tail-risk.md).
+> Calibrating \(\sigma\) to historical realized vol and then treating GBM paths as “the” future distribution ignores vol-of-vol and jumps—understates [tail-risk.md](12-risk/tail-risk).
 
 ---
 
@@ -102,9 +102,9 @@ GBM unit tests passing ≠ profitability.
 
 ## Related
 
-- [brownian-motion.md](11-monte-carlo/brownian-motion)  
-- [path-generation.md](11-monte-carlo/path-generation)  
-- [stochastic-processes.md](11-monte-carlo/stochastic-processes)  
-- [../09-options/black-scholes.md](../09-options/black-scholes.md)  
-- [ml-monte-carlo.md](11-monte-carlo/ml-monte-carlo)  
-- [monte-carlo-overview.md](11-monte-carlo/monte-carlo-overview)  
+- [brownian-motion.md](brownian-motion)  
+- [path-generation.md](path-generation)  
+- [stochastic-processes.md](stochastic-processes)  
+- [../09-options/black-scholes.md](09-options/black-scholes)  
+- [ml-monte-carlo.md](ml-monte-carlo)  
+- [monte-carlo-overview.md](monte-carlo-overview)  

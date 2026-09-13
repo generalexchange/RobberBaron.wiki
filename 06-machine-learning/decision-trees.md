@@ -2,7 +2,7 @@
 
 > **Status:** RESEARCH / PLANNED. Implementation status: **PLANNED**.
 >
-> Brand: **Robber Baron**. Companions: [`random-forests.md`](06-machine-learning/random-forests), [`gradient-boosting.md`](06-machine-learning/gradient-boosting), [`classification.md`](06-machine-learning/classification), [`regression.md`](06-machine-learning/regression), [`../07-financial-machine-learning/feature-importance.md`](../07-financial-machine-learning/feature-importance.md).
+> Brand: **Robber Baron**. Companions: [`random-forests.md`](random-forests), [`gradient-boosting.md`](gradient-boosting), [`classification.md`](classification), [`regression.md`](regression), [`../07-financial-machine-learning/feature-importance.md`](07-financial-machine-learning/feature-importance).
 
 ---
 
@@ -86,8 +86,8 @@ Train roughly \(O(n p \log n)\) typical implementations; predict cheap.
 
 ## Related pages
 
-- [`random-forests.md`](06-machine-learning/random-forests)  
-- [`gradient-boosting.md`](06-machine-learning/gradient-boosting)  
+- [`random-forests.md`](random-forests)  
+- [`gradient-boosting.md`](gradient-boosting)  
 
 ---
 

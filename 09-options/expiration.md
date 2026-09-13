@@ -75,6 +75,6 @@ should be nondecreasing in \(T\) for fixed strike in arbitrage-free settings (ca
 
 ## Related
 
-- [theta.md](09-options/theta)  
-- [american-options.md](09-options/american-options)  
-- [moneyness.md](09-options/moneyness)  
+- [theta.md](theta)  
+- [american-options.md](american-options)  
+- [moneyness.md](moneyness)  

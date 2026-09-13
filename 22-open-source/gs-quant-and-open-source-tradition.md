@@ -49,7 +49,7 @@ Robber Baron’s stance: **participate in that tradition** (permissive deps, att
 
 Free analytics adjacent to paid or credentialed services can confuse newcomers: “I installed the package—why does this example need a login?”
 
-**RB response:** Document the split loudly ([gs-quant-installation-study.md](22-open-source/gs-quant-installation-study)). Core Robber Baron computation must not assume foreign platform sessions.
+**RB response:** Document the split loudly ([gs-quant-installation-study.md](gs-quant-installation-study)). Core Robber Baron computation must not assume foreign platform sessions.
 
 ### 2. Documentation vs secrets
 
@@ -73,7 +73,7 @@ A large public toolkit can look like a complete research operating system. It is
 
 Teams sometimes treat “it’s on GitHub” as permission to relicense or strip notices.
 
-**RB response:** [license-analysis.md](22-open-source/license-analysis); retain notices; verify before vendoring.
+**RB response:** [license-analysis.md](license-analysis); retain notices; verify before vendoring.
 
 ---
 
@@ -81,7 +81,7 @@ Teams sometimes treat “it’s on GitHub” as permission to relicense or strip
 
 1. **Compose upward** along `NumPy → SciPy → pandas/Polars → statsmodels → scikit-learn → Robber Baron`.  
 2. **Selectively integrate** QuantLib for conventions/pricing reference.  
-3. **Study** GS Quant for object boundaries and packaging—see [gs-quant-case-study.md](22-open-source/gs-quant-case-study).  
+3. **Study** GS Quant for object boundaries and packaging—see [gs-quant-case-study.md](gs-quant-case-study).  
 4. **Refuse** proprietary copy-paste and endorsement cosplay.  
 5. **Prefer** permissive licenses for core engine dependencies unless an ADR argues otherwise.  
 6. **Label status honestly:** PLANNED / RESEARCH when code does not exist.
@@ -92,7 +92,7 @@ Teams sometimes treat “it’s on GitHub” as permission to relicense or strip
 
 Open tooling changes who can **audit** claims. A closed spreadsheet alpha cannot be replayed; a documented pipeline with pinned deps and data versions can be attacked (in the scientific sense) by peers.
 
-Robber Baron’s philosophy—*prediction is not proof; backtests are not guarantees*—needs open, inspectable methodology more than it needs borrowed prestige (see [`../00-overview/philosophy.md`](../00-overview/philosophy.md)).
+Robber Baron’s philosophy—*prediction is not proof; backtests are not guarantees*—needs open, inspectable methodology more than it needs borrowed prestige (see [`../00-overview/philosophy.md`](00-overview/philosophy)).
 
 Academic releases (e.g., influential ML systems papers such as Chen & Guestrin, 2016, XGBoost; Pedregosa et al., 2011, scikit-learn) normalized the expectation that serious methods ship with code. Institutional Apache-2.0 releases extend that expectation into industry toolkits—useful, still not magical.
 
@@ -125,10 +125,10 @@ Standing on open libraries is strength. Cosplaying an investment bank brand is n
 
 ## See also
 
-- [gs-quant-case-study.md](22-open-source/gs-quant-case-study)  
-- [license-analysis.md](22-open-source/license-analysis)  
-- [comparison-matrix.md](22-open-source/comparison-matrix)  
-- [quantlib.md](22-open-source/quantlib)  
+- [gs-quant-case-study.md](gs-quant-case-study)  
+- [license-analysis.md](license-analysis)  
+- [comparison-matrix.md](comparison-matrix)  
+- [quantlib.md](quantlib)  
 
 ---
 

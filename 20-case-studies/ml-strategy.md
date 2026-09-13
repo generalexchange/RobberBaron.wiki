@@ -1,4 +1,4 @@
-# Case Study: ML Strategy
+﻿# Case Study: ML Strategy
 
 > **Status:** RESEARCH narrative  
 > **As of:** documentation pass 2026-09
@@ -57,4 +57,4 @@ Both stages need metrics: forecast quality **and** strategy utility. Improving o
 
 ## CONCLUSION
 
-“ML strategy” in Robber Baron means **composed research**, not a single opaque policy. Aligns with ADR-008 and [`../10-strategies/ml-to-strategy-selection.md`](../10-strategies/ml-to-strategy-selection.md).
+“ML strategy” in Robber Baron means **composed research**, not a single opaque policy. Aligns with ADR-008 and [`../10-strategies/ml-to-strategy-selection.md`](10-strategies/ml-to-strategy-selection).

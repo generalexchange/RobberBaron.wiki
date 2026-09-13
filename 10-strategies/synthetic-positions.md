@@ -62,4 +62,4 @@ Enforce parity bounds QC; simulate financing; compare synthetic vs cash equity u
 
 ## Related
 
-- [../09-options/calls-and-puts.md](../09-options/calls-and-puts.md) · [multi-leg-strategies.md](10-strategies/multi-leg-strategies)  
+- [../09-options/calls-and-puts.md](09-options/calls-and-puts) · [multi-leg-strategies.md](multi-leg-strategies)  

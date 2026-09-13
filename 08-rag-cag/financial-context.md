@@ -2,7 +2,7 @@
 
 > **Status:** RESEARCH / PLANNED. Implementation status: **PLANNED**.
 >
-> Brand: **Robber Baron**. Companions: [`document-processing.md`](08-rag-cag/document-processing), [`rag.md`](08-rag-cag/rag), [`similarity-search.md`](08-rag-cag/similarity-search), [`../03-market-data/README.md`](../03-market-data/README.md), [`../07-financial-machine-learning/features.md`](../07-financial-machine-learning/features.md).
+> Brand: **Robber Baron**. Companions: [`document-processing.md`](document-processing), [`rag.md`](rag), [`similarity-search.md`](similarity-search), [`../03-market-data/README.md`](03-market-data/README), [`../07-financial-machine-learning/features.md`](07-financial-machine-learning/features).
 
 ---
 
@@ -44,8 +44,8 @@ Context features may enter models as embeddings \(e_t\) concatenated/gated with 
 
 ## Related pages
 
-- [`research-context.md`](08-rag-cag/research-context)  
-- [`llm-role.md`](08-rag-cag/llm-role)  
+- [`research-context.md`](research-context)  
+- [`llm-role.md`](llm-role)  
 
 ---
 

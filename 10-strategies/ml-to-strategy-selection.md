@@ -2,7 +2,7 @@
 
 > **Status:** RESEARCH / PLANNED  
 > **Brand:** Robber Baron  
-> **Critical architecture page** — aligns with [ADR-008](../01-architecture/adr/ADR-008-ml-as-forecast-not-trade-oracle.md).
+> **Critical architecture page** — aligns with [ADR-008](01-architecture/adr/ADR-008-ml-as-forecast-not-trade-oracle).
 
 ---
 
@@ -92,7 +92,7 @@ Selection:
 
 ## Related
 
-- [forecast-distributions.md](10-strategies/forecast-distributions)  
-- [strategy-selection-engine.md](10-strategies/strategy-selection-engine)  
-- [objective-functions.md](10-strategies/objective-functions)  
-- [../11-monte-carlo/ml-monte-carlo.md](../11-monte-carlo/ml-monte-carlo.md)  
+- [forecast-distributions.md](forecast-distributions)  
+- [strategy-selection-engine.md](strategy-selection-engine)  
+- [objective-functions.md](objective-functions)  
+- [../11-monte-carlo/ml-monte-carlo.md](11-monte-carlo/ml-monte-carlo)  

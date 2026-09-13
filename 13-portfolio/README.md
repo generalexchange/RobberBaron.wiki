@@ -20,24 +20,24 @@ Portfolio docs cover how positions combine, how construction/optimization might 
 
 | Document | Role |
 |----------|------|
-| [portfolio-engine.md](13-portfolio/portfolio-engine) | PLANNED engine scope |
-| [position-model.md](13-portfolio/position-model) | Position representation |
-| [portfolio-construction.md](13-portfolio/portfolio-construction) | Building portfolios from candidates |
-| [optimization.md](13-portfolio/optimization) | Optimization as research tool |
-| [mean-variance.md](13-portfolio/mean-variance) | Markowitz lens + limits |
-| [risk-parity.md](13-portfolio/risk-parity) | Risk budgeting ideas |
-| [factor-exposure.md](13-portfolio/factor-exposure) | Exposure management |
-| [hedging.md](13-portfolio/hedging) | Hedge evaluation |
-| [rebalancing.md](13-portfolio/rebalancing) | Rebalance protocols |
-| [factor-models.md](13-portfolio/factor-models) | CAPM, Fama–French |
+| [portfolio-engine.md](portfolio-engine) | PLANNED engine scope |
+| [position-model.md](position-model) | Position representation |
+| [portfolio-construction.md](portfolio-construction) | Building portfolios from candidates |
+| [optimization.md](optimization) | Optimization as research tool |
+| [mean-variance.md](mean-variance) | Markowitz lens + limits |
+| [risk-parity.md](risk-parity) | Risk budgeting ideas |
+| [factor-exposure.md](factor-exposure) | Exposure management |
+| [hedging.md](hedging) | Hedge evaluation |
+| [rebalancing.md](rebalancing) | Rebalance protocols |
+| [factor-models.md](factor-models) | CAPM, Fama–French |
 
 ---
 
 ## Related
 
-- [../12-risk/portfolio-risk.md](../12-risk/portfolio-risk.md)  
-- [../10-strategies/](../10-strategies/)  
-- [../11-monte-carlo/](../11-monte-carlo/)  
+- [../12-risk/portfolio-risk.md](12-risk/portfolio-risk)  
+- [../10-strategies/](10-strategies/)  
+- [../11-monte-carlo/](11-monte-carlo/)  
 
 ---
 

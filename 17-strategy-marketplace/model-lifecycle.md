@@ -2,7 +2,7 @@
 
 > **Status:** RESEARCH / PLANNED. Implementation status: **PLANNED**.  
 > **Brand:** Robber Baron  
-> **Companions:** [`model-registry.md`](17-strategy-marketplace/model-registry), [`model-health.md`](17-strategy-marketplace/model-health), [`../15-model-validation/verification.md`](../15-model-validation/verification.md)
+> **Companions:** [`model-registry.md`](model-registry), [`model-health.md`](model-health), [`../15-model-validation/verification.md`](15-model-validation/verification)
 
 ---
 
@@ -35,8 +35,8 @@ Lifecycle is a state machine with irreversible id minting on material change of 
 
 ## Related pages
 
-- [`auditability.md`](17-strategy-marketplace/auditability)  
-- [`../16-research/research-lineage.md`](../16-research/research-lineage.md)  
+- [`auditability.md`](auditability)  
+- [`../16-research/research-lineage.md`](16-research/research-lineage)  
 
 ---
 

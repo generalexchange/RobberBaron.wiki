@@ -101,7 +101,7 @@ Compose upward toward Robber Baron domain logic; duplicate downward only with st
 
 ## See also
 
-Per-library pages in this folder; [license-analysis.md](22-open-source/license-analysis); [gs-quant-case-study.md](22-open-source/gs-quant-case-study).
+Per-library pages in this folder; [license-analysis.md](license-analysis); [gs-quant-case-study.md](gs-quant-case-study).
 
 ---
 

@@ -49,7 +49,7 @@ flowchart LR
 > “Beta-neutral” at inception drifts as underlying and options move—dynamic.
 
 > **RESEARCH NOTE**
-> Index beta ≠ factor exposures; see [factor-risk.md](12-risk/factor-risk).
+> Index beta ≠ factor exposures; see [factor-risk.md](factor-risk).
 
 ---
 
@@ -91,8 +91,8 @@ Low beta ≠ profitability.
 
 ## Related
 
-- [factor-risk.md](12-risk/factor-risk)  
-- [portfolio-risk.md](12-risk/portfolio-risk)  
-- [performance-ratios.md](12-risk/performance-ratios)  
-- [../13-portfolio/factor-exposure.md](../13-portfolio/factor-exposure.md)  
-- [risk-overview.md](12-risk/risk-overview)  
+- [factor-risk.md](factor-risk)  
+- [portfolio-risk.md](portfolio-risk)  
+- [performance-ratios.md](performance-ratios)  
+- [../13-portfolio/factor-exposure.md](13-portfolio/factor-exposure)  
+- [risk-overview.md](risk-overview)  

@@ -2,7 +2,7 @@
 
 > **Status:** RESEARCH / PLANNED interval reporting standards for estimates and forecasts. Not implemented as a service yet.
 >
-> Brand: **Robber Baron**. Companions: [`hypothesis-testing.md`](04-statistics/hypothesis-testing), [`bootstrap.md`](04-statistics/bootstrap), [`bayesian-statistics.md`](04-statistics/bayesian-statistics), [`../07-financial-machine-learning/calibration.md`](../07-financial-machine-learning/calibration.md).
+> Brand: **Robber Baron**. Companions: [`hypothesis-testing.md`](hypothesis-testing), [`bootstrap.md`](bootstrap), [`bayesian-statistics.md`](bayesian-statistics), [`../07-financial-machine-learning/calibration.md`](07-financial-machine-learning/calibration).
 
 ---
 
@@ -110,9 +110,9 @@ Sandwich standard errors can restore asymptotic coverage for certain parameters 
 
 ## Related pages
 
-- [`bootstrap.md`](04-statistics/bootstrap)  
-- [`bayesian-statistics.md`](04-statistics/bayesian-statistics)  
-- [`../05-time-series/forecasting.md`](../05-time-series/forecasting.md)  
+- [`bootstrap.md`](bootstrap)  
+- [`bayesian-statistics.md`](bayesian-statistics)  
+- [`../05-time-series/forecasting.md`](05-time-series/forecasting)  
 
 ---
 

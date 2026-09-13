@@ -59,7 +59,7 @@ Role: outer-loop search over learner hyperparameters, feature subset flags, or s
 
 - **Commonly cited:** MIT.
 - Verify pinned LICENSE; retain notices.
-- See [license-analysis.md](22-open-source/license-analysis).
+- See [license-analysis.md](license-analysis).
 
 ---
 
@@ -87,7 +87,7 @@ Small search over 2–4 hyperparameters with a single walk-forward holdout used 
 
 1. **HPO is part of the model** for selection-bias accounting.
 2. **Budgets are scientific parameters**, not “until it looks good.”
-3. **MLflow + Optuna** pairing can track trials—still need human protocol ([mlflow.md](22-open-source/mlflow)).
+3. **MLflow + Optuna** pairing can track trials—still need human protocol ([mlflow.md](mlflow)).
 4. **Do not optimize execution knobs and forecast knobs in one soup** without naming the hierarchy.
 
 ---
@@ -113,7 +113,7 @@ Small search over 2–4 hyperparameters with a single walk-forward holdout used 
 
 **Medium–high optional.** Valuable when disciplined; harmful when used as a Sharpe maximizer.
 
-Related: [xgboost.md](22-open-source/xgboost), [mlflow.md](22-open-source/mlflow), [`../07-financial-machine-learning/multiple-testing.md`](../07-financial-machine-learning/multiple-testing.md), [`../14-backtesting/data-snooping.md`](../14-backtesting/data-snooping.md).
+Related: [xgboost.md](xgboost), [mlflow.md](mlflow), [`../07-financial-machine-learning/multiple-testing.md`](07-financial-machine-learning/multiple-testing), [`../14-backtesting/data-snooping.md`](14-backtesting/data-snooping).
 
 ---
 

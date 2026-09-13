@@ -2,7 +2,7 @@
 
 > **Status:** RESEARCH / PLANNED policy intent. Implementation status: **PLANNED**.  
 > **Brand:** Robber Baron  
-> **Companions:** [`../16-research/observability.md`](../16-research/observability.md), [`../16-research/computational-provenance.md`](../16-research/computational-provenance.md), [`brokerage-boundary.md`](26-policies/brokerage-boundary)
+> **Companions:** [`../16-research/observability.md`](16-research/observability), [`../16-research/computational-provenance.md`](16-research/computational-provenance), [`brokerage-boundary.md`](brokerage-boundary)
 
 ---
 
@@ -56,9 +56,9 @@ Security policy constrains the observable projections of system state: public ar
 
 ## Related pages
 
-- [`../18-compute-economics/usdc-settlement.md`](../18-compute-economics/usdc-settlement.md)  
-- [`../17-strategy-marketplace/auditability.md`](../17-strategy-marketplace/auditability.md)  
-- [`what-robber-baron-should-not-become.md`](26-policies/what-robber-baron-should-not-become)  
+- [`../18-compute-economics/usdc-settlement.md`](18-compute-economics/usdc-settlement)  
+- [`../17-strategy-marketplace/auditability.md`](17-strategy-marketplace/auditability)  
+- [`what-robber-baron-should-not-become.md`](what-robber-baron-should-not-become)  
 
 ---
 

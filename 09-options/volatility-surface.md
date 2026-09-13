@@ -88,7 +88,7 @@ Surface {
 
 ## Related
 
-- [volatility-smile.md](09-options/volatility-smile)  
-- [volatility-skew.md](09-options/volatility-skew)  
-- [calibration.md](09-options/calibration)  
-- [implied-volatility.md](09-options/implied-volatility)  
+- [volatility-smile.md](volatility-smile)  
+- [volatility-skew.md](volatility-skew)  
+- [calibration.md](calibration)  
+- [implied-volatility.md](implied-volatility)  

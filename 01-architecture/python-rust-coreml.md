@@ -69,7 +69,7 @@ Python maximizes iteration speed across data wrangling, ML libraries, and statis
 
 Python’s danger is **hidden non-determinism** (threaded BLAS, unreproducible notebook state). Research runs must still pin seeds and versions.
 
-> **Decision intent:** [ADR-004](01-architecture/adr/ADR-004-python-for-research).
+> **Decision intent:** [ADR-004](adr/ADR-004-python-for-research).
 
 ---
 
@@ -89,7 +89,7 @@ When profiling shows Monte Carlo path loops, payoff evaluators, or similar kerne
 
 Dual implementation risk: subtle divergence in edge handling (NaNs, barriers, day-count). Parity fixtures are mandatory, not ceremonial.
 
-> **Decision intent:** [ADR-005](01-architecture/adr/ADR-005-rust-for-performance-sim).
+> **Decision intent:** [ADR-005](adr/ADR-005-rust-for-performance-sim).
 
 ---
 
@@ -118,7 +118,7 @@ Some product contexts may want on-device inference (latency, privacy, offline). 
 | “Close enough” without tests | Becomes an untracked second model |
 
 > **Anti-pattern:** Interpreting conversion error as market insight.  
-> **Decision intent:** [ADR-006](01-architecture/adr/ADR-006-coreml-local-deploy).
+> **Decision intent:** [ADR-006](adr/ADR-006-coreml-local-deploy).
 
 ---
 
@@ -161,11 +161,11 @@ Languages are jackets. Contracts are the skeleton.
 
 ## 8. Related documents
 
-- [research-vs-production.md](01-architecture/research-vs-production)  
-- [computation-flow.md](01-architecture/computation-flow)  
-- [adr/ADR-004-python-for-research.md](01-architecture/adr/ADR-004-python-for-research)  
-- [adr/ADR-005-rust-for-performance-sim.md](01-architecture/adr/ADR-005-rust-for-performance-sim)  
-- [adr/ADR-006-coreml-local-deploy.md](01-architecture/adr/ADR-006-coreml-local-deploy)  
+- [research-vs-production.md](research-vs-production)  
+- [computation-flow.md](computation-flow)  
+- [adr/ADR-004-python-for-research.md](adr/ADR-004-python-for-research)  
+- [adr/ADR-005-rust-for-performance-sim.md](adr/ADR-005-rust-for-performance-sim)  
+- [adr/ADR-006-coreml-local-deploy.md](adr/ADR-006-coreml-local-deploy)  
 
 ---
 

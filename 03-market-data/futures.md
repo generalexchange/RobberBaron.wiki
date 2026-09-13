@@ -72,7 +72,7 @@ Back-adjusted or ratio-adjusted continuous series are **research inventions**. T
 
 ## 5. Related
 
-- [commodities.md](03-market-data/commodities)  
-- [fixed-income.md](03-market-data/fixed-income)  
-- [fx.md](03-market-data/fx)  
-- [bars.md](03-market-data/bars)  
+- [commodities.md](commodities)  
+- [fixed-income.md](fixed-income)  
+- [fx.md](fx)  
+- [bars.md](bars)  

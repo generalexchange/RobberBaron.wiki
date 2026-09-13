@@ -59,7 +59,7 @@ Same conceptual role as XGBoost: nonlinear tabular forecasting under RB validati
 
 - **Commonly cited:** MIT.
 - Retain copyright notices; verify pinned LICENSE.
-- See [license-analysis.md](22-open-source/license-analysis).
+- See [license-analysis.md](license-analysis).
 
 ---
 
@@ -113,7 +113,7 @@ Bake-off vs XGBoost on identical features/splits; report both, pick one for foll
 
 **High optional**, especially when training throughput matters.
 
-Related: [xgboost.md](22-open-source/xgboost), [optuna.md](22-open-source/optuna), [scikit-learn.md](22-open-source/scikit-learn).
+Related: [xgboost.md](xgboost), [optuna.md](optuna), [scikit-learn.md](scikit-learn).
 
 ---
 

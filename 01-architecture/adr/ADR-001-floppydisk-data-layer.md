@@ -1,4 +1,4 @@
-# ADR-001: Floppydisk as the Data Layer
+﻿# ADR-001: Floppydisk as the Data Layer
 
 - **Status:** Accepted (architectural intent)
 - **Date:** 2026-09-13
@@ -33,5 +33,5 @@ Floppydisk is positioned as the platform that curates market data and contextual
 
 ## Related
 
-- [../service-boundaries.md](../service-boundaries.md)  
-- [../../02-floppydisk/data-layer.md](../../02-floppydisk/data-layer.md)  
+- [../service-boundaries.md](service-boundaries)  
+- [../../02-floppydisk/data-layer.md](02-floppydisk/data-layer)  

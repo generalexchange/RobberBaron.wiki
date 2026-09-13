@@ -2,7 +2,7 @@
 
 > **Status:** RESEARCH / PLANNED. Implementation status: **PLANNED**.  
 > **Brand:** Robber Baron  
-> **Companions:** [`walk-forward.md`](14-backtesting/walk-forward), [`data-snooping.md`](14-backtesting/data-snooping), [`../15-model-validation/statistical-validation.md`](../15-model-validation/statistical-validation.md)
+> **Companions:** [`walk-forward.md`](walk-forward), [`data-snooping.md`](data-snooping), [`../15-model-validation/statistical-validation.md`](15-model-validation/statistical-validation)
 
 ---
 
@@ -50,7 +50,7 @@
 
 Partition sample into development \(\mathcal{D}_{\mathrm{dev}}\) and holdout \(\mathcal{D}_{\mathrm{oos}}\) with temporal separation and embargo. Selection \(\hat\pi = \mathcal{S}(\mathcal{D}_{\mathrm{dev}})\). Report \(\Phi(\hat\pi; \mathcal{D}_{\mathrm{oos}})\).
 
-If \(\mathcal{S}\) peeked at \(\mathcal{D}_{\mathrm{oos}}\), the estimator is biased. Formal validity of confidence intervals further requires accounting for dependence and selection—see [`../15-model-validation/statistical-significance.md`](../15-model-validation/statistical-significance.md).
+If \(\mathcal{S}\) peeked at \(\mathcal{D}_{\mathrm{oos}}\), the estimator is biased. Formal validity of confidence intervals further requires accounting for dependence and selection—see [`../15-model-validation/statistical-significance.md`](15-model-validation/statistical-significance).
 
 ---
 
@@ -64,8 +64,8 @@ If \(\mathcal{S}\) peeked at \(\mathcal{D}_{\mathrm{oos}}\), the estimator is bi
 
 ## Related pages
 
-- [`../15-model-validation/verification.md`](../15-model-validation/verification.md)  
-- [`../16-research/experiment-design.md`](../16-research/experiment-design.md)  
+- [`../15-model-validation/verification.md`](15-model-validation/verification)  
+- [`../16-research/experiment-design.md`](16-research/experiment-design)  
 
 ---
 

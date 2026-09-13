@@ -8,7 +8,7 @@
 
 ## Simple View
 
-**CVaR** (often used interchangeably with **Expected Shortfall** in practice—see [expected-shortfall.md](12-risk/expected-shortfall)) looks beyond the VaR gate: given that you are in the bad \(\alpha\)-tail, what is the average loss?
+**CVaR** (often used interchangeably with **Expected Shortfall** in practice—see [expected-shortfall.md](expected-shortfall)) looks beyond the VaR gate: given that you are in the bad \(\alpha\)-tail, what is the average loss?
 
 If VaR is the fence at the cliff’s edge, CVaR asks how deep the ravine is on average once you fall past the fence.
 
@@ -46,7 +46,7 @@ flowchart LR
 > Optimizing CVaR in-sample without purge/embargo is still overfitting—coherence doesn’t block data snooping.
 
 > **RESEARCH NOTE**
-> Historical CVaR on quiet decades understates crash regimes. Pair with [stress-testing.md](12-risk/stress-testing).
+> Historical CVaR on quiet decades understates crash regimes. Pair with [stress-testing.md](stress-testing).
 
 ---
 
@@ -89,7 +89,7 @@ Useful for portfolio optimization research under linear scenarios.
 ## How Robber Baron Might Use This (PLANNED)
 
 - Primary tail score for ranking strategy hypotheses under forecast ensembles.  
-- Share implementation with [expected-shortfall.md](12-risk/expected-shortfall) explicitly.  
+- Share implementation with [expected-shortfall.md](expected-shortfall) explicitly.  
 - Combine with drawdown and scenario breaches.  
 - No profitability claims from low CVaR tables.
 
@@ -99,8 +99,8 @@ Low model CVaR ≠ profitability.
 
 ## Related
 
-- [expected-shortfall.md](12-risk/expected-shortfall)  
-- [var.md](12-risk/var)  
-- [tail-risk.md](12-risk/tail-risk)  
-- [../11-monte-carlo/importance-sampling.md](../11-monte-carlo/importance-sampling.md)  
-- [risk-overview.md](12-risk/risk-overview)  
+- [expected-shortfall.md](expected-shortfall)  
+- [var.md](var)  
+- [tail-risk.md](tail-risk)  
+- [../11-monte-carlo/importance-sampling.md](11-monte-carlo/importance-sampling)  
+- [risk-overview.md](risk-overview)  

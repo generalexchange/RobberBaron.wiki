@@ -2,7 +2,7 @@
 
 > **Status:** RESEARCH. Binding intent for future implementation. Nothing here is “solved” by code that does not yet exist.
 >
-> Companion reads: [`what-is-robber-baron.md`](00-overview/what-is-robber-baron), [`research-methodology.md`](00-overview/research-methodology), [`current-state.md`](00-overview/current-state).
+> Companion reads: [`what-is-robber-baron.md`](what-is-robber-baron), [`research-methodology.md`](research-methodology), [`current-state.md`](current-state).
 
 ---
 
@@ -158,7 +158,7 @@ Examples (conceptual):
 - Label construction that embeds future corporate-action timing incorrectly.
 - Hyperparameter search on the final test window.
 
-See [`terminology.md`](00-overview/terminology) for the canonical definition of **leakage**.
+See [`terminology.md`](terminology) for the canonical definition of **leakage**.
 
 ---
 

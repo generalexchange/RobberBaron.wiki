@@ -2,7 +2,7 @@
 
 > **Status:** RESEARCH / PLANNED. Implementation status: **PLANNED**.  
 > **Brand:** Robber Baron  
-> **Companions:** [`../08-rag-cag/llm-role.md`](../08-rag-cag/llm-role.md), [`../15-model-validation/research-integrity.md`](../15-model-validation/research-integrity.md), [`research-disclaimer.md`](16-research/research-disclaimer)
+> **Companions:** [`../08-rag-cag/llm-role.md`](08-rag-cag/llm-role), [`../15-model-validation/research-integrity.md`](15-model-validation/research-integrity), [`research-disclaimer.md`](research-disclaimer)
 
 ---
 
@@ -36,8 +36,8 @@ Narrative map \(\mathcal{N}: E \to \text{text}\) must satisfy factual entailment
 
 ## Related pages
 
-- [`../08-rag-cag/research-context.md`](../08-rag-cag/research-context.md)  
-- [`../15-model-validation/research-output.md`](../15-model-validation/research-output.md)  
+- [`../08-rag-cag/research-context.md`](08-rag-cag/research-context)  
+- [`../15-model-validation/research-output.md`](15-model-validation/research-output)  
 
 ---
 

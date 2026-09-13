@@ -2,7 +2,7 @@
 
 > **Status:** RESEARCH knowledge / PLANNED estimators and QC dashboards. No production stats library ships in this repository yet.
 >
-> Brand: **Robber Baron**. Companions: [`probability.md`](04-statistics/probability), [`distributions.md`](04-statistics/distributions), [`robust-statistics.md`](04-statistics/robust-statistics), [`correlation.md`](04-statistics/correlation), [`../03-market-data/bars.md`](../03-market-data/bars.md).
+> Brand: **Robber Baron**. Companions: [`probability.md`](probability), [`distributions.md`](distributions), [`robust-statistics.md`](robust-statistics), [`correlation.md`](correlation), [`../03-market-data/bars.md`](03-market-data/bars).
 
 ---
 
@@ -51,7 +51,7 @@ For a univariate series \(x_1,\ldots,x_n\) (e.g., returns, spreads, volumes):
 
 ### Sample hygiene checklist
 
-- [ ] Confirm bar definition and session filters ([`../03-market-data/bars.md`](../03-market-data/bars.md))  
+- [ ] Confirm bar definition and session filters ([`../03-market-data/bars.md`](03-market-data/bars))  
 - [ ] Corporate actions / adjustments applied consistently  
 - [ ] Survivorship and listing bias acknowledged for cross-sections  
 - [ ] Missingness pattern described (MNAR vs intermittent gaps)  
@@ -65,7 +65,7 @@ When one crash dominates the mean:
 - Report trimmed or Winsorized means with the trim fraction stated  
 - Always show **both** classical and robust summaries side by side  
 
-See [`robust-statistics.md`](04-statistics/robust-statistics).
+See [`robust-statistics.md`](robust-statistics).
 
 ---
 
@@ -134,7 +134,7 @@ The empirical quantile function \(\hat{Q}(p) = \inf\{x: \hat{F}_n(x) \ge p\}\). 
 
 ### Multivariate sketches
 
-For vectors, report means, covariance/correlation matrices ([`covariance.md`](04-statistics/covariance), [`correlation.md`](04-statistics/correlation)), and pairwise scatter matrices. Condition numbers of sample covariances explode in high dimension—descriptive honesty includes “this matrix is unstable.”
+For vectors, report means, covariance/correlation matrices ([`covariance.md`](covariance), [`correlation.md`](correlation)), and pairwise scatter matrices. Condition numbers of sample covariances explode in high dimension—descriptive honesty includes “this matrix is unstable.”
 
 ---
 
@@ -149,7 +149,7 @@ For vectors, report means, covariance/correlation matrices ([`covariance.md`](04
 | Research notebooks | Mandatory first section before any ML claim |
 
 > **RESEARCH NOTE**
-> Rolling skewness/kurtosis as *features* can leak future information if windows are misaligned. Feature construction rules live in [`../07-financial-machine-learning/features.md`](../07-financial-machine-learning/features.md).
+> Rolling skewness/kurtosis as *features* can leak future information if windows are misaligned. Feature construction rules live in [`../07-financial-machine-learning/features.md`](07-financial-machine-learning/features).
 
 ---
 
@@ -179,7 +179,7 @@ Even summaries need protocol:
 
 - Pre-register which moments you will report  
 - Freeze sample window before peeking at model scores  
-- Compare in-sample descriptives to walk-forward windows for drift ([`../07-financial-machine-learning/feature-drift.md`](../07-financial-machine-learning/feature-drift.md))  
+- Compare in-sample descriptives to walk-forward windows for drift ([`../07-financial-machine-learning/feature-drift.md`](07-financial-machine-learning/feature-drift))  
 
 ---
 
@@ -191,10 +191,10 @@ Even summaries need protocol:
 
 ## Related pages
 
-- [`distributions.md`](04-statistics/distributions) — parametric families vs empirical shape  
-- [`robust-statistics.md`](04-statistics/robust-statistics) — breakdown points and M-estimators  
-- [`hypothesis-testing.md`](04-statistics/hypothesis-testing) — when summaries become tests  
-- [`../05-time-series/stationarity.md`](../05-time-series/stationarity.md) — when moments even exist stably  
+- [`distributions.md`](distributions) — parametric families vs empirical shape  
+- [`robust-statistics.md`](robust-statistics) — breakdown points and M-estimators  
+- [`hypothesis-testing.md`](hypothesis-testing) — when summaries become tests  
+- [`../05-time-series/stationarity.md`](05-time-series/stationarity) — when moments even exist stably  
 
 ---
 

@@ -60,4 +60,4 @@ Efficient frontier of floor vs cap under \(\hat{F}\); compare protective put alo
 
 ## Related
 
-- [protective-put.md](10-strategies/protective-put) · [covered-call.md](10-strategies/covered-call)  
+- [protective-put.md](protective-put) · [covered-call.md](covered-call)  

@@ -2,7 +2,7 @@
 
 > **Status:** RESEARCH / PLANNED. Implementation status: **PLANNED**.  
 > **Brand:** Robber Baron  
-> **Companions:** [`../16-research/computational-provenance.md`](../16-research/computational-provenance.md), [`../15-model-validation/research-integrity.md`](../15-model-validation/research-integrity.md)
+> **Companions:** [`../16-research/computational-provenance.md`](16-research/computational-provenance), [`../15-model-validation/research-integrity.md`](15-model-validation/research-integrity)
 
 ---
 
@@ -35,8 +35,8 @@ Audit log is an append-only sequence \(a_k\) with hash chaining \(h_k = H(a_k\|h
 
 ## Related pages
 
-- [`marketplace-concept.md`](17-strategy-marketplace/marketplace-concept)  
-- [`../26-policies/security-and-secrets.md`](../26-policies/security-and-secrets.md)  
+- [`marketplace-concept.md`](marketplace-concept)  
+- [`../26-policies/security-and-secrets.md`](26-policies/security-and-secrets)  
 
 ---
 

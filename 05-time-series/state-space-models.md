@@ -2,7 +2,7 @@
 
 > **Status:** RESEARCH / PLANNED general state-space framework. Implementation status: **PLANNED**.
 >
-> Brand: **Robber Baron**. Companions: [`kalman-filter.md`](05-time-series/kalman-filter), [`stochastic-volatility.md`](05-time-series/stochastic-volatility), [`regime-models.md`](05-time-series/regime-models), [`../04-statistics/bayesian-statistics.md`](../04-statistics/bayesian-statistics.md).
+> Brand: **Robber Baron**. Companions: [`kalman-filter.md`](kalman-filter), [`stochastic-volatility.md`](stochastic-volatility), [`regime-models.md`](regime-models), [`../04-statistics/bayesian-statistics.md`](04-statistics/bayesian-statistics).
 
 ---
 
@@ -84,9 +84,9 @@ p(y_{1:T}\mid\theta)=\prod_{t=1}^T p(y_t\mid y_{1:t-1},\theta).
 
 ## Related pages
 
-- [`kalman-filter.md`](05-time-series/kalman-filter)  
-- [`regime-models.md`](05-time-series/regime-models)  
-- [`../01-architecture/adr/ADR-007-monte-carlo-uncertainty-engine.md`](../01-architecture/adr/ADR-007-monte-carlo-uncertainty-engine.md)  
+- [`kalman-filter.md`](kalman-filter)  
+- [`regime-models.md`](regime-models)  
+- [`../01-architecture/adr/ADR-007-monte-carlo-uncertainty-engine.md`](01-architecture/adr/ADR-007-monte-carlo-uncertainty-engine)  
 
 ---
 

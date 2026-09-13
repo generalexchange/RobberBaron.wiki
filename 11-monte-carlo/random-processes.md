@@ -8,7 +8,7 @@
 
 ## Simple View
 
-**Random processes** (stochastic processes) are the mathematical objects behind simulated futures: sequences or continua of random states. This page is the conceptual twin of [stochastic-processes.md](11-monte-carlo/stochastic-processes)—leaning toward intuition, taxonomy, and research hygiene rather than SDE catalog detail.
+**Random processes** (stochastic processes) are the mathematical objects behind simulated futures: sequences or continua of random states. This page is the conceptual twin of [stochastic-processes.md](stochastic-processes)—leaning toward intuition, taxonomy, and research hygiene rather than SDE catalog detail.
 
 If Monte Carlo is the camera, random processes are the weather systems you point it at.
 
@@ -82,7 +82,7 @@ Itô calculus, semimartingales, and generators of Markov processes provide tools
 
 - Vocabulary alignment across forecast, MC, and risk docs.  
 - Require process cards: family, params, measure, calendar.  
-- Connect to [path-generation.md](11-monte-carlo/path-generation) for implementation.  
+- Connect to [path-generation.md](path-generation) for implementation.  
 - Prefer explicit laws over metaphorical randomness.
 
 Defined randomness ≠ profitability.
@@ -91,9 +91,9 @@ Defined randomness ≠ profitability.
 
 ## Related
 
-- [stochastic-processes.md](11-monte-carlo/stochastic-processes)  
-- [brownian-motion.md](11-monte-carlo/brownian-motion)  
-- [path-generation.md](11-monte-carlo/path-generation)  
-- [ml-monte-carlo.md](11-monte-carlo/ml-monte-carlo)  
-- [../05-time-series/regime-models.md](../05-time-series/regime-models.md)  
-- [monte-carlo-overview.md](11-monte-carlo/monte-carlo-overview)  
+- [stochastic-processes.md](stochastic-processes)  
+- [brownian-motion.md](brownian-motion)  
+- [path-generation.md](path-generation)  
+- [ml-monte-carlo.md](ml-monte-carlo)  
+- [../05-time-series/regime-models.md](05-time-series/regime-models)  
+- [monte-carlo-overview.md](monte-carlo-overview)  

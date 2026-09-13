@@ -451,15 +451,15 @@ Robber Baron succeeds when:
 
 | Document | Role |
 |----------|------|
-| [system-components.md](01-architecture/system-components) | Component catalog + status badges |
-| [data-flow.md](01-architecture/data-flow) | How data moves |
-| [computation-flow.md](01-architecture/computation-flow) | How computation proceeds |
-| [service-boundaries.md](01-architecture/service-boundaries) | Floppydisk / RB / GEX / brokerage / LLM |
-| [research-vs-production.md](01-architecture/research-vs-production) | Dual-track constraints |
-| [python-rust-coreml.md](01-architecture/python-rust-coreml) | Division of labor |
-| [adr/](01-architecture/adr/README) | Architecture Decision Records |
-| [../02-floppydisk/](../02-floppydisk/) | Data layer deep dive |
-| [../03-market-data/](../03-market-data/) | Domain knowledge Robber Baron must consume |
+| [system-components.md](system-components) | Component catalog + status badges |
+| [data-flow.md](data-flow) | How data moves |
+| [computation-flow.md](computation-flow) | How computation proceeds |
+| [service-boundaries.md](service-boundaries) | Floppydisk / RB / GEX / brokerage / LLM |
+| [research-vs-production.md](research-vs-production) | Dual-track constraints |
+| [python-rust-coreml.md](python-rust-coreml) | Division of labor |
+| [adr/](adr/) | Architecture Decision Records |
+| [../02-floppydisk/](02-floppydisk/) | Data layer deep dive |
+| [../03-market-data/](03-market-data/) | Domain knowledge Robber Baron must consume |
 
 ---
 

@@ -2,7 +2,7 @@
 
 > **Status:** RESEARCH / PLANNED. Implementation status: **PLANNED**.  
 > **Brand:** Robber Baron  
-> **Companions:** [`hypothesis-development.md`](16-research/hypothesis-development), [`research-workflow.md`](16-research/research-workflow)
+> **Companions:** [`hypothesis-development.md`](hypothesis-development), [`research-workflow.md`](research-workflow)
 
 ---
 
@@ -37,8 +37,8 @@ A question identifies target functional \(\theta\) and admissible estimators. Me
 
 ## Related pages
 
-- [`experiment-design.md`](16-research/experiment-design)  
-- [`../00-overview/philosophy.md`](../00-overview/philosophy.md)  
+- [`experiment-design.md`](experiment-design)  
+- [`../00-overview/philosophy.md`](00-overview/philosophy)  
 
 ---
 

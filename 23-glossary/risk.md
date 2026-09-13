@@ -1,4 +1,4 @@
-# Glossary: Risk
+﻿# Glossary: Risk
 
 > **As of:** documentation pass 2026-09
 

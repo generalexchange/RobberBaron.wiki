@@ -2,7 +2,7 @@
 
 > **Status:** RESEARCH / PLANNED. Implementation status: **PLANNED**.  
 > **Brand:** Robber Baron  
-> **Companions:** [`survivorship-bias.md`](14-backtesting/survivorship-bias), [`../07-financial-machine-learning/leakage.md`](../07-financial-machine-learning/leakage.md), [`../02-floppydisk/point-in-time-data.md`](../02-floppydisk/point-in-time-data.md)
+> **Companions:** [`survivorship-bias.md`](survivorship-bias), [`../07-financial-machine-learning/leakage.md`](07-financial-machine-learning/leakage), [`../02-floppydisk/point-in-time-data.md`](02-floppydisk/point-in-time-data)
 
 ---
 
@@ -35,7 +35,7 @@ It is the most common way a backtest becomes fiction.
 
 - Point-in-time data contracts from Floppydisk  
 - Automated lag audits in feature pipelines  
-- Embargo / purge in CV ([`../07-financial-machine-learning/embargo.md`](../07-financial-machine-learning/embargo.md))  
+- Embargo / purge in CV ([`../07-financial-machine-learning/embargo.md`](07-financial-machine-learning/embargo))  
 - Event-driven clocks for contentious claims  
 - Human review prompts on experiment cards  
 
@@ -60,7 +60,7 @@ Then estimated performance \(\hat\Phi\) satisfies, under many market dynamics,
 
 ## Robber Baron use case (PLANNED)
 
-**Intent:** Leakage linters + PIT enforcement are gates before validation badges. See [`../15-model-validation/verification.md`](../15-model-validation/verification.md).
+**Intent:** Leakage linters + PIT enforcement are gates before validation badges. See [`../15-model-validation/verification.md`](15-model-validation/verification).
 
 **Implementation status:** **PLANNED**.
 
@@ -68,9 +68,9 @@ Then estimated performance \(\hat\Phi\) satisfies, under many market dynamics,
 
 ## Related pages
 
-- [`selection-bias.md`](14-backtesting/selection-bias)  
-- [`failure-modes.md`](14-backtesting/failure-modes)  
-- [`../01-architecture/adr/ADR-009-point-in-time-data.md`](../01-architecture/adr/ADR-009-point-in-time-data.md)  
+- [`selection-bias.md`](selection-bias)  
+- [`failure-modes.md`](failure-modes)  
+- [`../01-architecture/adr/ADR-009-point-in-time-data.md`](01-architecture/adr/ADR-009-point-in-time-data)  
 
 ---
 

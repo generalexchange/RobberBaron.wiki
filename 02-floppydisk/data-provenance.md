@@ -84,6 +84,6 @@ Secrets and credentials never appear in provenance docs or git.
 
 ## 5. Related
 
-- [data-versioning.md](02-floppydisk/data-versioning)  
-- [data-quality.md](02-floppydisk/data-quality)  
-- [point-in-time-data.md](02-floppydisk/point-in-time-data)  
+- [data-versioning.md](data-versioning)  
+- [data-quality.md](data-quality)  
+- [point-in-time-data.md](point-in-time-data)  

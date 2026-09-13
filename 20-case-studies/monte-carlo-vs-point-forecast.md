@@ -1,4 +1,4 @@
-# Case Study: Monte Carlo vs Point Forecast
+﻿# Case Study: Monte Carlo vs Point Forecast
 
 > **Status:** RESEARCH narrative  
 > **As of:** documentation pass 2026-09
@@ -50,4 +50,4 @@ Demonstrate at least one concrete structure ranking that flips when moving from 
 
 ## CONCLUSION
 
-ADR-007 stands: Monte Carlo is the **uncertainty engine**. Point forecasts may exist as summaries, not as strategy oracles. See [`../11-monte-carlo/monte-carlo-overview.md`](../11-monte-carlo/monte-carlo-overview.md).
+ADR-007 stands: Monte Carlo is the **uncertainty engine**. Point forecasts may exist as summaries, not as strategy oracles. See [`../11-monte-carlo/monte-carlo-overview.md`](11-monte-carlo/monte-carlo-overview).

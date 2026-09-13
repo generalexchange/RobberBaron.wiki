@@ -2,7 +2,7 @@
 
 > **Status:** RESEARCH / PLANNED. Binding cultural intent. Implementation status: **PLANNED** process.  
 > **Brand:** Robber Baron  
-> **Companions:** [`../00-overview/philosophy.md`](../00-overview/philosophy.md), [`verification.md`](15-model-validation/verification), [`../16-research/research-disclaimer.md`](../16-research/research-disclaimer.md)
+> **Companions:** [`../00-overview/philosophy.md`](00-overview/philosophy), [`verification.md`](verification), [`../16-research/research-disclaimer.md`](16-research/research-disclaimer)
 
 ---
 
@@ -54,8 +54,8 @@ Integrity is not a theorem; it is a constraint on the mapping from evidence \(E\
 
 ## Related pages
 
-- [`../14-backtesting/selection-bias.md`](../14-backtesting/selection-bias.md)  
-- [`../26-policies/what-robber-baron-should-not-become.md`](../26-policies/what-robber-baron-should-not-become.md)  
+- [`../14-backtesting/selection-bias.md`](14-backtesting/selection-bias)  
+- [`../26-policies/what-robber-baron-should-not-become.md`](26-policies/what-robber-baron-should-not-become)  
 
 ---
 

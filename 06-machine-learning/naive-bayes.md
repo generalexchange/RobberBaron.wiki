@@ -2,7 +2,7 @@
 
 > **Status:** RESEARCH / PLANNED. Implementation status: **PLANNED**.
 >
-> Brand: **Robber Baron**. Companions: [`classification.md`](06-machine-learning/classification), [`logistic-regression.md`](06-machine-learning/logistic-regression), [`../04-statistics/conditional-probability.md`](../04-statistics/conditional-probability.md), [`../04-statistics/bayesian-statistics.md`](../04-statistics/bayesian-statistics.md).
+> Brand: **Robber Baron**. Companions: [`classification.md`](classification), [`logistic-regression.md`](logistic-regression), [`../04-statistics/conditional-probability.md`](04-statistics/conditional-probability), [`../04-statistics/bayesian-statistics.md`](04-statistics/bayesian-statistics).
 
 ---
 
@@ -88,8 +88,8 @@ Per-feature log-likelihood ratios—readable but misleading under dependence.
 
 ## Related pages
 
-- [`logistic-regression.md`](06-machine-learning/logistic-regression)  
-- [`../08-rag-cag/document-processing.md`](../08-rag-cag/document-processing.md)  
+- [`logistic-regression.md`](logistic-regression)  
+- [`../08-rag-cag/document-processing.md`](08-rag-cag/document-processing)  
 
 ---
 

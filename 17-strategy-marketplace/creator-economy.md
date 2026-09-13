@@ -2,7 +2,7 @@
 
 > **Status:** RESEARCH / PLANNED. Implementation status: **PLANNED**.  
 > **Brand:** Robber Baron  
-> **Companions:** [`marketplace-economics.md`](17-strategy-marketplace/marketplace-economics), [`licensing.md`](17-strategy-marketplace/licensing), [`../18-compute-economics/`](../18-compute-economics/)
+> **Companions:** [`marketplace-economics.md`](marketplace-economics), [`licensing.md`](licensing), [`../18-compute-economics/`](18-compute-economics/)
 
 ---
 
@@ -37,8 +37,8 @@ Creator payoff \(U\) should increase with evidence quality proxies (tier, audit 
 
 ## Related pages
 
-- [`../15-model-validation/research-integrity.md`](../15-model-validation/research-integrity.md)  
-- [`auditability.md`](17-strategy-marketplace/auditability)  
+- [`../15-model-validation/research-integrity.md`](15-model-validation/research-integrity)  
+- [`auditability.md`](auditability)  
 
 ---
 

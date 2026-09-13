@@ -64,4 +64,4 @@ Sample \(\hat{F}\) over horizon matching expiry; include IV scenarios for MTM pa
 
 ## Related
 
-- [long-put.md](10-strategies/long-put) · [vertical-spreads.md](10-strategies/vertical-spreads) · [straddle.md](10-strategies/straddle)  
+- [long-put.md](long-put) · [vertical-spreads.md](vertical-spreads) · [straddle.md](straddle)  

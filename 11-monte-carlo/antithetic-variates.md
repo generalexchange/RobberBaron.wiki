@@ -43,7 +43,7 @@ flowchart LR
 ```
 
 > **RESEARCH NOTE**
-> Combining antithetics with [control-variates.md](11-monte-carlo/control-variates) is common. Combining with [importance-sampling.md](11-monte-carlo/importance-sampling) needs care: the antithetic of an importance-changed draw is not automatically optimal.
+> Combining antithetics with [control-variates.md](control-variates) is common. Combining with [importance-sampling.md](importance-sampling) needs care: the antithetic of an importance-changed draw is not automatically optimal.
 
 > **WARNING**
 > Reporting \(K\) as “number of paths” when half are antithetic twins without adjusting degrees of freedom overstates independence and understates SE.
@@ -91,9 +91,9 @@ Verification that antithetic SE shrank ≠ profitability.
 
 ## Related
 
-- [variance-reduction.md](11-monte-carlo/variance-reduction)  
-- [control-variates.md](11-monte-carlo/control-variates)  
-- [pseudo-random-numbers.md](11-monte-carlo/pseudo-random-numbers)  
-- [geometric-brownian-motion.md](11-monte-carlo/geometric-brownian-motion)  
-- [confidence-intervals.md](11-monte-carlo/confidence-intervals)  
-- [monte-carlo-overview.md](11-monte-carlo/monte-carlo-overview)  
+- [variance-reduction.md](variance-reduction)  
+- [control-variates.md](control-variates)  
+- [pseudo-random-numbers.md](pseudo-random-numbers)  
+- [geometric-brownian-motion.md](geometric-brownian-motion)  
+- [confidence-intervals.md](confidence-intervals)  
+- [monte-carlo-overview.md](monte-carlo-overview)  

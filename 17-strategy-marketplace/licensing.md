@@ -2,7 +2,7 @@
 
 > **Status:** RESEARCH / PLANNED. Implementation status: **PLANNED**. Not legal advice.  
 > **Brand:** Robber Baron  
-> **Companions:** [`signal-consumption.md`](17-strategy-marketplace/signal-consumption), [`marketplace-economics.md`](17-strategy-marketplace/marketplace-economics)
+> **Companions:** [`signal-consumption.md`](signal-consumption), [`marketplace-economics.md`](marketplace-economics)
 
 ---
 
@@ -38,8 +38,8 @@ License \(L\) constrains admissible actions \(a\in\mathcal{A}_{\mathrm{consumer}
 
 ## Related pages
 
-- [`creator-economy.md`](17-strategy-marketplace/creator-economy)  
-- [`../02-floppydisk/data-provenance.md`](../02-floppydisk/data-provenance.md)  
+- [`creator-economy.md`](creator-economy)  
+- [`../02-floppydisk/data-provenance.md`](02-floppydisk/data-provenance)  
 
 ---
 

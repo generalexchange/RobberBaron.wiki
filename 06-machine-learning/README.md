@@ -2,9 +2,9 @@
 
 > **Status:** RESEARCH / PLANNED. No trained models, training loops, or inference servers exist in this repository yet.
 >
-> Brand: **Robber Baron**. ML produces **forecast structure**, not trade oracles—see [`../01-architecture/adr/ADR-008-ml-as-forecast-not-trade-oracle.md`](../01-architecture/adr/ADR-008-ml-as-forecast-not-trade-oracle.md).
+> Brand: **Robber Baron**. ML produces **forecast structure**, not trade oracles—see [`../01-architecture/adr/ADR-008-ml-as-forecast-not-trade-oracle.md`](01-architecture/adr/ADR-008-ml-as-forecast-not-trade-oracle).
 >
-> Companions: [`../04-statistics/README.md`](../04-statistics/README.md), [`../05-time-series/README.md`](../05-time-series/README.md), [`../07-financial-machine-learning/README.md`](../07-financial-machine-learning/README.md).
+> Companions: [`../04-statistics/README.md`](04-statistics/README), [`../05-time-series/README.md`](05-time-series/README), [`../07-financial-machine-learning/README.md`](07-financial-machine-learning/README).
 
 ---
 
@@ -31,32 +31,32 @@ Levels: Simple / Practical / Mathematical woven through sections. Callouts mark 
 
 | Document | Focus |
 |----------|-------|
-| [machine-learning-overview.md](06-machine-learning/machine-learning-overview) | Taxonomy, leakage, baselines |
-| [supervised-learning.md](06-machine-learning/supervised-learning) | Labeled prediction |
-| [unsupervised-learning.md](06-machine-learning/unsupervised-learning) | Structure without labels |
-| [classification.md](06-machine-learning/classification) | Discrete targets |
-| [regression.md](06-machine-learning/regression) | Continuous targets |
-| [ensembles.md](06-machine-learning/ensembles) | Combining models |
-| [model-selection.md](06-machine-learning/model-selection) | Choosing among hypotheses |
-| [feature-selection.md](06-machine-learning/feature-selection) | Choosing among inputs |
+| [machine-learning-overview.md](machine-learning-overview) | Taxonomy, leakage, baselines |
+| [supervised-learning.md](supervised-learning) | Labeled prediction |
+| [unsupervised-learning.md](unsupervised-learning) | Structure without labels |
+| [classification.md](classification) | Discrete targets |
+| [regression.md](regression) | Continuous targets |
+| [ensembles.md](ensembles) | Combining models |
+| [model-selection.md](model-selection) | Choosing among hypotheses |
+| [feature-selection.md](feature-selection) | Choosing among inputs |
 
 ## Algorithms
 
 | Document | Class |
 |----------|-------|
-| [naive-bayes.md](06-machine-learning/naive-bayes) | Generative classifier |
-| [logistic-regression.md](06-machine-learning/logistic-regression) | Linear classifier / probability |
-| [knn.md](06-machine-learning/knn) | Instance-based |
-| [decision-trees.md](06-machine-learning/decision-trees) | Recursive partitions |
-| [random-forests.md](06-machine-learning/random-forests) | Bagged trees |
-| [svm.md](06-machine-learning/svm) | Margins / kernels |
-| [lasso.md](06-machine-learning/lasso) | \(\ell_1\) linear |
-| [ridge.md](06-machine-learning/ridge) | \(\ell_2\) linear |
-| [elastic-net.md](06-machine-learning/elastic-net) | Mixed penalties |
-| [gradient-boosting.md](06-machine-learning/gradient-boosting) | Boosted trees / stages |
-| [neural-networks.md](06-machine-learning/neural-networks) | Deep nets |
-| [transformers.md](06-machine-learning/transformers) | Attention sequence models |
-| [time-series-foundation-models.md](06-machine-learning/time-series-foundation-models) | TimesFM, Chronos, Moirai, PatchTST, iTransformer, N-BEATS, N-HiTS |
+| [naive-bayes.md](naive-bayes) | Generative classifier |
+| [logistic-regression.md](logistic-regression) | Linear classifier / probability |
+| [knn.md](knn) | Instance-based |
+| [decision-trees.md](decision-trees) | Recursive partitions |
+| [random-forests.md](random-forests) | Bagged trees |
+| [svm.md](svm) | Margins / kernels |
+| [lasso.md](lasso) | \(\ell_1\) linear |
+| [ridge.md](ridge) | \(\ell_2\) linear |
+| [elastic-net.md](elastic-net) | Mixed penalties |
+| [gradient-boosting.md](gradient-boosting) | Boosted trees / stages |
+| [neural-networks.md](neural-networks) | Deep nets |
+| [transformers.md](transformers) | Attention sequence models |
+| [time-series-foundation-models.md](time-series-foundation-models) | TimesFM, Chronos, Moirai, PatchTST, iTransformer, N-BEATS, N-HiTS |
 
 ---
 
@@ -65,18 +65,18 @@ Levels: Simple / Practical / Mathematical woven through sections. Callouts mark 
 Before claiming deep/foundation-model wins, RESEARCH must compare against:
 
 - Historical mean / naive seasonal  
-- ARIMA / ARMA ([`../05-time-series/arma.md`](../05-time-series/arma.md))  
-- GARCH vol where relevant ([`../05-time-series/garch.md`](../05-time-series/garch.md))  
-- Linear / ridge / logistic ([`ridge.md`](06-machine-learning/ridge), [`logistic-regression.md`](06-machine-learning/logistic-regression))  
+- ARIMA / ARMA ([`../05-time-series/arma.md`](05-time-series/arma))  
+- GARCH vol where relevant ([`../05-time-series/garch.md`](05-time-series/garch))  
+- Linear / ridge / logistic ([`ridge.md`](ridge), [`logistic-regression.md`](logistic-regression))  
 - Simple tree ensembles when tabular  
 
-Foundation models do **not** automatically beat classical methods—especially under financial non-stationarity. See [`time-series-foundation-models.md`](06-machine-learning/time-series-foundation-models).
+Foundation models do **not** automatically beat classical methods—especially under financial non-stationarity. See [`time-series-foundation-models.md`](time-series-foundation-models).
 
 ---
 
 ## Finance-specific ML discipline
 
-Leakage, purged CV, embargo, meta-labeling concepts, drift—documented in [`../07-financial-machine-learning/README.md`](../07-financial-machine-learning/README.md).
+Leakage, purged CV, embargo, meta-labeling concepts, drift—documented in [`../07-financial-machine-learning/README.md`](07-financial-machine-learning/README).
 
 ---
 

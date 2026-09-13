@@ -2,7 +2,7 @@
 
 > **Status:** PLANNED architecture + RESEARCH narrative. Not a deployment diagram of running services—none ship from this repository today.
 >
-> See [`current-state.md`](00-overview/current-state) for the audit: **no source code, APIs, or packages yet.**
+> See [`current-state.md`](current-state) for the audit: **no source code, APIs, or packages yet.**
 
 ---
 
@@ -166,7 +166,7 @@ flowchart TB
 | Archive | Reproducibility equation satisfied |
 | Knowledge | Update priors; do not mythologize luck |
 
-Cross-read: [`research-methodology.md`](00-overview/research-methodology), [`philosophy.md`](00-overview/philosophy).
+Cross-read: [`research-methodology.md`](research-methodology), [`philosophy.md`](philosophy).
 
 ---
 
@@ -374,11 +374,11 @@ Cite ideas; do not invent integrations.
 
 ## Reading Order for Implementers (When Code Starts)
 
-1. [`current-state.md`](00-overview/current-state) — know what is missing.
-2. [`terminology.md`](00-overview/terminology) — name things correctly.
+1. [`current-state.md`](current-state) — know what is missing.
+2. [`terminology.md`](terminology) — name things correctly.
 3. This system map — keep boundaries.
-4. [`philosophy.md`](00-overview/philosophy) — refuse false certainty.
-5. [`research-methodology.md`](00-overview/research-methodology) — build the research loop first, not only the happy-path inference demo.
+4. [`philosophy.md`](philosophy) — refuse false certainty.
+5. [`research-methodology.md`](research-methodology) — build the research loop first, not only the happy-path inference demo.
 
 ---
 

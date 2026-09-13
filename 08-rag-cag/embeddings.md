@@ -2,7 +2,7 @@
 
 > **Status:** RESEARCH / PLANNED. Implementation status: **PLANNED**.
 >
-> Brand: **Robber Baron**. Companions: [`vector-search.md`](08-rag-cag/vector-search), [`rag.md`](08-rag-cag/rag), [`similarity-search.md`](08-rag-cag/similarity-search), [`../06-machine-learning/transformers.md`](../06-machine-learning/transformers.md), [`../06-machine-learning/knn.md`](../06-machine-learning/knn.md).
+> Brand: **Robber Baron**. Companions: [`vector-search.md`](vector-search), [`rag.md`](rag), [`similarity-search.md`](similarity-search), [`../06-machine-learning/transformers.md`](06-machine-learning/transformers), [`../06-machine-learning/knn.md`](06-machine-learning/knn).
 
 ---
 
@@ -56,8 +56,8 @@ Domain adaptation optional; evaluate via retrieval metrics and analog forecast s
 
 ## Related pages
 
-- [`vector-search.md`](08-rag-cag/vector-search)  
-- [`association-clustering.md`](08-rag-cag/association-clustering)  
+- [`vector-search.md`](vector-search)  
+- [`association-clustering.md`](association-clustering)  
 
 ---
 

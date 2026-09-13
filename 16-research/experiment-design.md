@@ -2,7 +2,7 @@
 
 > **Status:** RESEARCH / PLANNED. Implementation status: **PLANNED**.  
 > **Brand:** Robber Baron  
-> **Companions:** [`hypothesis-development.md`](16-research/hypothesis-development), [`../15-model-validation/experiment-card-template.md`](../15-model-validation/experiment-card-template.md), [`../14-backtesting/walk-forward.md`](../14-backtesting/walk-forward.md)
+> **Companions:** [`hypothesis-development.md`](hypothesis-development), [`../15-model-validation/experiment-card-template.md`](15-model-validation/experiment-card-template), [`../14-backtesting/walk-forward.md`](14-backtesting/walk-forward)
 
 ---
 
@@ -46,8 +46,8 @@ A design is a measurable protocol \(P\) inducing estimators \(\hat\Phi_P\). Chan
 
 ## Related pages
 
-- [`deterministic-research.md`](16-research/deterministic-research)  
-- [`../15-model-validation/baselines.md`](../15-model-validation/baselines.md)  
+- [`deterministic-research.md`](deterministic-research)  
+- [`../15-model-validation/baselines.md`](15-model-validation/baselines)  
 
 ---
 

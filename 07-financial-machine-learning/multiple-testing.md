@@ -2,7 +2,7 @@
 
 > **Status:** RESEARCH / PLANNED. Implementation status: **PLANNED**.
 >
-> Brand: **Robber Baron**. Companions: [`overfitting.md`](07-financial-machine-learning/overfitting), [`../04-statistics/hypothesis-testing.md`](../04-statistics/hypothesis-testing.md), [`../05-time-series/momentum.md`](../05-time-series/momentum.md), [`walk-forward-validation.md`](07-financial-machine-learning/walk-forward-validation).
+> Brand: **Robber Baron**. Companions: [`overfitting.md`](overfitting), [`../04-statistics/hypothesis-testing.md`](04-statistics/hypothesis-testing), [`../05-time-series/momentum.md`](05-time-series/momentum), [`walk-forward-validation.md`](walk-forward-validation).
 
 ---
 
@@ -52,8 +52,8 @@ For independent tests, \(P(\exists\ \text{false reject})\le 1-(1-\alpha)^M\). De
 
 ## Related pages
 
-- [`overfitting.md`](07-financial-machine-learning/overfitting)  
-- [`../04-statistics/resampling.md`](../04-statistics/resampling.md)  
+- [`overfitting.md`](overfitting)  
+- [`../04-statistics/resampling.md`](04-statistics/resampling)  
 
 ---
 

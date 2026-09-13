@@ -76,12 +76,12 @@ Evaluation studies the law of \(\Pi\) under a forecast measure \(\hat{\mathbb{P}
 \mathcal{L}_{\hat{\mathbb{P}}}(\Pi(\cdot;\pi)).
 \]
 
-Scores \(\Phi(\mathcal{L})\) are research functionals—see [objective-functions.md](10-strategies/objective-functions).
+Scores \(\Phi(\mathcal{L})\) are research functionals—see [objective-functions.md](objective-functions).
 
 ---
 
 ## Related
 
-- [ml-to-strategy-selection.md](10-strategies/ml-to-strategy-selection)  
-- [strategy-selection-engine.md](10-strategies/strategy-selection-engine)  
-- [../11-monte-carlo/ml-monte-carlo.md](../11-monte-carlo/ml-monte-carlo.md)  
+- [ml-to-strategy-selection.md](ml-to-strategy-selection)  
+- [strategy-selection-engine.md](strategy-selection-engine)  
+- [../11-monte-carlo/ml-monte-carlo.md](11-monte-carlo/ml-monte-carlo)  

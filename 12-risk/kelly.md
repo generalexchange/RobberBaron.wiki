@@ -91,8 +91,8 @@ Kelly mathematics ≠ profitability.
 
 ## Related
 
-- [performance-ratios.md](12-risk/performance-ratios)  
-- [drawdown.md](12-risk/drawdown)  
-- [expected-shortfall.md](12-risk/expected-shortfall)  
-- [../10-strategies/objective-functions.md](../10-strategies/objective-functions.md)  
-- [risk-overview.md](12-risk/risk-overview)  
+- [performance-ratios.md](performance-ratios)  
+- [drawdown.md](drawdown)  
+- [expected-shortfall.md](expected-shortfall)  
+- [../10-strategies/objective-functions.md](10-strategies/objective-functions)  
+- [risk-overview.md](risk-overview)  

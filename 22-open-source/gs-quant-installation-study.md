@@ -67,7 +67,7 @@ NumPy → SciPy → pandas/Polars → statsmodels → scikit-learn → Robber Ba
 
 | Capture | Why |
 |---------|-----|
-| Public module / object model notes | Feeds [gs-quant-case-study.md](22-open-source/gs-quant-case-study) |
+| Public module / object model notes | Feeds [gs-quant-case-study.md](gs-quant-case-study) |
 | Which demos are offline | Keeps RB firewall honest |
 | Dependency footprint (observed) | Informs future `pyproject` extras design |
 | LICENSE/NOTICE presence | Compliance hygiene |
@@ -108,7 +108,7 @@ Studying GS Quant **without credentials** forces attention onto the part that ma
 
 ## Relationship to Robber Baron install
 
-Robber Baron itself has **no** quant engine install yet. See [`../19-developer/getting-started.md`](../19-developer/getting-started.md).
+Robber Baron itself has **no** quant engine install yet. See [`../19-developer/getting-started.md`](19-developer/getting-started).
 
 | Action | Installs Robber Baron? |
 |--------|------------------------|
@@ -141,7 +141,7 @@ Keep a hard line: **OSS learning without credentials** vs **platform integration
 
 ## See also
 
-- [gs-quant-case-study.md](22-open-source/gs-quant-case-study)  
-- [gs-quant-and-open-source-tradition.md](22-open-source/gs-quant-and-open-source-tradition)  
-- [license-analysis.md](22-open-source/license-analysis)  
-- [`../19-developer/security.md`](../19-developer/security.md)  
+- [gs-quant-case-study.md](gs-quant-case-study)  
+- [gs-quant-and-open-source-tradition.md](gs-quant-and-open-source-tradition)  
+- [license-analysis.md](license-analysis)  
+- [`../19-developer/security.md`](19-developer/security)  

@@ -55,4 +55,4 @@ In BS, the PDE ties \(\Theta\) to gamma and carry:
 
 ## Related
 
-- [gamma.md](09-options/gamma) · [expiration.md](09-options/expiration) · [greeks.md](09-options/greeks)  
+- [gamma.md](gamma) · [expiration.md](expiration) · [greeks.md](greeks)  

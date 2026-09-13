@@ -2,7 +2,7 @@
 
 > **Status:** RESEARCH / PLANNED. Implementation status: **PLANNED**.  
 > **Brand:** Robber Baron  
-> **Companions:** [`model-comparison.md`](15-model-validation/model-comparison), [`statistical-validation.md`](15-model-validation/statistical-validation), [`../00-overview/research-methodology.md`](../00-overview/research-methodology.md)
+> **Companions:** [`model-comparison.md`](model-comparison), [`statistical-validation.md`](statistical-validation), [`../00-overview/research-methodology.md`](00-overview/research-methodology)
 
 ---
 
@@ -55,8 +55,8 @@ Skill and economic deltas are defined relative to \(\pi_b\) or \(F_b\). Absolute
 
 ## Related pages
 
-- [`../16-research/benchmark-suite.md`](../16-research/benchmark-suite.md)  
-- [`../16-research/financial-benchmarks.md`](../16-research/financial-benchmarks.md)  
+- [`../16-research/benchmark-suite.md`](16-research/benchmark-suite)  
+- [`../16-research/financial-benchmarks.md`](16-research/financial-benchmarks)  
 
 ---
 

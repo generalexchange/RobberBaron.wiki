@@ -12,7 +12,7 @@
 > **IMPORTANT**
 > This repository has **no** quant engine source code, **no** public or private APIs, **no** SDKs, **no** test suites, and **no** package manifests yet. Everything in this section documents **PLANNED** conventions so future implementation can land coherently.
 >
-> Do **not** treat these pages as evidence that installable packages, CI, or endpoints exist. See [`../00-overview/current-state.md`](../00-overview/current-state.md).
+> Do **not** treat these pages as evidence that installable packages, CI, or endpoints exist. See [`../00-overview/current-state.md`](00-overview/current-state).
 
 **Tagline:** OBSERVE. LEARN. SIMULATE. EVALUATE.
 
@@ -25,21 +25,21 @@ DATA → FEATURES → MODELS → FORECASTS → MONTE CARLO → STRATEGIES → RI
 
 | Document | Role | Status |
 |----------|------|--------|
-| [getting-started.md](19-developer/getting-started) | Docs-first onboarding; no engine install yet | PLANNED / RESEARCH |
-| [python.md](19-developer/python) | Python research stack conventions | PLANNED |
-| [rust.md](19-developer/rust) | Rust performance-sim conventions | PLANNED |
-| [coreml.md](19-developer/coreml) | Core ML local-deploy conventions | PLANNED |
-| [api.md](19-developer/api) | API surface — **does not exist yet** | PLANNED |
-| [sdk.md](19-developer/sdk) | Client SDK — **PLANNED only** | PLANNED |
-| [configuration.md](19-developer/configuration) | Config hierarchy and secrets boundaries | PLANNED |
-| [testing.md](19-developer/testing) | Test categories — **no tests yet** | PLANNED |
-| [performance.md](19-developer/performance) | Profiling and parity discipline | PLANNED |
-| [quality-gates.md](19-developer/quality-gates) | Merge / release gates (intent) | PLANNED |
-| [documentation-system.md](19-developer/documentation-system) | How docs are organized and labeled | RESEARCH |
-| [implementation-map.md](19-developer/implementation-map) | Planned module → responsibility map | PLANNED |
-| [code-to-documentation-mapping.md](19-developer/code-to-documentation-mapping) | Planned code paths ↔ docs (paths absent) | PLANNED |
-| [security.md](19-developer/security) | Threat model and engineering hygiene | PLANNED / RESEARCH |
-| [README.md](19-developer/README) | This index | — |
+| [getting-started.md](getting-started) | Docs-first onboarding; no engine install yet | PLANNED / RESEARCH |
+| [python.md](python) | Python research stack conventions | PLANNED |
+| [rust.md](rust) | Rust performance-sim conventions | PLANNED |
+| [coreml.md](coreml) | Core ML local-deploy conventions | PLANNED |
+| [api.md](api) | API surface — **does not exist yet** | PLANNED |
+| [sdk.md](sdk) | Client SDK — **PLANNED only** | PLANNED |
+| [configuration.md](configuration) | Config hierarchy and secrets boundaries | PLANNED |
+| [testing.md](testing) | Test categories — **no tests yet** | PLANNED |
+| [performance.md](performance) | Profiling and parity discipline | PLANNED |
+| [quality-gates.md](quality-gates) | Merge / release gates (intent) | PLANNED |
+| [documentation-system.md](documentation-system) | How docs are organized and labeled | RESEARCH |
+| [implementation-map.md](implementation-map) | Planned module → responsibility map | PLANNED |
+| [code-to-documentation-mapping.md](code-to-documentation-mapping) | Planned code paths ↔ docs (paths absent) | PLANNED |
+| [security.md](security) | Threat model and engineering hygiene | PLANNED / RESEARCH |
+| [README.md](README) | This index | — |
 
 ---
 
@@ -47,26 +47,26 @@ DATA → FEATURES → MODELS → FORECASTS → MONTE CARLO → STRATEGIES → RI
 
 ### New contributor (docs-first)
 
-1. [getting-started.md](19-developer/getting-started)  
-2. [`../00-overview/current-state.md`](../00-overview/current-state.md)  
-3. [documentation-system.md](19-developer/documentation-system)  
-4. [implementation-map.md](19-developer/implementation-map)  
-5. Language pages matching your work: [python.md](19-developer/python), [rust.md](19-developer/rust), [coreml.md](19-developer/coreml)
+1. [getting-started.md](getting-started)  
+2. [`../00-overview/current-state.md`](00-overview/current-state)  
+3. [documentation-system.md](documentation-system)  
+4. [implementation-map.md](implementation-map)  
+5. Language pages matching your work: [python.md](python), [rust.md](rust), [coreml.md](coreml)
 
 ### Engineer designing first modules
 
-1. [implementation-map.md](19-developer/implementation-map)  
-2. [code-to-documentation-mapping.md](19-developer/code-to-documentation-mapping)  
-3. [configuration.md](19-developer/configuration)  
-4. [testing.md](19-developer/testing) and [quality-gates.md](19-developer/quality-gates)  
-5. [api.md](19-developer/api) / [sdk.md](19-developer/sdk) for interface intent only
+1. [implementation-map.md](implementation-map)  
+2. [code-to-documentation-mapping.md](code-to-documentation-mapping)  
+3. [configuration.md](configuration)  
+4. [testing.md](testing) and [quality-gates.md](quality-gates)  
+5. [api.md](api) / [sdk.md](sdk) for interface intent only
 
 ### Skeptical reviewer
 
 1. Confirm **no** engine code in repo root  
-2. [api.md](19-developer/api) — STATUS callout  
-3. [testing.md](19-developer/testing) — no tests yet  
-4. [security.md](19-developer/security) — planned controls, not deployed controls  
+2. [api.md](api) — STATUS callout  
+3. [testing.md](testing) — no tests yet  
+4. [security.md](security) — planned controls, not deployed controls  
 
 ---
 
@@ -89,7 +89,7 @@ Robber Baron studies **GS Quant** ([github.com/goldmansachs/gs-quant](https://gi
 - Robber Baron is **not** affiliated with or endorsed by Goldman Sachs.  
 - Do **not** copy proprietary GS material.  
 - Do **not** claim “Goldman Sachs-grade” quality or equivalence.  
-- License facts and integration posture: [`../22-open-source/gs-quant.md`](../22-open-source/gs-quant.md).
+- License facts and integration posture: [`../22-open-source/gs-quant.md`](22-open-source/gs-quant).
 
 ---
 
@@ -97,10 +97,10 @@ Robber Baron studies **GS Quant** ([github.com/goldmansachs/gs-quant](https://gi
 
 | Section | Path | Why developers care |
 |---------|------|---------------------|
-| Overview | [`../00-overview/`](../00-overview/) | Truthful product definition |
-| Architecture | [`../01-architecture/`](../01-architecture/) | ADRs and boundaries |
-| Open source | [`../22-open-source/`](../22-open-source/) | Stack choices and licenses |
-| Roadmap | [`../25-roadmap/`](../25-roadmap/) | Sequencing of build work |
+| Overview | [`../00-overview/`](00-overview/) | Truthful product definition |
+| Architecture | [`../01-architecture/`](01-architecture/) | ADRs and boundaries |
+| Open source | [`../22-open-source/`](22-open-source/) | Stack choices and licenses |
+| Roadmap | [`../25-roadmap/`](25-roadmap/) | Sequencing of build work |
 
 ---
 

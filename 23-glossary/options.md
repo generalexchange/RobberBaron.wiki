@@ -1,4 +1,4 @@
-# Glossary: Options
+﻿# Glossary: Options
 
 > **As of:** documentation pass 2026-09
 

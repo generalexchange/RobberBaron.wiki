@@ -2,7 +2,7 @@
 
 > **Status:** RESEARCH / PLANNED. Implementation status: **PLANNED**.
 >
-> Brand: **Robber Baron**. Companions: [`model-drift.md`](07-financial-machine-learning/model-drift), [`features.md`](07-financial-machine-learning/features), [`../04-statistics/descriptive-statistics.md`](../04-statistics/descriptive-statistics.md), [`../08-rag-cag/anomaly-detection.md`](../08-rag-cag/anomaly-detection.md).
+> Brand: **Robber Baron**. Companions: [`model-drift.md`](model-drift), [`features.md`](features), [`../04-statistics/descriptive-statistics.md`](04-statistics/descriptive-statistics), [`../08-rag-cag/anomaly-detection.md`](08-rag-cag/anomaly-detection).
 
 ---
 
@@ -42,8 +42,8 @@ Compare \(P_t^X\) vs \(P_{\mathrm{ref}}^X\). Two-sample tests under dependence n
 
 ## Related pages
 
-- [`model-drift.md`](07-financial-machine-learning/model-drift)  
-- [`leakage.md`](07-financial-machine-learning/leakage)  
+- [`model-drift.md`](model-drift)  
+- [`leakage.md`](leakage)  
 
 ---
 

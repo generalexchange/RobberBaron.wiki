@@ -1,4 +1,4 @@
-# Bibliography (by Domain)
+﻿# Bibliography (by Domain)
 
 > **As of:** documentation pass 2026-09  
 > Entries are pointers for researchers. Expand with edition/DOI details in `sources.yaml` as needed.
@@ -112,8 +112,8 @@
 
 - GS Quant — Apache-2.0 — github.com/goldmansachs/gs-quant  
 - QuantLib — BSD-3 / modified BSD — quantlib.org  
-- NumPy, SciPy, pandas, scikit-learn, PyTorch — see [`../22-open-source/`](../22-open-source/)  
+- NumPy, SciPy, pandas, scikit-learn, PyTorch — see [`../22-open-source/`](22-open-source/)  
 
 ---
 
-*Narrative context: [`../21-literature/`](../21-literature/).*
+*Narrative context: [`../21-literature/`](21-literature/).*

@@ -2,7 +2,7 @@
 
 > **Status:** RESEARCH / PLANNED. Implementation status: **PLANNED**.
 >
-> Brand: **Robber Baron**. Companions: [`rag.md`](08-rag-cag/rag), [`embeddings.md`](08-rag-cag/embeddings), [`financial-context.md`](08-rag-cag/financial-context), [`../02-floppydisk/data-provenance.md`](../02-floppydisk/data-provenance.md), [`../02-floppydisk/point-in-time-data.md`](../02-floppydisk/point-in-time-data.md).
+> Brand: **Robber Baron**. Companions: [`rag.md`](rag), [`embeddings.md`](embeddings), [`financial-context.md`](financial-context), [`../02-floppydisk/data-provenance.md`](02-floppydisk/data-provenance), [`../02-floppydisk/point-in-time-data.md`](02-floppydisk/point-in-time-data).
 
 ---
 
@@ -51,8 +51,8 @@ Chunking is a partition (with overlap) of token sequences; too small loses conte
 
 ## Related pages
 
-- [`retrieval-evaluation.md`](08-rag-cag/retrieval-evaluation)  
-- [`research-context.md`](08-rag-cag/research-context)  
+- [`retrieval-evaluation.md`](retrieval-evaluation)  
+- [`research-context.md`](research-context)  
 
 ---
 

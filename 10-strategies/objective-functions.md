@@ -54,7 +54,7 @@ flowchart LR
 
 ## Mathematical View
 
-\(\Phi:\mathcal{M}(\mathbb{R})\to\mathbb{R}\) on laws of \(\Pi\). Coherent risk measures (e.g. ES) have axiomatic appeal; Sharpe-like ratios have known weaknesses—see [../12-risk/performance-ratios.md](../12-risk/performance-ratios.md).
+\(\Phi:\mathcal{M}(\mathbb{R})\to\mathbb{R}\) on laws of \(\Pi\). Coherent risk measures (e.g. ES) have axiomatic appeal; Sharpe-like ratios have known weaknesses—see [../12-risk/performance-ratios.md](12-risk/performance-ratios).
 
 Constraints \(R(\pi)\in\mathcal{A}\) are not soft weights; they are feasibility gates.
 
@@ -62,6 +62,6 @@ Constraints \(R(\pi)\in\mathcal{A}\) are not soft weights; they are feasibility 
 
 ## Related
 
-- [strategy-selection-engine.md](10-strategies/strategy-selection-engine)  
-- [../12-risk/cvar.md](../12-risk/cvar.md)  
-- [../12-risk/kelly.md](../12-risk/kelly.md)  
+- [strategy-selection-engine.md](strategy-selection-engine)  
+- [../12-risk/cvar.md](12-risk/cvar)  
+- [../12-risk/kelly.md](12-risk/kelly)  

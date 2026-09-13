@@ -31,7 +31,7 @@ Negative delta, long gamma, long vega, typically negative theta. Crash convexity
 
 ## Typical use (descriptive)
 
-Bearish view or hedge building-block (see [protective-put.md](10-strategies/protective-put)).
+Bearish view or hedge building-block (see [protective-put.md](protective-put)).
 
 ---
 
@@ -57,4 +57,4 @@ Joint scenarios of spot and IV; compare hedge effectiveness vs cost; ES improvem
 
 ## Related
 
-- [long-call.md](10-strategies/long-call) · [protective-put.md](10-strategies/protective-put) · [../09-options/volatility-skew.md](../09-options/volatility-skew.md)  
+- [long-call.md](long-call) · [protective-put.md](protective-put) · [../09-options/volatility-skew.md](09-options/volatility-skew)  

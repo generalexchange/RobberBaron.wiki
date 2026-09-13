@@ -59,7 +59,7 @@ Role: scale **validated** pipelines, not invent them.
 
 - **Commonly cited:** Apache-2.0.
 - Verify pin + NOTICE; track component licenses.
-- See [license-analysis.md](22-open-source/license-analysis).
+- See [license-analysis.md](license-analysis).
 
 ---
 
@@ -87,7 +87,7 @@ Do not use Ray until local pipelines pass integrity tests.
 
 1. **Correctness before scale** (philosophy-aligned).
 2. **Seed streams per task** are mandatory for MC (Glasserman, 2003, RNG discipline themes).
-3. **Ray vs Dask:** choose based on workload shape ([dask.md](22-open-source/dask)); record ADR.
+3. **Ray vs Dask:** choose based on workload shape ([dask.md](dask)); record ADR.
 4. **Domain logic stays in RB**; Ray is plumbing.
 
 ---
@@ -113,7 +113,7 @@ Do not use Ray until local pipelines pass integrity tests.
 
 **Medium optional / later.** Strategic for scale-out; irrelevant to early docs-first phase except as future map.
 
-Related: [dask.md](22-open-source/dask), [optuna.md](22-open-source/optuna), [`../11-monte-carlo/parallel-simulation.md`](../11-monte-carlo/parallel-simulation.md).
+Related: [dask.md](dask), [optuna.md](optuna), [`../11-monte-carlo/parallel-simulation.md`](11-monte-carlo/parallel-simulation).
 
 ---
 

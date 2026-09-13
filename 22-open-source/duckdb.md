@@ -62,7 +62,7 @@ Role: local analytics, feature pre-aggregations, reproducible SQL transforms.
 
 - **Commonly cited:** MIT.
 - Verify pinned LICENSE; retain notices.
-- See [license-analysis.md](22-open-source/license-analysis).
+- See [license-analysis.md](license-analysis).
 
 ---
 
@@ -117,7 +117,7 @@ Role: local analytics, feature pre-aggregations, reproducible SQL transforms.
 
 **High optional** for research I/O and analytics ergonomics.
 
-Related: [pandas.md](22-open-source/pandas), [polars.md](22-open-source/polars), [`../02-floppydisk/`](../02-floppydisk/).
+Related: [pandas.md](pandas), [polars.md](polars), [`../02-floppydisk/`](02-floppydisk/).
 
 ---
 

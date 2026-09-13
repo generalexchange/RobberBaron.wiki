@@ -2,7 +2,7 @@
 
 > **Status:** RESEARCH / PLANNED. Implementation status: **PLANNED**.  
 > **Brand:** Robber Baron  
-> **Companions:** [`performance-engineering.md`](16-research/performance-engineering), [`research-hardware.md`](16-research/research-hardware), [`../11-monte-carlo/monte-carlo-performance.md`](../11-monte-carlo/monte-carlo-performance.md)
+> **Companions:** [`performance-engineering.md`](performance-engineering), [`research-hardware.md`](research-hardware), [`../11-monte-carlo/monte-carlo-performance.md`](11-monte-carlo/monte-carlo-performance)
 
 ---
 
@@ -43,8 +43,8 @@ Report \(\widehat{\mathrm{time}}\) with variability; asymptotic complexity \(O(\
 
 ## Related pages
 
-- [`../18-compute-economics/compute-pricing.md`](../18-compute-economics/compute-pricing.md)  
-- [`local-compute.md`](16-research/local-compute)  
+- [`../18-compute-economics/compute-pricing.md`](18-compute-economics/compute-pricing)  
+- [`local-compute.md`](local-compute)  
 
 ---
 

@@ -68,6 +68,6 @@ Order flow may inform **short-horizon forecasts** and **implementation risk**, a
 
 ## 5. Related
 
-- [market-microstructure.md](03-market-data/market-microstructure)  
-- [tick-data.md](03-market-data/tick-data)  
-- [options.md](03-market-data/options)  
+- [market-microstructure.md](market-microstructure)  
+- [tick-data.md](tick-data)  
+- [options.md](options)  

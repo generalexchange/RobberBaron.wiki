@@ -4,7 +4,7 @@
 >
 > Brand: **Robber Baron**. Upstream: Floppydisk PIT series. Downstream: forecasts feeding Monte Carlo, strategy, and risk.
 >
-> Companions: [`../04-statistics/README.md`](../04-statistics/README.md), [`../06-machine-learning/README.md`](../06-machine-learning/README.md), [`../07-financial-machine-learning/walk-forward-validation.md`](../07-financial-machine-learning/walk-forward-validation.md), [`../01-architecture/adr/ADR-010-walk-forward-validation.md`](../01-architecture/adr/ADR-010-walk-forward-validation.md).
+> Companions: [`../04-statistics/README.md`](04-statistics/README), [`../06-machine-learning/README.md`](06-machine-learning/README), [`../07-financial-machine-learning/walk-forward-validation.md`](07-financial-machine-learning/walk-forward-validation), [`../01-architecture/adr/ADR-010-walk-forward-validation.md`](01-architecture/adr/ADR-010-walk-forward-validation).
 
 ---
 
@@ -29,20 +29,20 @@ Three levels on each page: **Simple / Practical / Mathematical**. Callouts mark 
 
 | Document | Focus |
 |----------|-------|
-| [stationarity.md](05-time-series/stationarity) | Why moments and forecasts need stable laws—or honest local approximations |
-| [autocorrelation.md](05-time-series/autocorrelation) | ACF of levels, returns, and squared returns |
-| [partial-autocorrelation.md](05-time-series/partial-autocorrelation) | PACF and AR order intuition |
-| [arma.md](05-time-series/arma) | ARMA mean dynamics |
-| [arima.md](05-time-series/arima) | Integration and differencing |
-| [garch.md](05-time-series/garch) | Conditional heteroskedasticity |
-| [stochastic-volatility.md](05-time-series/stochastic-volatility) | Latent vol processes |
-| [kalman-filter.md](05-time-series/kalman-filter) | Filtering linear Gaussian state space |
-| [state-space-models.md](05-time-series/state-space-models) | General state-space thinking |
-| [regime-models.md](05-time-series/regime-models) | Hamilton-style and related regimes |
-| [cointegration.md](05-time-series/cointegration) | Long-run equilibria among nonstationaries |
-| [mean-reversion.md](05-time-series/mean-reversion) | Reversion hypotheses and tests |
-| [momentum.md](05-time-series/momentum) | Persistence hypotheses—not magic |
-| [forecasting.md](05-time-series/forecasting) | Evaluation protocol for forecasts |
+| [stationarity.md](stationarity) | Why moments and forecasts need stable laws—or honest local approximations |
+| [autocorrelation.md](autocorrelation) | ACF of levels, returns, and squared returns |
+| [partial-autocorrelation.md](partial-autocorrelation) | PACF and AR order intuition |
+| [arma.md](arma) | ARMA mean dynamics |
+| [arima.md](arima) | Integration and differencing |
+| [garch.md](garch) | Conditional heteroskedasticity |
+| [stochastic-volatility.md](stochastic-volatility) | Latent vol processes |
+| [kalman-filter.md](kalman-filter) | Filtering linear Gaussian state space |
+| [state-space-models.md](state-space-models) | General state-space thinking |
+| [regime-models.md](regime-models) | Hamilton-style and related regimes |
+| [cointegration.md](cointegration) | Long-run equilibria among nonstationaries |
+| [mean-reversion.md](mean-reversion) | Reversion hypotheses and tests |
+| [momentum.md](momentum) | Persistence hypotheses—not magic |
+| [forecasting.md](forecasting) | Evaluation protocol for forecasts |
 
 ---
 
@@ -62,9 +62,9 @@ flowchart LR
 
 ## Cross-links
 
-- Stats foundations: [`../04-statistics/distributions.md`](../04-statistics/distributions.md)  
-- ML models for sequences: [`../06-machine-learning/transformers.md`](../06-machine-learning/transformers.md), [`../06-machine-learning/time-series-foundation-models.md`](../06-machine-learning/time-series-foundation-models.md)  
-- Finance validation: [`../07-financial-machine-learning/README.md`](../07-financial-machine-learning/README.md)  
+- Stats foundations: [`../04-statistics/distributions.md`](04-statistics/distributions)  
+- ML models for sequences: [`../06-machine-learning/transformers.md`](06-machine-learning/transformers), [`../06-machine-learning/time-series-foundation-models.md`](06-machine-learning/time-series-foundation-models)  
+- Finance validation: [`../07-financial-machine-learning/README.md`](07-financial-machine-learning/README)  
 
 ---
 

@@ -53,7 +53,7 @@ NumPy → SciPy → pandas / Polars → statsmodels → scikit-learn → Robber 
 | scikit-learn | Classical ML estimators & pipelines | Parallel ML framework without need |
 | Robber Baron | Finance-specific features, forecasts, MC, strategies, risk, validation | Generic ML toolkit |
 
-See [`../22-open-source/`](../22-open-source/) for licenses and integration notes.
+See [`../22-open-source/`](22-open-source/) for licenses and integration notes.
 
 ---
 
@@ -106,9 +106,9 @@ Until then, do not invent fake `pip install robber-baron` instructions as if pub
 
 ## Related docs
 
-- [`../01-architecture/python-rust-coreml.md`](../01-architecture/python-rust-coreml.md)  
-- [rust.md](19-developer/rust), [coreml.md](19-developer/coreml)  
-- [`../22-open-source/numpy.md`](../22-open-source/numpy.md) and siblings  
+- [`../01-architecture/python-rust-coreml.md`](01-architecture/python-rust-coreml)  
+- [rust.md](rust), [coreml.md](coreml)  
+- [`../22-open-source/numpy.md`](22-open-source/numpy) and siblings  
 
 ---
 

@@ -26,7 +26,7 @@ ML → forecast distribution → strategy candidates → Monte Carlo → risk �
 model → buy/sell
 ```
 
-See [ml-to-strategy-selection.md](10-strategies/ml-to-strategy-selection) and [ADR-008](../01-architecture/adr/ADR-008-ml-as-forecast-not-trade-oracle.md).
+See [ml-to-strategy-selection.md](ml-to-strategy-selection) and [ADR-008](01-architecture/adr/ADR-008-ml-as-forecast-not-trade-oracle).
 
 ---
 
@@ -36,32 +36,32 @@ See [ml-to-strategy-selection.md](10-strategies/ml-to-strategy-selection) and [A
 
 | Document | Role |
 |----------|------|
-| [strategy-engine.md](10-strategies/strategy-engine) | Generic Strategy schema (conceptual) |
-| [ml-to-strategy-selection.md](10-strategies/ml-to-strategy-selection) | Critical ML→…→score pipeline |
-| [forecast-distributions.md](10-strategies/forecast-distributions) | Forecast objects as inputs |
-| [strategy-selection-engine.md](10-strategies/strategy-selection-engine) | Candidate generation & filters |
-| [objective-functions.md](10-strategies/objective-functions) | ILLUSTRATIVE weighted scores |
+| [strategy-engine.md](strategy-engine) | Generic Strategy schema (conceptual) |
+| [ml-to-strategy-selection.md](ml-to-strategy-selection) | Critical ML→…→score pipeline |
+| [forecast-distributions.md](forecast-distributions) | Forecast objects as inputs |
+| [strategy-selection-engine.md](strategy-selection-engine) | Candidate generation & filters |
+| [objective-functions.md](objective-functions) | ILLUSTRATIVE weighted scores |
 
 ### Structures (evaluation templates)
 
 | Document | Structure |
 |----------|-----------|
-| [covered-call.md](10-strategies/covered-call) | Long stock + short call |
-| [cash-secured-put.md](10-strategies/cash-secured-put) | Short put + cash |
-| [long-call.md](10-strategies/long-call) | Long call |
-| [long-put.md](10-strategies/long-put) | Long put |
-| [protective-put.md](10-strategies/protective-put) | Long stock + long put |
-| [vertical-spreads.md](10-strategies/vertical-spreads) | Debit/credit verticals |
-| [calendar-spreads.md](10-strategies/calendar-spreads) | Same strike, different expiries |
-| [diagonal-spreads.md](10-strategies/diagonal-spreads) | Different strike & expiry |
-| [iron-condor.md](10-strategies/iron-condor) | Short + long OTM call/put wings |
-| [iron-butterfly.md](10-strategies/iron-butterfly) | Short ATM straddle + wings |
-| [butterfly.md](10-strategies/butterfly) | Winged same-expiry fly |
-| [straddle.md](10-strategies/straddle) | Call + put same \(K\) |
-| [strangle.md](10-strategies/strangle) | OTM call + OTM put |
-| [collars.md](10-strategies/collars) | Stock + put + call |
-| [synthetic-positions.md](10-strategies/synthetic-positions) | Synthetics via put–call |
-| [multi-leg-strategies.md](10-strategies/multi-leg-strategies) | Composition & constraints |
+| [covered-call.md](covered-call) | Long stock + short call |
+| [cash-secured-put.md](cash-secured-put) | Short put + cash |
+| [long-call.md](long-call) | Long call |
+| [long-put.md](long-put) | Long put |
+| [protective-put.md](protective-put) | Long stock + long put |
+| [vertical-spreads.md](vertical-spreads) | Debit/credit verticals |
+| [calendar-spreads.md](calendar-spreads) | Same strike, different expiries |
+| [diagonal-spreads.md](diagonal-spreads) | Different strike & expiry |
+| [iron-condor.md](iron-condor) | Short + long OTM call/put wings |
+| [iron-butterfly.md](iron-butterfly) | Short ATM straddle + wings |
+| [butterfly.md](butterfly) | Winged same-expiry fly |
+| [straddle.md](straddle) | Call + put same \(K\) |
+| [strangle.md](strangle) | OTM call + OTM put |
+| [collars.md](collars) | Stock + put + call |
+| [synthetic-positions.md](synthetic-positions) | Synthetics via put–call |
+| [multi-leg-strategies.md](multi-leg-strategies) | Composition & constraints |
 
 ---
 
@@ -73,9 +73,9 @@ Each structure page covers: structure, payoff, max profit/loss, breakeven, Greek
 
 ## Related
 
-- [../09-options/](../09-options/)  
-- [../11-monte-carlo/](../11-monte-carlo/)  
-- [../12-risk/](../12-risk/)  
+- [../09-options/](09-options/)  
+- [../11-monte-carlo/](11-monte-carlo/)  
+- [../12-risk/](12-risk/)  
 
 ---
 

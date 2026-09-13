@@ -2,7 +2,7 @@
 
 > **Status:** RESEARCH / PLANNED. Implementation status: **PLANNED**.
 >
-> Brand: **Robber Baron**. Companions: [`decision-trees.md`](06-machine-learning/decision-trees), [`random-forests.md`](06-machine-learning/random-forests), [`ensembles.md`](06-machine-learning/ensembles), [`../07-financial-machine-learning/overfitting.md`](../07-financial-machine-learning/overfitting.md), [`../07-financial-machine-learning/feature-importance.md`](../07-financial-machine-learning/feature-importance.md).
+> Brand: **Robber Baron**. Companions: [`decision-trees.md`](decision-trees), [`random-forests.md`](random-forests), [`ensembles.md`](ensembles), [`../07-financial-machine-learning/overfitting.md`](07-financial-machine-learning/overfitting), [`../07-financial-machine-learning/feature-importance.md`](07-financial-machine-learning/feature-importance).
 
 ---
 
@@ -88,9 +88,9 @@ Moderate to high; GPU optional; still usually cheaper than large transformers on
 
 ## Related pages
 
-- [`random-forests.md`](06-machine-learning/random-forests)  
-- [`neural-networks.md`](06-machine-learning/neural-networks)  
-- [`model-selection.md`](06-machine-learning/model-selection)  
+- [`random-forests.md`](random-forests)  
+- [`neural-networks.md`](neural-networks)  
+- [`model-selection.md`](model-selection)  
 
 ---
 

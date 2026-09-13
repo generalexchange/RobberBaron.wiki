@@ -100,9 +100,9 @@ Numerical convergence ≠ profitability.
 
 ## Related
 
-- [confidence-intervals.md](11-monte-carlo/confidence-intervals)  
-- [variance-reduction.md](11-monte-carlo/variance-reduction)  
-- [path-generation.md](11-monte-carlo/path-generation)  
-- [quasi-monte-carlo.md](11-monte-carlo/quasi-monte-carlo)  
-- [monte-carlo-performance.md](11-monte-carlo/monte-carlo-performance)  
-- [monte-carlo-overview.md](11-monte-carlo/monte-carlo-overview)  
+- [confidence-intervals.md](confidence-intervals)  
+- [variance-reduction.md](variance-reduction)  
+- [path-generation.md](path-generation)  
+- [quasi-monte-carlo.md](quasi-monte-carlo)  
+- [monte-carlo-performance.md](monte-carlo-performance)  
+- [monte-carlo-overview.md](monte-carlo-overview)  

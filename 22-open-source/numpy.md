@@ -65,7 +65,7 @@ In Robber Baron terms: NumPy is the **lowest trusted computational contract** in
 - **Robber Baron policy:** treat as **verify-before-vendoring**. Pin a version, read that version’s `LICENSE.txt`, retain notices in any redistribution.
 - Do not assume “BSD” without checking the exact text for the release you ship.
 
-See [license-analysis.md](22-open-source/license-analysis).
+See [license-analysis.md](license-analysis).
 
 ---
 
@@ -127,7 +127,7 @@ Know `ndarray` shape/dtype, slicing, broadcasting, boolean masks, and seeded RNG
 
 **Maximum.** If Robber Baron’s Python research path exists at all, NumPy is underneath it.
 
-Related: [scipy.md](22-open-source/scipy), [pandas.md](22-open-source/pandas), [comparison-matrix.md](22-open-source/comparison-matrix), [`../11-monte-carlo/`](../11-monte-carlo/).
+Related: [scipy.md](scipy), [pandas.md](pandas), [comparison-matrix.md](comparison-matrix), [`../11-monte-carlo/`](11-monte-carlo/).
 
 ---
 

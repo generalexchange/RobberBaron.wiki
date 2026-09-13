@@ -2,7 +2,7 @@
 
 > **Status:** RESEARCH / PLANNED. Template for future artifacts. Implementation status: **PLANNED**.  
 > **Brand:** Robber Baron  
-> **Companions:** [`strategy-card-template.md`](15-model-validation/strategy-card-template), [`experiment-card-template.md`](15-model-validation/experiment-card-template), [`verification.md`](15-model-validation/verification)
+> **Companions:** [`strategy-card-template.md`](strategy-card-template), [`experiment-card-template.md`](experiment-card-template), [`verification.md`](verification)
 
 ---
 
@@ -79,8 +79,8 @@ The card is metadata \(M\) such that consumers can reconstruct the claim \((\hat
 
 ## Related pages
 
-- [`research-output.md`](15-model-validation/research-output)  
-- [`../17-strategy-marketplace/model-registry.md`](../17-strategy-marketplace/model-registry.md)  
+- [`research-output.md`](research-output)  
+- [`../17-strategy-marketplace/model-registry.md`](17-strategy-marketplace/model-registry)  
 
 ---
 

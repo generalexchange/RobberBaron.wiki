@@ -2,7 +2,7 @@
 
 > **Status:** RESEARCH / PLANNED. Implementation status: **PLANNED**.  
 > **Brand:** Robber Baron  
-> **Companions:** [`reproducibility.md`](16-research/reproducibility), [`local-compute.md`](16-research/local-compute), [`../18-compute-economics/compute-metering.md`](../18-compute-economics/compute-metering.md)
+> **Companions:** [`reproducibility.md`](reproducibility), [`local-compute.md`](local-compute), [`../18-compute-economics/compute-metering.md`](18-compute-economics/compute-metering)
 
 ---
 
@@ -31,7 +31,7 @@ Provenance {
 ```
 
 > **WARNING**
-> Do not embed secrets, private IPs, or credentials in provenance logs. See [`../26-policies/security-and-secrets.md`](../26-policies/security-and-secrets.md).
+> Do not embed secrets, private IPs, or credentials in provenance logs. See [`../26-policies/security-and-secrets.md`](26-policies/security-and-secrets).
 
 ---
 
@@ -43,8 +43,8 @@ Provenance is a witness \(w\) such that recomputation \(R(w)\) targets equality 
 
 ## Related pages
 
-- [`observability.md`](16-research/observability)  
-- [`research-hardware.md`](16-research/research-hardware)  
+- [`observability.md`](observability)  
+- [`research-hardware.md`](research-hardware)  
 
 ---
 

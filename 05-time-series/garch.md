@@ -2,7 +2,7 @@
 
 > **Status:** RESEARCH / PLANNED volatility modeling baselines. Implementation status: **PLANNED**.
 >
-> Brand: **Robber Baron**. Companions: [`arma.md`](05-time-series/arma), [`stochastic-volatility.md`](05-time-series/stochastic-volatility), [`autocorrelation.md`](05-time-series/autocorrelation), [`../04-statistics/distributions.md`](../04-statistics/distributions.md), [`forecasting.md`](05-time-series/forecasting).
+> Brand: **Robber Baron**. Companions: [`arma.md`](arma), [`stochastic-volatility.md`](stochastic-volatility), [`autocorrelation.md`](autocorrelation), [`../04-statistics/distributions.md`](04-statistics/distributions), [`forecasting.md`](forecasting).
 
 ---
 
@@ -113,9 +113,9 @@ Multi-step variance forecasts recurse to the unconditional variance \(\omega/(1-
 
 ## Related pages
 
-- [`stochastic-volatility.md`](05-time-series/stochastic-volatility)  
-- [`regime-models.md`](05-time-series/regime-models)  
-- [`../07-financial-machine-learning/probability-forecasting.md`](../07-financial-machine-learning/probability-forecasting.md)  
+- [`stochastic-volatility.md`](stochastic-volatility)  
+- [`regime-models.md`](regime-models)  
+- [`../07-financial-machine-learning/probability-forecasting.md`](07-financial-machine-learning/probability-forecasting)  
 
 ---
 

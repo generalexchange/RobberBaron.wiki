@@ -88,9 +88,9 @@ Fail the build (when CI exists) if parity drifts beyond documented epsilon witho
 
 ## Related docs
 
-- [`../01-architecture/adr/ADR-005-rust-for-performance-sim.md`](../01-architecture/adr/ADR-005-rust-for-performance-sim.md)  
-- [performance.md](19-developer/performance), [testing.md](19-developer/testing)  
-- [`../11-monte-carlo/`](../11-monte-carlo/)  
+- [`../01-architecture/adr/ADR-005-rust-for-performance-sim.md`](01-architecture/adr/ADR-005-rust-for-performance-sim)  
+- [performance.md](performance), [testing.md](testing)  
+- [`../11-monte-carlo/`](11-monte-carlo/)  
 
 ---
 

@@ -2,7 +2,7 @@
 
 > **Status:** RESEARCH / PLANNED. Implementation status: **PLANNED**.  
 > **Brand:** Robber Baron  
-> **Companions:** [`../16-research/reproducibility.md`](../16-research/reproducibility.md), [`numerical-accuracy.md`](15-model-validation/numerical-accuracy), [`../16-research/computational-provenance.md`](../16-research/computational-provenance.md)
+> **Companions:** [`../16-research/reproducibility.md`](16-research/reproducibility), [`numerical-accuracy.md`](numerical-accuracy), [`../16-research/computational-provenance.md`](16-research/computational-provenance)
 
 ---
 
@@ -26,7 +26,7 @@ If you cannot reproduce it, you cannot validate it.
 - Data snapshot ids  
 - Seeds  
 - Dependency lockfiles  
-- Environment description (OS/arch—see [`../16-research/research-hardware.md`](../16-research/research-hardware.md))  
+- Environment description (OS/arch—see [`../16-research/research-hardware.md`](16-research/research-hardware))  
 - Output digests  
 
 ### Levels
@@ -37,7 +37,7 @@ If you cannot reproduce it, you cannot validate it.
 | Tolerance match | Within ε for floats / MC SE |
 | Semantic match | Same conclusions under protocol (weaker) |
 
-Stochastic Monte Carlo requires seed control + tolerance policy—see [`../11-monte-carlo/confidence-intervals.md`](../11-monte-carlo/confidence-intervals.md).
+Stochastic Monte Carlo requires seed control + tolerance policy—see [`../11-monte-carlo/confidence-intervals.md`](11-monte-carlo/confidence-intervals).
 
 ---
 
@@ -57,8 +57,8 @@ Let \(R(c, d, s)\) be the runner. Reproducibility asserts \(R(c,d,s)=R(c,d,s)\) 
 
 ## Related pages
 
-- [`../16-research/deterministic-research.md`](../16-research/deterministic-research.md)  
-- [`verification-tests.md`](15-model-validation/verification-tests)  
+- [`../16-research/deterministic-research.md`](16-research/deterministic-research)  
+- [`verification-tests.md`](verification-tests)  
 
 ---
 

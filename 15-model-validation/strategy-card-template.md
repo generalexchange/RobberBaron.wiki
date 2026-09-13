@@ -2,7 +2,7 @@
 
 > **Status:** RESEARCH / PLANNED. Template for future artifacts. Implementation status: **PLANNED**.  
 > **Brand:** Robber Baron  
-> **Companions:** [`model-card-template.md`](15-model-validation/model-card-template), [`strategy-score.md`](15-model-validation/strategy-score), [`../10-strategies/strategy-engine.md`](../10-strategies/strategy-engine.md)
+> **Companions:** [`model-card-template.md`](model-card-template), [`strategy-score.md`](strategy-score), [`../10-strategies/strategy-engine.md`](10-strategies/strategy-engine)
 
 ---
 
@@ -72,9 +72,9 @@ A **strategy card** documents a decision rule, its forecast bindings, execution/
 
 ## Related pages
 
-- [`../14-backtesting/execution-assumptions.md`](../14-backtesting/execution-assumptions.md)  
-- [`../17-strategy-marketplace/strategy-registry.md`](../17-strategy-marketplace/strategy-registry.md)  
-- [`economic-validation.md`](15-model-validation/economic-validation)  
+- [`../14-backtesting/execution-assumptions.md`](14-backtesting/execution-assumptions)  
+- [`../17-strategy-marketplace/strategy-registry.md`](17-strategy-marketplace/strategy-registry)  
+- [`economic-validation.md`](economic-validation)  
 
 ---
 

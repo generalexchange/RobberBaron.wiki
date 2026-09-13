@@ -32,6 +32,6 @@ Machine learning is often mis-sold as an autonomous trader. Point classification
 
 ## Related
 
-- [../architecture.md](../architecture.md)  
-- [ADR-007](01-architecture/adr/ADR-007-monte-carlo-uncertainty-engine)  
-- [ADR-010](01-architecture/adr/ADR-010-walk-forward-validation)  
+- [../architecture.md](architecture)  
+- [ADR-007](ADR-007-monte-carlo-uncertainty-engine)  
+- [ADR-010](ADR-010-walk-forward-validation)  

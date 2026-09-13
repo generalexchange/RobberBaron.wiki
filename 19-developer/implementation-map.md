@@ -79,7 +79,7 @@ Names are provisional.
 
 ## Build sequence hint
 
-See [`../25-roadmap/`](../25-roadmap/) for sequencing. Engineering intuition:
+See [`../25-roadmap/`](25-roadmap/) for sequencing. Engineering intuition:
 
 1. Schemas + PIT feature discipline  
 2. Reference pricing / MC in Python  
@@ -90,8 +90,8 @@ See [`../25-roadmap/`](../25-roadmap/) for sequencing. Engineering intuition:
 
 ## Related docs
 
-- [code-to-documentation-mapping.md](19-developer/code-to-documentation-mapping)  
-- [`../01-architecture/system-components.md`](../01-architecture/system-components.md)  
+- [code-to-documentation-mapping.md](code-to-documentation-mapping)  
+- [`../01-architecture/system-components.md`](01-architecture/system-components)  
 
 ---
 

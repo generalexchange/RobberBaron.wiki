@@ -28,10 +28,10 @@ Look-ahead bias and leakage are the quiet assassins of quant research. Joining o
 ### Mitigations
 
 - Prefer failing closed on missing availability clocks  
-- Deep guidance in [../../02-floppydisk/point-in-time-data.md](../../02-floppydisk/point-in-time-data.md)  
+- Deep guidance in [../../02-floppydisk/point-in-time-data.md](02-floppydisk/point-in-time-data)  
 
 ## Related
 
-- [ADR-001](01-architecture/adr/ADR-001-floppydisk-data-layer)  
-- [ADR-010](01-architecture/adr/ADR-010-walk-forward-validation)  
-- [../data-flow.md](../data-flow.md)  
+- [ADR-001](ADR-001-floppydisk-data-layer)  
+- [ADR-010](ADR-010-walk-forward-validation)  
+- [../data-flow.md](data-flow)  

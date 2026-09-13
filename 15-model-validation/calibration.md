@@ -2,7 +2,7 @@
 
 > **Status:** RESEARCH / PLANNED. Implementation status: **PLANNED**.  
 > **Brand:** Robber Baron  
-> **Companions:** [`../07-financial-machine-learning/calibration.md`](../07-financial-machine-learning/calibration.md), [`uncertainty.md`](15-model-validation/uncertainty), [`confidence.md`](15-model-validation/confidence)
+> **Companions:** [`../07-financial-machine-learning/calibration.md`](07-financial-machine-learning/calibration), [`uncertainty.md`](uncertainty), [`confidence.md`](confidence)
 
 ---
 
@@ -57,8 +57,8 @@ For probabilistic forecast \(F_t\) of \(Y_{t+h}\), ideal calibration includes
 
 ## Related pages
 
-- [`statistical-validation.md`](15-model-validation/statistical-validation)  
-- [`../04-statistics/probability.md`](../04-statistics/probability.md)  
+- [`statistical-validation.md`](statistical-validation)  
+- [`../04-statistics/probability.md`](04-statistics/probability)  
 
 ---
 

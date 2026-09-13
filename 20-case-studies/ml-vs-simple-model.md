@@ -1,4 +1,4 @@
-# Case Study: ML vs Simple Model
+﻿# Case Study: ML vs Simple Model
 
 > **Status:** RESEARCH narrative  
 > **As of:** documentation pass 2026-09
@@ -58,4 +58,4 @@ ML is preferred only with:
 
 ## CONCLUSION
 
-Robber Baron’s ADR-008 stance stands: ML is a **forecast tool**, not a trade oracle. Complexity must pay rent in validation. Cross-link: [`../07-financial-machine-learning/overfitting.md`](../07-financial-machine-learning/overfitting.md).
+Robber Baron’s ADR-008 stance stands: ML is a **forecast tool**, not a trade oracle. Complexity must pay rent in validation. Cross-link: [`../07-financial-machine-learning/overfitting.md`](07-financial-machine-learning/overfitting).

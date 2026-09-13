@@ -97,7 +97,7 @@ Under no-arbitrage, European call prices are decreasing and convex in \(K\), and
 
 ## Related
 
-- [payoff-functions.md](09-options/payoff-functions)  
-- [american-options.md](09-options/american-options)  
-- [european-options.md](09-options/european-options)  
-- [early-exercise.md](09-options/early-exercise)  
+- [payoff-functions.md](payoff-functions)  
+- [american-options.md](american-options)  
+- [european-options.md](european-options)  
+- [early-exercise.md](early-exercise)  

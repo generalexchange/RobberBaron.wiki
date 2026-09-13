@@ -2,7 +2,7 @@
 
 > **Status:** RESEARCH / PLANNED. Implementation status: **PLANNED** (automation later).  
 > **Brand:** Robber Baron  
-> **Companions:** [`experiment-card-template.md`](15-model-validation/experiment-card-template), [`../14-backtesting/what-can-go-wrong.md`](../14-backtesting/what-can-go-wrong.md), [`verification-tests.md`](15-model-validation/verification-tests)
+> **Companions:** [`experiment-card-template.md`](experiment-card-template), [`../14-backtesting/what-can-go-wrong.md`](14-backtesting/what-can-go-wrong), [`verification-tests.md`](verification-tests)
 
 ---
 
@@ -64,8 +64,8 @@ Checklist approximates the support of policy \(\mathcal{P}_v\): missing items â‡
 
 ## Related pages
 
-- [`validation-framework.md`](15-model-validation/validation-framework)  
-- [`../16-research/research-workflow.md`](../16-research/research-workflow.md)  
+- [`validation-framework.md`](validation-framework)  
+- [`../16-research/research-workflow.md`](16-research/research-workflow)  
 
 ---
 

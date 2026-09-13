@@ -82,8 +82,8 @@ For nonlinear \(\Pi(S)\), local factor risk via Jacobians / bump-and-revalue on 
 ## How Robber Baron Might Use This (PLANNED)
 
 - Factor dashboards for research portfolios and strategy books.  
-- Factor-bump scenarios feeding [scenario-analysis.md](12-risk/scenario-analysis).  
-- Link to [../13-portfolio/factor-models.md](../13-portfolio/factor-models.md).  
+- Factor-bump scenarios feeding [scenario-analysis.md](scenario-analysis).  
+- Link to [../13-portfolio/factor-models.md](13-portfolio/factor-models).  
 - Keep claims descriptive, not advisory.
 
 Clean factor R² ≠ profitability.
@@ -92,8 +92,8 @@ Clean factor R² ≠ profitability.
 
 ## Related
 
-- [portfolio-risk.md](12-risk/portfolio-risk)  
-- [beta.md](12-risk/beta)  
-- [scenario-analysis.md](12-risk/scenario-analysis)  
-- [../13-portfolio/factor-exposure.md](../13-portfolio/factor-exposure.md)  
-- [risk-overview.md](12-risk/risk-overview)  
+- [portfolio-risk.md](portfolio-risk)  
+- [beta.md](beta)  
+- [scenario-analysis.md](scenario-analysis)  
+- [../13-portfolio/factor-exposure.md](13-portfolio/factor-exposure)  
+- [risk-overview.md](risk-overview)  

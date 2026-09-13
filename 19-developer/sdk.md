@@ -11,7 +11,7 @@
 
 Provide ergonomic, typed clients that:
 
-- Speak the future API contracts ([api.md](19-developer/api))  
+- Speak the future API contracts ([api.md](api))  
 - Enforce as-of / point-in-time parameters in method signatures  
 - Download and cache research artifacts reproducibly  
 - Fail loudly on schema mismatch  
@@ -65,9 +65,9 @@ This snippet is **fiction for interface shape**. It must not be treated as a wor
 
 ## Related docs
 
-- [api.md](19-developer/api)  
-- [getting-started.md](19-developer/getting-started)  
-- [`../22-open-source/gs-quant.md`](../22-open-source/gs-quant.md) (packaging lessons, not affiliation)  
+- [api.md](api)  
+- [getting-started.md](getting-started)  
+- [`../22-open-source/gs-quant.md`](22-open-source/gs-quant) (packaging lessons, not affiliation)  
 
 ---
 

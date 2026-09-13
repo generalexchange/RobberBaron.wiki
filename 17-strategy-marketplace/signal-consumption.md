@@ -2,7 +2,7 @@
 
 > **Status:** RESEARCH / PLANNED. Implementation status: **PLANNED**.  
 > **Brand:** Robber Baron  
-> **Companions:** [`../14-backtesting/execution-model.md`](../14-backtesting/execution-model.md), [`../18-compute-economics/signal-pricing.md`](../18-compute-economics/signal-pricing.md), [`licensing.md`](17-strategy-marketplace/licensing)
+> **Companions:** [`../14-backtesting/execution-model.md`](14-backtesting/execution-model), [`../18-compute-economics/signal-pricing.md`](18-compute-economics/signal-pricing), [`licensing.md`](licensing)
 
 ---
 
@@ -42,8 +42,8 @@ Signal \(s_t = g(\mathcal{I}_t; m)\) delivered with metadata \((t, m_v, T, H)\).
 
 ## Related pages
 
-- [`strategy-lifecycle.md`](17-strategy-marketplace/strategy-lifecycle)  
-- [`../26-policies/brokerage-boundary.md`](../26-policies/brokerage-boundary.md)  
+- [`strategy-lifecycle.md`](strategy-lifecycle)  
+- [`../26-policies/brokerage-boundary.md`](26-policies/brokerage-boundary)  
 
 ---
 

@@ -69,7 +69,7 @@ are **not** automatically \(\mathbb{Q}\)-objects.
 
 ## Related
 
-- [black-scholes.md](09-options/black-scholes)  
-- [calibration.md](09-options/calibration)  
-- [../10-strategies/ml-to-strategy-selection.md](../10-strategies/ml-to-strategy-selection.md)  
-- [../01-architecture/adr/ADR-008-ml-as-forecast-not-trade-oracle.md](../01-architecture/adr/ADR-008-ml-as-forecast-not-trade-oracle.md)  
+- [black-scholes.md](black-scholes)  
+- [calibration.md](calibration)  
+- [../10-strategies/ml-to-strategy-selection.md](10-strategies/ml-to-strategy-selection)  
+- [../01-architecture/adr/ADR-008-ml-as-forecast-not-trade-oracle.md](01-architecture/adr/ADR-008-ml-as-forecast-not-trade-oracle)  

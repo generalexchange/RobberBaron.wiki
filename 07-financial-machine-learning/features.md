@@ -2,7 +2,7 @@
 
 > **Status:** RESEARCH / PLANNED feature store semantics. Implementation status: **PLANNED**.
 >
-> Brand: **Robber Baron**. Companions: [`leakage.md`](07-financial-machine-learning/leakage), [`feature-drift.md`](07-financial-machine-learning/feature-drift), [`feature-importance.md`](07-financial-machine-learning/feature-importance), [`../06-machine-learning/feature-selection.md`](../06-machine-learning/feature-selection.md), [`../02-floppydisk/point-in-time-data.md`](../02-floppydisk/point-in-time-data.md), [`../03-market-data/order-flow.md`](../03-market-data/order-flow.md).
+> Brand: **Robber Baron**. Companions: [`leakage.md`](leakage), [`feature-drift.md`](feature-drift), [`feature-importance.md`](feature-importance), [`../06-machine-learning/feature-selection.md`](06-machine-learning/feature-selection), [`../02-floppydisk/point-in-time-data.md`](02-floppydisk/point-in-time-data), [`../03-market-data/order-flow.md`](03-market-data/order-flow).
 
 ---
 
@@ -50,7 +50,7 @@ Fractional differentiation and stationarization tricks (discussed in financial M
 
 ## Validation
 
-Feature drift monitors ([`feature-drift.md`](07-financial-machine-learning/feature-drift)); ablation; leakage unit tests.
+Feature drift monitors ([`feature-drift.md`](feature-drift)); ablation; leakage unit tests.
 
 ## Robber Baron use case (PLANNED)
 
@@ -62,8 +62,8 @@ Feature drift monitors ([`feature-drift.md`](07-financial-machine-learning/featu
 
 ## Related pages
 
-- [`labels.md`](07-financial-machine-learning/labels)  
-- [`../08-rag-cag/financial-context.md`](../08-rag-cag/financial-context.md)  
+- [`labels.md`](labels)  
+- [`../08-rag-cag/financial-context.md`](08-rag-cag/financial-context)  
 
 ---
 

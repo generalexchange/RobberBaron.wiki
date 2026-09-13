@@ -2,7 +2,7 @@
 
 > **Status:** RESEARCH / PLANNED second-moment objects for risk and portfolio research. No production covariance engine in-repo.
 >
-> Brand: **Robber Baron**. Companions: [`correlation.md`](04-statistics/correlation), [`descriptive-statistics.md`](04-statistics/descriptive-statistics), [`../05-time-series/garch.md`](../05-time-series/garch.md), [`../01-architecture/adr/ADR-007-monte-carlo-uncertainty-engine.md`](../01-architecture/adr/ADR-007-monte-carlo-uncertainty-engine.md).
+> Brand: **Robber Baron**. Companions: [`correlation.md`](correlation), [`descriptive-statistics.md`](descriptive-statistics), [`../05-time-series/garch.md`](05-time-series/garch), [`../01-architecture/adr/ADR-007-monte-carlo-uncertainty-engine.md`](01-architecture/adr/ADR-007-monte-carlo-uncertainty-engine).
 
 ---
 
@@ -106,9 +106,9 @@ Sample: \(O(n p^2)\). Inversion: \(O(p^3)\). Dynamic models: much heavier. Facto
 
 ## Related pages
 
-- [`correlation.md`](04-statistics/correlation)  
-- [`robust-statistics.md`](04-statistics/robust-statistics)  
-- [`../05-time-series/garch.md`](../05-time-series/garch.md)  
+- [`correlation.md`](correlation)  
+- [`robust-statistics.md`](robust-statistics)  
+- [`../05-time-series/garch.md`](05-time-series/garch)  
 
 ---
 

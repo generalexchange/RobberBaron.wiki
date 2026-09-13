@@ -2,7 +2,7 @@
 
 > **Status:** RESEARCH / PLANNED. Implementation status: **PLANNED**.
 >
-> Brand: **Robber Baron**. Companions: [`similarity-search.md`](08-rag-cag/similarity-search), [`embeddings.md`](08-rag-cag/embeddings), [`anomaly-detection.md`](08-rag-cag/anomaly-detection), [`../06-machine-learning/unsupervised-learning.md`](../06-machine-learning/unsupervised-learning.md), [`../07-financial-machine-learning/regime-detection.md`](../07-financial-machine-learning/regime-detection.md).
+> Brand: **Robber Baron**. Companions: [`similarity-search.md`](similarity-search), [`embeddings.md`](embeddings), [`anomaly-detection.md`](anomaly-detection), [`../06-machine-learning/unsupervised-learning.md`](06-machine-learning/unsupervised-learning), [`../07-financial-machine-learning/regime-detection.md`](07-financial-machine-learning/regime-detection).
 
 ---
 
@@ -57,8 +57,8 @@ k-means, hierarchical, GMM, graph communities on similarity graphs \(W_{ij}=s(e_
 
 ## Related pages
 
-- [`anomaly-detection.md`](08-rag-cag/anomaly-detection)  
-- [`financial-context.md`](08-rag-cag/financial-context)  
+- [`anomaly-detection.md`](anomaly-detection)  
+- [`financial-context.md`](financial-context)  
 
 ---
 

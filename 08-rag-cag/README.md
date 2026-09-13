@@ -2,15 +2,15 @@
 
 > **Status:** RESEARCH / PLANNED. No vector database, embedding service, or LLM orchestration ships in this repository yet.
 >
-> Brand: **Robber Baron**. Context systems enrich quantitative work with documents and historical analogs. They do **not** replace numeric forecast engines—see [`llm-role.md`](08-rag-cag/llm-role) and [`../01-architecture/adr/ADR-008-ml-as-forecast-not-trade-oracle.md`](../01-architecture/adr/ADR-008-ml-as-forecast-not-trade-oracle.md).
+> Brand: **Robber Baron**. Context systems enrich quantitative work with documents and historical analogs. They do **not** replace numeric forecast engines—see [`llm-role.md`](llm-role) and [`../01-architecture/adr/ADR-008-ml-as-forecast-not-trade-oracle.md`](01-architecture/adr/ADR-008-ml-as-forecast-not-trade-oracle).
 >
-> Companions: [`../07-financial-machine-learning/features.md`](../07-financial-machine-learning/features.md), [`../06-machine-learning/transformers.md`](../06-machine-learning/transformers.md), [`../02-floppydisk/README.md`](../02-floppydisk/README.md).
+> Companions: [`../07-financial-machine-learning/features.md`](07-financial-machine-learning/features), [`../06-machine-learning/transformers.md`](06-machine-learning/transformers), [`../02-floppydisk/README.md`](02-floppydisk/README).
 
 ---
 
 ## Simple thesis
 
-Markets are numbers wrapped in narratives, filings, research, and prior episodes. **RAG** (retrieval-augmented generation) fetches relevant text for an LLM to condition on. **CAG** (context-augmented generation / cached-context patterns—see [`cag.md`](08-rag-cag/cag)) emphasizes curated or preloaded context. **Similarity search** finds historical market *states* akin to today. Association and anomaly modules structure that memory.
+Markets are numbers wrapped in narratives, filings, research, and prior episodes. **RAG** (retrieval-augmented generation) fetches relevant text for an LLM to condition on. **CAG** (context-augmented generation / cached-context patterns—see [`cag.md`](cag)) emphasizes curated or preloaded context. **Similarity search** finds historical market *states* akin to today. Association and anomaly modules structure that memory.
 
 > **IMPORTANT**
 > LLMs assist interpretation and retrieval. They are not numerical oracles. Prices, risks, and trade theses that claim numbers must cite quantitative pipelines.
@@ -21,18 +21,18 @@ Markets are numbers wrapped in narratives, filings, research, and prior episodes
 
 | Page | Focus |
 |------|-------|
-| [rag.md](08-rag-cag/rag) | Retrieval-augmented generation |
-| [cag.md](08-rag-cag/cag) | Context-augmented / cached context patterns |
-| [embeddings.md](08-rag-cag/embeddings) | Vector representations |
-| [vector-search.md](08-rag-cag/vector-search) | ANN indexes & query |
-| [similarity-search.md](08-rag-cag/similarity-search) | Historical market-state analogs |
-| [document-processing.md](08-rag-cag/document-processing) | Ingest, chunk, PIT |
-| [retrieval-evaluation.md](08-rag-cag/retrieval-evaluation) | Was retrieval useful? |
-| [financial-context.md](08-rag-cag/financial-context) | Market-specific corpora |
-| [research-context.md](08-rag-cag/research-context) | Internal research memory |
-| [llm-role.md](08-rag-cag/llm-role) | Assistive, not oracle |
-| [association-clustering.md](08-rag-cag/association-clustering) | Grouping contexts/states |
-| [anomaly-detection.md](08-rag-cag/anomaly-detection) | Odd documents & states |
+| [rag.md](rag) | Retrieval-augmented generation |
+| [cag.md](cag) | Context-augmented / cached context patterns |
+| [embeddings.md](embeddings) | Vector representations |
+| [vector-search.md](vector-search) | ANN indexes & query |
+| [similarity-search.md](similarity-search) | Historical market-state analogs |
+| [document-processing.md](document-processing) | Ingest, chunk, PIT |
+| [retrieval-evaluation.md](retrieval-evaluation) | Was retrieval useful? |
+| [financial-context.md](financial-context) | Market-specific corpora |
+| [research-context.md](research-context) | Internal research memory |
+| [llm-role.md](llm-role) | Assistive, not oracle |
+| [association-clustering.md](association-clustering) | Grouping contexts/states |
+| [anomaly-detection.md](anomaly-detection) | Odd documents & states |
 
 ---
 

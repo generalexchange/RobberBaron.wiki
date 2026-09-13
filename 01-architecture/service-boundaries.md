@@ -72,7 +72,7 @@ flowchart TB
 
 **L3 violation.** Robber Baron quietly maintaining a competing long-term data lake “because it was faster” — until symbology diverges and nobody knows which history is real.
 
-> **Decision intent:** Floppydisk is the data layer. See [ADR-001](01-architecture/adr/ADR-001-floppydisk-data-layer).
+> **Decision intent:** Floppydisk is the data layer. See [ADR-001](adr/ADR-001-floppydisk-data-layer).
 
 ---
 
@@ -87,7 +87,7 @@ flowchart TB
 
 **L1.** Robber Baron answers: “Given Floppydisk truth, what distributional theses and scored strategies survive validation?”
 
-> **Decision intent:** [ADR-002](01-architecture/adr/ADR-002-robber-baron-owns-quant-computation).
+> **Decision intent:** [ADR-002](adr/ADR-002-robber-baron-owns-quant-computation).
 
 ---
 
@@ -101,7 +101,7 @@ flowchart TB
 
 **L1.** General.exchange answers: “How do we present and govern these research outputs for users?”
 
-> **Decision intent:** [ADR-003](01-architecture/adr/ADR-003-general-exchange-downstream).
+> **Decision intent:** [ADR-003](adr/ADR-003-general-exchange-downstream).
 
 ---
 
@@ -195,11 +195,11 @@ Secrets never belong in docs or git. This repository documents **roles**, not cr
 
 ## 7. Related documents
 
-- [architecture.md](01-architecture/architecture)  
-- [system-components.md](01-architecture/system-components)  
-- [adr/ADR-001-floppydisk-data-layer.md](01-architecture/adr/ADR-001-floppydisk-data-layer)  
-- [adr/ADR-002-robber-baron-owns-quant-computation.md](01-architecture/adr/ADR-002-robber-baron-owns-quant-computation)  
-- [adr/ADR-003-general-exchange-downstream.md](01-architecture/adr/ADR-003-general-exchange-downstream)  
+- [architecture.md](architecture)  
+- [system-components.md](system-components)  
+- [adr/ADR-001-floppydisk-data-layer.md](adr/ADR-001-floppydisk-data-layer)  
+- [adr/ADR-002-robber-baron-owns-quant-computation.md](adr/ADR-002-robber-baron-owns-quant-computation)  
+- [adr/ADR-003-general-exchange-downstream.md](adr/ADR-003-general-exchange-downstream)  
 
 ---
 

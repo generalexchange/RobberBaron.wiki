@@ -2,7 +2,7 @@
 
 > **Status:** RESEARCH / PLANNED. Implementation status: **PLANNED**.  
 > **Brand:** Robber Baron  
-> **Companions:** [`sensitivity.md`](15-model-validation/sensitivity), [`stress-testing.md`](15-model-validation/stress-testing), [`../14-backtesting/overfitting.md`](../14-backtesting/overfitting.md)
+> **Companions:** [`sensitivity.md`](sensitivity), [`stress-testing.md`](stress-testing), [`../14-backtesting/overfitting.md`](14-backtesting/overfitting)
 
 ---
 
@@ -58,8 +58,8 @@ Neighborhood definition is part of the science.
 
 ## Related pages
 
-- [`sensitivity.md`](15-model-validation/sensitivity)  
-- [`model-complexity.md`](15-model-validation/model-complexity)  
+- [`sensitivity.md`](sensitivity)  
+- [`model-complexity.md`](model-complexity)  
 
 ---
 

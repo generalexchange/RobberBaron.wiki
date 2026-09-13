@@ -69,6 +69,6 @@ A negatively skewed risk-neutral density tends to lift OTM put IVs relative to O
 
 ## Related
 
-- [volatility-smile.md](09-options/volatility-smile)  
-- [volatility-surface.md](09-options/volatility-surface)  
-- [risk-neutral-vs-real-world.md](09-options/risk-neutral-vs-real-world)  
+- [volatility-smile.md](volatility-smile)  
+- [volatility-surface.md](volatility-surface)  
+- [risk-neutral-vs-real-world.md](risk-neutral-vs-real-world)  

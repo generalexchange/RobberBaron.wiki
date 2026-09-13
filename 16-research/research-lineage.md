@@ -2,7 +2,7 @@
 
 > **Status:** RESEARCH / PLANNED. Implementation status: **PLANNED**.  
 > **Brand:** Robber Baron  
-> **Companions:** [`experiment-registry.md`](16-research/experiment-registry), [`computational-provenance.md`](16-research/computational-provenance)
+> **Companions:** [`experiment-registry.md`](experiment-registry), [`computational-provenance.md`](computational-provenance)
 
 ---
 
@@ -38,8 +38,8 @@ Lineage is a DAG \(G=(V,E)\) with nodes as immutable artifact ids. Tier policies
 
 ## Related pages
 
-- [`experiment-tracking.md`](16-research/experiment-tracking)  
-- [`../15-model-validation/research-integrity.md`](../15-model-validation/research-integrity.md)  
+- [`experiment-tracking.md`](experiment-tracking)  
+- [`../15-model-validation/research-integrity.md`](15-model-validation/research-integrity)  
 
 ---
 

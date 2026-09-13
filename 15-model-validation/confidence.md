@@ -2,7 +2,7 @@
 
 > **Status:** RESEARCH / PLANNED. Implementation status: **PLANNED**.  
 > **Brand:** Robber Baron  
-> **Companions:** [`uncertainty.md`](15-model-validation/uncertainty), [`statistical-significance.md`](15-model-validation/statistical-significance), [`../11-monte-carlo/confidence-intervals.md`](../11-monte-carlo/confidence-intervals.md)
+> **Companions:** [`uncertainty.md`](uncertainty), [`statistical-significance.md`](statistical-significance), [`../11-monte-carlo/confidence-intervals.md`](11-monte-carlo/confidence-intervals)
 
 ---
 
@@ -51,8 +51,8 @@ A \((1-\alpha)\) confidence interval \(C_n\) for functional \(\theta\) satisfies
 
 ## Related pages
 
-- [`verification.md`](15-model-validation/verification)  
-- [`research-integrity.md`](15-model-validation/research-integrity)  
+- [`verification.md`](verification)  
+- [`research-integrity.md`](research-integrity)  
 
 ---
 

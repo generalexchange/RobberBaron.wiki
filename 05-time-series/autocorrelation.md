@@ -2,7 +2,7 @@
 
 > **Status:** RESEARCH / PLANNED ACF diagnostics. Not implemented in-repo.
 >
-> Brand: **Robber Baron**. Companions: [`partial-autocorrelation.md`](05-time-series/partial-autocorrelation), [`stationarity.md`](05-time-series/stationarity), [`arma.md`](05-time-series/arma), [`garch.md`](05-time-series/garch).
+> Brand: **Robber Baron**. Companions: [`partial-autocorrelation.md`](partial-autocorrelation), [`stationarity.md`](stationarity), [`arma.md`](arma), [`garch.md`](garch).
 
 ---
 
@@ -82,9 +82,9 @@ Slow decay of \(\hat\rho(h)\) in \(|r_t|\) motivates FIGARCH / long-memory vol r
 
 ## Related pages
 
-- [`partial-autocorrelation.md`](05-time-series/partial-autocorrelation)  
-- [`garch.md`](05-time-series/garch)  
-- [`momentum.md`](05-time-series/momentum)  
+- [`partial-autocorrelation.md`](partial-autocorrelation)  
+- [`garch.md`](garch)  
+- [`momentum.md`](momentum)  
 
 ---
 

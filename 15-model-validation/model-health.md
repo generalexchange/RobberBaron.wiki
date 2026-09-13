@@ -2,7 +2,7 @@
 
 > **Status:** RESEARCH / PLANNED. Implementation status: **PLANNED**.  
 > **Brand:** Robber Baron  
-> **Companions:** [`verification.md`](15-model-validation/verification), [`../17-strategy-marketplace/model-health.md`](../17-strategy-marketplace/model-health.md), [`../07-financial-machine-learning/model-drift.md`](../07-financial-machine-learning/model-drift.md)
+> **Companions:** [`verification.md`](verification), [`../17-strategy-marketplace/model-health.md`](17-strategy-marketplace/model-health), [`../07-financial-machine-learning/model-drift.md`](07-financial-machine-learning/model-drift)
 
 ---
 
@@ -53,8 +53,8 @@ Monitor statistics \(D_t = d(\hat{\mathcal{L}}_t, \mathcal{L}_{\mathrm{ref}})\) 
 
 ## Related pages
 
-- [`../07-financial-machine-learning/feature-drift.md`](../07-financial-machine-learning/feature-drift.md)  
-- [`../16-research/observability.md`](../16-research/observability.md)  
+- [`../07-financial-machine-learning/feature-drift.md`](07-financial-machine-learning/feature-drift)  
+- [`../16-research/observability.md`](16-research/observability)  
 
 ---
 

@@ -2,7 +2,7 @@
 
 > **Status:** RESEARCH / PLANNED. Implementation status: **PLANNED**.
 >
-> Brand: **Robber Baron**. Companions: [`rag.md`](08-rag-cag/rag), [`financial-context.md`](08-rag-cag/financial-context), [`research-context.md`](08-rag-cag/research-context), [`llm-role.md`](08-rag-cag/llm-role).
+> Brand: **Robber Baron**. Companions: [`rag.md`](rag), [`financial-context.md`](financial-context), [`research-context.md`](research-context), [`llm-role.md`](llm-role).
 
 ---
 
@@ -68,8 +68,8 @@ Generation conditioned on fixed context random variable \(C=c\) rather than retr
 
 ## Related pages
 
-- [`rag.md`](08-rag-cag/rag)  
-- [`document-processing.md`](08-rag-cag/document-processing)  
+- [`rag.md`](rag)  
+- [`document-processing.md`](document-processing)  
 
 ---
 

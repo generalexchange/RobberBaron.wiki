@@ -2,7 +2,7 @@
 
 > **Status:** RESEARCH / PLANNED. **NOT IMPLEMENTED.**  
 > **Brand:** Robber Baron  
-> **Companions:** [`usage-credits.md`](18-compute-economics/usage-credits), [`cosmos-architecture.md`](18-compute-economics/cosmos-architecture), [`../17-strategy-marketplace/marketplace-economics.md`](../17-strategy-marketplace/marketplace-economics.md)
+> **Companions:** [`usage-credits.md`](usage-credits), [`cosmos-architecture.md`](cosmos-architecture), [`../17-strategy-marketplace/marketplace-economics.md`](17-strategy-marketplace/marketplace-economics)
 
 ---
 
@@ -67,9 +67,9 @@ Settlement updates balances \(B_i\) for agents \(i\) subject to conservation \(\
 
 ## Related pages
 
-- [`cosmos-architecture.md`](18-compute-economics/cosmos-architecture)  
-- [`compute-metering.md`](18-compute-economics/compute-metering)  
-- [`../26-policies/what-robber-baron-should-not-become.md`](../26-policies/what-robber-baron-should-not-become.md)  
+- [`cosmos-architecture.md`](cosmos-architecture)  
+- [`compute-metering.md`](compute-metering)  
+- [`../26-policies/what-robber-baron-should-not-become.md`](26-policies/what-robber-baron-should-not-become)  
 
 ---
 

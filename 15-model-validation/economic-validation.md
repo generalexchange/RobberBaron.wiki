@@ -2,7 +2,7 @@
 
 > **Status:** RESEARCH / PLANNED. Implementation status: **PLANNED**.  
 > **Brand:** Robber Baron  
-> **Companions:** [`../14-backtesting/transaction-costs.md`](../14-backtesting/transaction-costs.md), [`../14-backtesting/liquidity.md`](../14-backtesting/liquidity.md), [`strategy-score.md`](15-model-validation/strategy-score)
+> **Companions:** [`../14-backtesting/transaction-costs.md`](14-backtesting/transaction-costs), [`../14-backtesting/liquidity.md`](14-backtesting/liquidity), [`strategy-score.md`](strategy-score)
 
 ---
 
@@ -62,9 +62,9 @@ for pre-registered margin \(\delta\) (policy-specific when implemented—not a f
 
 ## Related pages
 
-- [`robustness.md`](15-model-validation/robustness)  
-- [`../12-risk/`](../12-risk/)  
-- [`../14-backtesting/failure-modes.md`](../14-backtesting/failure-modes.md)  
+- [`robustness.md`](robustness)  
+- [`../12-risk/`](12-risk/)  
+- [`../14-backtesting/failure-modes.md`](14-backtesting/failure-modes)  
 
 ---
 

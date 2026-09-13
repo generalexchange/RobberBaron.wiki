@@ -1,4 +1,4 @@
-# Glossary: Market Microstructure
+﻿# Glossary: Market Microstructure
 
 > **As of:** documentation pass 2026-09
 

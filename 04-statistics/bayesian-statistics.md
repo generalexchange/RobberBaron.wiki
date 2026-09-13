@@ -2,7 +2,7 @@
 
 > **Status:** RESEARCH / PLANNED Bayesian forecast and hierarchical modeling track. No MCMC/VI service ships in this repository yet.
 >
-> Brand: **Robber Baron**. Companions: [`probability.md`](04-statistics/probability), [`conditional-probability.md`](04-statistics/conditional-probability), [`distributions.md`](04-statistics/distributions), [`../07-financial-machine-learning/probability-forecasting.md`](../07-financial-machine-learning/probability-forecasting.md), [`../01-architecture/adr/ADR-007-monte-carlo-uncertainty-engine.md`](../01-architecture/adr/ADR-007-monte-carlo-uncertainty-engine.md).
+> Brand: **Robber Baron**. Companions: [`probability.md`](probability), [`conditional-probability.md`](conditional-probability), [`distributions.md`](distributions), [`../07-financial-machine-learning/probability-forecasting.md`](07-financial-machine-learning/probability-forecasting), [`../01-architecture/adr/ADR-007-monte-carlo-uncertainty-engine.md`](01-architecture/adr/ADR-007-monte-carlo-uncertainty-engine).
 
 ---
 
@@ -95,7 +95,7 @@ MAP estimation with prior \(p(\theta)\propto e^{-\lambda R(\theta)}\) resembles 
 - Prior sensitivity, especially small \(n\) / weak identification  
 - Computational cost and diagnostics burden  
 - Easy to overtrust pretty posterior intervals under wrong likelihood  
-- Serial dependence complicates i.i.d. likelihoods—need time-series state space ([`../05-time-series/state-space-models.md`](../05-time-series/state-space-models.md))  
+- Serial dependence complicates i.i.d. likelihoods—need time-series state space ([`../05-time-series/state-space-models.md`](05-time-series/state-space-models))  
 
 ---
 
@@ -147,9 +147,9 @@ Can dominate classical point estimation by orders of magnitude (MCMC). Plan budg
 
 ## Related pages
 
-- [`hypothesis-testing.md`](04-statistics/hypothesis-testing) — contrasting error-rate logic  
-- [`../05-time-series/kalman-filter.md`](../05-time-series/kalman-filter.md)  
-- [`../07-financial-machine-learning/calibration.md`](../07-financial-machine-learning/calibration.md)  
+- [`hypothesis-testing.md`](hypothesis-testing) — contrasting error-rate logic  
+- [`../05-time-series/kalman-filter.md`](05-time-series/kalman-filter)  
+- [`../07-financial-machine-learning/calibration.md`](07-financial-machine-learning/calibration)  
 
 ---
 

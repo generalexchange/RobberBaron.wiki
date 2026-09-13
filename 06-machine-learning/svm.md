@@ -2,7 +2,7 @@
 
 > **Status:** RESEARCH / PLANNED. Implementation status: **PLANNED**.
 >
-> Brand: **Robber Baron**. Companions: [`logistic-regression.md`](06-machine-learning/logistic-regression), [`classification.md`](06-machine-learning/classification), [`regression.md`](06-machine-learning/regression), [`../07-financial-machine-learning/regularization.md`](../07-financial-machine-learning/regularization.md).
+> Brand: **Robber Baron**. Companions: [`logistic-regression.md`](logistic-regression), [`classification.md`](classification), [`regression.md`](regression), [`../07-financial-machine-learning/regularization.md`](07-financial-machine-learning/regularization).
 
 ---
 
@@ -87,8 +87,8 @@ Between logistic and heavy ensembles for linear; kernel can be \(O(n^2)\)–\(O(
 
 ## Related pages
 
-- [`logistic-regression.md`](06-machine-learning/logistic-regression)  
-- [`neural-networks.md`](06-machine-learning/neural-networks)  
+- [`logistic-regression.md`](logistic-regression)  
+- [`neural-networks.md`](neural-networks)  
 
 ---
 

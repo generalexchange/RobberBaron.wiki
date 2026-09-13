@@ -1,4 +1,4 @@
-# Case Study: Volatility Forecasting
+﻿# Case Study: Volatility Forecasting
 
 > **Status:** RESEARCH narrative  
 > **As of:** documentation pass 2026-09
@@ -53,4 +53,4 @@ Pre-register the realized proxy and horizon. Show baselines. Separate statistica
 
 ## CONCLUSION
 
-Vol forecasting is central plumbing for options research. It remains a forecast—ADR-008 applies. See [`../05-time-series/garch.md`](../05-time-series/garch.md) and [`../09-options/volatility.md`](../09-options/volatility.md).
+Vol forecasting is central plumbing for options research. It remains a forecast—ADR-008 applies. See [`../05-time-series/garch.md`](05-time-series/garch) and [`../09-options/volatility.md`](09-options/volatility).

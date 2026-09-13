@@ -2,7 +2,7 @@
 
 > **Status:** RESEARCH / PLANNED. Implementation status: **PLANNED**.
 >
-> Brand: **Robber Baron**. Companions: [`labels.md`](07-financial-machine-learning/labels), [`leakage.md`](07-financial-machine-learning/leakage), [`walk-forward-validation.md`](07-financial-machine-learning/walk-forward-validation), [`../06-machine-learning/machine-learning-overview.md`](../06-machine-learning/machine-learning-overview.md), [`../00-overview/philosophy.md`](../00-overview/philosophy.md).
+> Brand: **Robber Baron**. Companions: [`labels.md`](labels), [`leakage.md`](leakage), [`walk-forward-validation.md`](walk-forward-validation), [`../06-machine-learning/machine-learning-overview.md`](06-machine-learning/machine-learning-overview), [`../00-overview/philosophy.md`](00-overview/philosophy).
 
 ---
 
@@ -61,8 +61,8 @@ Standard ERM assumes i.i.d. samples. Financial samples \(z_t=(x_t,y_t)\) are dep
 
 ## Related pages
 
-- [`overfitting.md`](07-financial-machine-learning/overfitting)  
-- [`../01-architecture/adr/ADR-008-ml-as-forecast-not-trade-oracle.md`](../01-architecture/adr/ADR-008-ml-as-forecast-not-trade-oracle.md)  
+- [`overfitting.md`](overfitting)  
+- [`../01-architecture/adr/ADR-008-ml-as-forecast-not-trade-oracle.md`](01-architecture/adr/ADR-008-ml-as-forecast-not-trade-oracle)  
 
 ---
 

@@ -50,4 +50,4 @@ Compare forecast total variation / density outside breakevens vs implied move fr
 
 ## Related
 
-- [strangle.md](10-strategies/strangle) · [iron-butterfly.md](10-strategies/iron-butterfly) · [../09-options/implied-volatility.md](../09-options/implied-volatility.md)  
+- [strangle.md](strangle) · [iron-butterfly.md](iron-butterfly) · [../09-options/implied-volatility.md](09-options/implied-volatility)  

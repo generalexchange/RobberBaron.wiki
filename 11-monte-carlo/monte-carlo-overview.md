@@ -36,7 +36,7 @@ Immersive lab moment: you propose an iron condor. The forecast object \(\hat{F}\
 > More paths reduce *Monte Carlo error* under a fixed model. They do not reduce *model error*. A dense cloud around the wrong dynamics is still wrong.
 
 > **WARNING**
-> Dirac “Monte Carlo” from a point forecast reintroduces false certainty. See ADR-008 and [ml-monte-carlo.md](11-monte-carlo/ml-monte-carlo).
+> Dirac “Monte Carlo” from a point forecast reintroduces false certainty. See ADR-008 and [ml-monte-carlo.md](ml-monte-carlo).
 
 ---
 
@@ -72,12 +72,12 @@ ML / forecast → generator → paths → strategy Π → risk Φ → ResearchRe
 
 | Need | Start here |
 |------|------------|
-| Build paths | [path-generation.md](11-monte-carlo/path-generation) |
-| Noise theory | [brownian-motion.md](11-monte-carlo/brownian-motion), [geometric-brownian-motion.md](11-monte-carlo/geometric-brownian-motion) |
-| Shrink SE | [variance-reduction.md](11-monte-carlo/variance-reduction) |
-| Rare events | [importance-sampling.md](11-monte-carlo/importance-sampling) |
-| Speed | [parallel-simulation.md](11-monte-carlo/parallel-simulation), [gpu-simulation.md](11-monte-carlo/gpu-simulation) |
-| Uncertainty of estimates | [confidence-intervals.md](11-monte-carlo/confidence-intervals), [convergence.md](11-monte-carlo/convergence) |
+| Build paths | [path-generation.md](path-generation) |
+| Noise theory | [brownian-motion.md](brownian-motion), [geometric-brownian-motion.md](geometric-brownian-motion) |
+| Shrink SE | [variance-reduction.md](variance-reduction) |
+| Rare events | [importance-sampling.md](importance-sampling) |
+| Speed | [parallel-simulation.md](parallel-simulation), [gpu-simulation.md](gpu-simulation) |
+| Uncertainty of estimates | [confidence-intervals.md](confidence-intervals), [convergence.md](convergence) |
 
 > **RESEARCH NOTE**
 > MC is the uncertainty engine (ADR-007). It consumes forecast distributions; it does not mint trade instructions.
@@ -138,10 +138,10 @@ Verification that the cloud runs ≠ profitability.
 
 ## Related
 
-- [path-generation.md](11-monte-carlo/path-generation)  
-- [ml-monte-carlo.md](11-monte-carlo/ml-monte-carlo)  
-- [variance-reduction.md](11-monte-carlo/variance-reduction)  
-- [convergence.md](11-monte-carlo/convergence)  
-- [../01-architecture/adr/ADR-007-monte-carlo-uncertainty-engine.md](../01-architecture/adr/ADR-007-monte-carlo-uncertainty-engine.md)  
-- [../01-architecture/adr/ADR-008-ml-as-forecast-not-trade-oracle.md](../01-architecture/adr/ADR-008-ml-as-forecast-not-trade-oracle.md)  
-- [../12-risk/risk-overview.md](../12-risk/risk-overview.md)  
+- [path-generation.md](path-generation)  
+- [ml-monte-carlo.md](ml-monte-carlo)  
+- [variance-reduction.md](variance-reduction)  
+- [convergence.md](convergence)  
+- [../01-architecture/adr/ADR-007-monte-carlo-uncertainty-engine.md](01-architecture/adr/ADR-007-monte-carlo-uncertainty-engine)  
+- [../01-architecture/adr/ADR-008-ml-as-forecast-not-trade-oracle.md](01-architecture/adr/ADR-008-ml-as-forecast-not-trade-oracle)  
+- [../12-risk/risk-overview.md](12-risk/risk-overview)  

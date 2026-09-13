@@ -2,8 +2,8 @@
 
 > **Status:** RESEARCH / PLANNED. Implementation status: **PLANNED**.  
 > **Brand:** Robber Baron  
-> **ADR:** [`../01-architecture/adr/ADR-010-walk-forward-validation.md`](../01-architecture/adr/ADR-010-walk-forward-validation.md)  
-> **Companions:** [`out-of-sample.md`](14-backtesting/out-of-sample), [`../07-financial-machine-learning/walk-forward-validation.md`](../07-financial-machine-learning/walk-forward-validation.md), [`../07-financial-machine-learning/purged-cv.md`](../07-financial-machine-learning/purged-cv.md)
+> **ADR:** [`../01-architecture/adr/ADR-010-walk-forward-validation.md`](01-architecture/adr/ADR-010-walk-forward-validation)  
+> **Companions:** [`out-of-sample.md`](out-of-sample), [`../07-financial-machine-learning/walk-forward-validation.md`](07-financial-machine-learning/walk-forward-validation), [`../07-financial-machine-learning/purged-cv.md`](07-financial-machine-learning/purged-cv)
 
 ---
 
@@ -73,8 +73,8 @@ Exact numeric cutoffs belong in versioned policy docs when implemented—not inv
 
 ## Related pages
 
-- [`../15-model-validation/validation-framework.md`](../15-model-validation/validation-framework.md)  
-- [`overfitting.md`](14-backtesting/overfitting)  
+- [`../15-model-validation/validation-framework.md`](15-model-validation/validation-framework)  
+- [`overfitting.md`](overfitting)  
 
 ---
 

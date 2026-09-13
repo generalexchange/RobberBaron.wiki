@@ -72,12 +72,12 @@ flowchart TB
 
 ## 4. Quality is part of provenance
 
-Quality policy versions belong in the lineage block of research results ([data-provenance.md](02-floppydisk/data-provenance)).
+Quality policy versions belong in the lineage block of research results ([data-provenance.md](data-provenance)).
 
 ---
 
 ## 5. Related
 
-- [point-in-time-data.md](02-floppydisk/point-in-time-data)  
-- [historical-data.md](02-floppydisk/historical-data)  
-- [data-versioning.md](02-floppydisk/data-versioning)  
+- [point-in-time-data.md](point-in-time-data)  
+- [historical-data.md](historical-data)  
+- [data-versioning.md](data-versioning)  

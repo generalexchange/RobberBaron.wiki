@@ -2,7 +2,7 @@
 
 > **Status:** RESEARCH / PLANNED. Implementation status: **PLANNED**.
 >
-> Brand: **Robber Baron**. Companions: [`cag.md`](08-rag-cag/cag), [`embeddings.md`](08-rag-cag/embeddings), [`vector-search.md`](08-rag-cag/vector-search), [`document-processing.md`](08-rag-cag/document-processing), [`retrieval-evaluation.md`](08-rag-cag/retrieval-evaluation), [`llm-role.md`](08-rag-cag/llm-role), [`financial-context.md`](08-rag-cag/financial-context).
+> Brand: **Robber Baron**. Companions: [`cag.md`](cag), [`embeddings.md`](embeddings), [`vector-search.md`](vector-search), [`document-processing.md`](document-processing), [`retrieval-evaluation.md`](retrieval-evaluation), [`llm-role.md`](llm-role), [`financial-context.md`](financial-context).
 
 ---
 
@@ -22,14 +22,14 @@ Instead of asking a model to remember the world, give it the right pages at ques
 
 ### Pipeline stages (PLANNED)
 
-1. Ingest & version documents ([`document-processing.md`](08-rag-cag/document-processing))  
+1. Ingest & version documents ([`document-processing.md`](document-processing))  
 2. Chunk with metadata (ticker, asof, source)  
-3. Embed ([`embeddings.md`](08-rag-cag/embeddings))  
-4. Index ([`vector-search.md`](08-rag-cag/vector-search))  
+3. Embed ([`embeddings.md`](embeddings))  
+4. Index ([`vector-search.md`](vector-search))  
 5. Query rewrite / hybrid lexical+vector retrieve  
 6. Rerank  
 7. Generate with mandatory citations  
-8. Evaluate retrieval & faithfulness ([`retrieval-evaluation.md`](08-rag-cag/retrieval-evaluation))  
+8. Evaluate retrieval & faithfulness ([`retrieval-evaluation.md`](retrieval-evaluation))  
 
 ### Finance-specific constraints
 
@@ -64,8 +64,8 @@ Retrieve top-\(k\) by score \(s(q,d_i)\) (cosine on embeddings, BM25, or learned
 
 ## Related pages
 
-- [`cag.md`](08-rag-cag/cag)  
-- [`research-context.md`](08-rag-cag/research-context)  
+- [`cag.md`](cag)  
+- [`research-context.md`](research-context)  
 
 ---
 

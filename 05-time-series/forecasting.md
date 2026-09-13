@@ -2,7 +2,7 @@
 
 > **Status:** RESEARCH / PLANNED forecast evaluation protocol. Implementation status: **PLANNED**. Central to Robber Baron’s claim discipline.
 >
-> Brand: **Robber Baron**. Companions: [`arma.md`](05-time-series/arma), [`garch.md`](05-time-series/garch), [`../06-machine-learning/time-series-foundation-models.md`](../06-machine-learning/time-series-foundation-models.md), [`../07-financial-machine-learning/walk-forward-validation.md`](../07-financial-machine-learning/walk-forward-validation.md), [`../01-architecture/adr/ADR-008-ml-as-forecast-not-trade-oracle.md`](../01-architecture/adr/ADR-008-ml-as-forecast-not-trade-oracle.md), [`../01-architecture/adr/ADR-010-walk-forward-validation.md`](../01-architecture/adr/ADR-010-walk-forward-validation.md).
+> Brand: **Robber Baron**. Companions: [`arma.md`](arma), [`garch.md`](garch), [`../06-machine-learning/time-series-foundation-models.md`](06-machine-learning/time-series-foundation-models), [`../07-financial-machine-learning/walk-forward-validation.md`](07-financial-machine-learning/walk-forward-validation), [`../01-architecture/adr/ADR-008-ml-as-forecast-not-trade-oracle.md`](01-architecture/adr/ADR-008-ml-as-forecast-not-trade-oracle), [`../01-architecture/adr/ADR-010-walk-forward-validation.md`](01-architecture/adr/ADR-010-walk-forward-validation).
 
 ---
 
@@ -11,7 +11,7 @@
 Forecasting is the act of issuing a **predictive distribution** (or a functional of it: mean, quantile, interval) for a future observable given \(\mathcal{I}_t\). Evaluation asks whether those forecasts were any good—under a pre-registered score—on data the model was not allowed to dress itself with.
 
 > **IMPORTANT**
-> A forecast can be statistically skillful and still economically useless after costs. Robber Baron separates **forecast skill** from **strategy value** in methodology ([`../00-overview/research-methodology.md`](../00-overview/research-methodology.md)).
+> A forecast can be statistically skillful and still economically useless after costs. Robber Baron separates **forecast skill** from **strategy value** in methodology ([`../00-overview/research-methodology.md`](00-overview/research-methodology)).
 
 ---
 
@@ -34,7 +34,7 @@ Forecasting is the act of issuing a **predictive distribution** (or a functional
 | Point mean | MAE, RMSE, MASE vs naive |
 | Probabilistic | Log score, CRPS, interval coverage + width |
 | Quantile | Pinball loss  
-| Classification-style | Brier, log loss—with calibration ([`../07-financial-machine-learning/calibration.md`](../07-financial-machine-learning/calibration.md)) |
+| Classification-style | Brier, log loss—with calibration ([`../07-financial-machine-learning/calibration.md`](07-financial-machine-learning/calibration)) |
 | Vol | QLIKE, MSE on RV proxies |
 
 ### Diebold–Mariano and friends
@@ -91,9 +91,9 @@ Joint multi-horizon forecasts need coherent paths (or honest independence assump
 
 ## Related pages
 
-- [`../06-machine-learning/model-selection.md`](../06-machine-learning/model-selection.md)  
-- [`../07-financial-machine-learning/probability-forecasting.md`](../07-financial-machine-learning/probability-forecasting.md)  
-- [`../07-financial-machine-learning/walk-forward-validation.md`](../07-financial-machine-learning/walk-forward-validation.md)  
+- [`../06-machine-learning/model-selection.md`](06-machine-learning/model-selection)  
+- [`../07-financial-machine-learning/probability-forecasting.md`](07-financial-machine-learning/probability-forecasting)  
+- [`../07-financial-machine-learning/walk-forward-validation.md`](07-financial-machine-learning/walk-forward-validation)  
 
 ---
 

@@ -49,5 +49,5 @@ Holdings vector \(q\in\mathbb{Z}^n\) (or \(\mathbb{R}^n\) for fractional researc
 
 ## Related
 
-- [portfolio-engine.md](13-portfolio/portfolio-engine)  
-- [../10-strategies/multi-leg-strategies.md](../10-strategies/multi-leg-strategies.md)  
+- [portfolio-engine.md](portfolio-engine)  
+- [../10-strategies/multi-leg-strategies.md](10-strategies/multi-leg-strategies)  

@@ -2,7 +2,7 @@
 
 > **Status:** RESEARCH / PLANNED filtering utilities for linear Gaussian state space. Implementation status: **PLANNED**.
 >
-> Brand: **Robber Baron**. Companions: [`state-space-models.md`](05-time-series/state-space-models), [`stochastic-volatility.md`](05-time-series/stochastic-volatility), [`../04-statistics/bayesian-statistics.md`](../04-statistics/bayesian-statistics.md), [`regime-models.md`](05-time-series/regime-models).
+> Brand: **Robber Baron**. Companions: [`state-space-models.md`](state-space-models), [`stochastic-volatility.md`](stochastic-volatility), [`../04-statistics/bayesian-statistics.md`](04-statistics/bayesian-statistics), [`regime-models.md`](regime-models).
 
 ---
 
@@ -87,9 +87,9 @@ RTS smoother gives \(x_{t|T}\) using future data—**forbidden for live trading 
 
 ## Related pages
 
-- [`state-space-models.md`](05-time-series/state-space-models)  
-- [`mean-reversion.md`](05-time-series/mean-reversion)  
-- [`../07-financial-machine-learning/leakage.md`](../07-financial-machine-learning/leakage.md)  
+- [`state-space-models.md`](state-space-models)  
+- [`mean-reversion.md`](mean-reversion)  
+- [`../07-financial-machine-learning/leakage.md`](07-financial-machine-learning/leakage)  
 
 ---
 

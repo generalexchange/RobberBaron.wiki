@@ -2,7 +2,7 @@
 
 > **Status:** RESEARCH / PLANNED. Implementation status: **PLANNED**.  
 > **Brand:** Robber Baron  
-> **Companions:** [`local-compute.md`](16-research/local-compute), [`../01-architecture/adr/ADR-006-coreml-local-deploy.md`](../01-architecture/adr/ADR-006-coreml-local-deploy.md), [`../01-architecture/python-rust-coreml.md`](../01-architecture/python-rust-coreml.md)
+> **Companions:** [`local-compute.md`](local-compute), [`../01-architecture/adr/ADR-006-coreml-local-deploy.md`](01-architecture/adr/ADR-006-coreml-local-deploy), [`../01-architecture/python-rust-coreml.md`](01-architecture/python-rust-coreml)
 
 ---
 
@@ -47,8 +47,8 @@ Hardware class \(h\) enters provenance; numerical equality across \(h_1\neq h_2\
 
 ## Related pages
 
-- [`performance-benchmarking.md`](16-research/performance-benchmarking)  
-- [`../25-roadmap/near-term.md`](../25-roadmap/near-term.md)  
+- [`performance-benchmarking.md`](performance-benchmarking)  
+- [`../25-roadmap/near-term.md`](25-roadmap/near-term)  
 
 ---
 

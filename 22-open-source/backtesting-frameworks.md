@@ -11,7 +11,7 @@
 
 Open-source backtesting toolkits help people simulate order-like strategies on historical bars. They are useful for **engineering patterns** (event loops, commission hooks, broker adapters)—and dangerous when treated as proof of edge.
 
-Robber Baron’s backtest philosophy lives in [`../14-backtesting/`](../14-backtesting/) and the case study [`../20-case-studies/the-perfect-backtest.md`](../20-case-studies/the-perfect-backtest.md): a backtest is a **protocol-bound historical simulation**, not a guarantee.
+Robber Baron’s backtest philosophy lives in [`../14-backtesting/`](14-backtesting/) and the case study [`../20-case-studies/the-perfect-backtest.md`](20-case-studies/the-perfect-backtest): a backtest is a **protocol-bound historical simulation**, not a guarantee.
 
 > **WARNING**
 > A high Sharpe printed by a popular library under default costs is often a story about assumptions, not a discovery about markets.
@@ -128,7 +128,7 @@ Do **not** treat any single framework as endorsed by Robber Baron. Before use: v
 
 **Medium** for engineering patterns; **low** as product identity.
 
-Related: [`../14-backtesting/`](../14-backtesting/), [`../16-validation/`](../16-validation/), [license-analysis.md](22-open-source/license-analysis), [gs-quant-case-study.md](22-open-source/gs-quant-case-study) (declarative requests & provenance themes).
+Related: [`../14-backtesting/`](14-backtesting/), [`../16-validation/`](16-validation/), [license-analysis.md](license-analysis), [gs-quant-case-study.md](gs-quant-case-study) (declarative requests & provenance themes).
 
 ---
 
@@ -137,4 +137,4 @@ Related: [`../14-backtesting/`](../14-backtesting/), [`../16-validation/`](../16
 - López de Prado, M. (2018). *Advances in Financial Machine Learning* — backtest overfitting / CV hygiene.  
 - White, H. (2000). A Reality Check for Data Snooping. *Econometrica*.  
 - Bailey, D. H., et al. — backtest overfitting literature (cite exact titles when used in reports).  
-- Robber Baron philosophy: [`../00-overview/philosophy.md`](../00-overview/philosophy.md).
+- Robber Baron philosophy: [`../00-overview/philosophy.md`](00-overview/philosophy).

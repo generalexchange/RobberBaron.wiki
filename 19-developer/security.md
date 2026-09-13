@@ -34,7 +34,7 @@
 
 1. Never commit live credentials, customer data dumps, or proprietary third-party datasets without legal clearance  
 2. Default CI must run without live vendor credentials  
-3. Dependency licenses reviewed before vendoring (see [`../22-open-source/license-analysis.md`](../22-open-source/license-analysis.md))  
+3. Dependency licenses reviewed before vendoring (see [`../22-open-source/license-analysis.md`](22-open-source/license-analysis))  
 4. Principle of least privilege for service identities  
 5. Audit logging for research job submission once APIs exist  
 
@@ -49,7 +49,7 @@ In this domain, **silent research fraud modes** are as dangerous as classical ex
 - Unrealistic fills  
 - Overfit models shipped without validation cards  
 
-Treat these as **integrity defects** gated like security bugs ([testing.md](19-developer/testing), [quality-gates.md](19-developer/quality-gates)).
+Treat these as **integrity defects** gated like security bugs ([testing.md](testing), [quality-gates.md](quality-gates)).
 
 ---
 
@@ -61,7 +61,7 @@ Robber Baron’s study of GS Quant concerns **open-source Apache-2.0 packaging a
 - Document real tokens “for convenience”  
 - Imply affiliation with Goldman Sachs  
 
-See [`../22-open-source/gs-quant-installation-study.md`](../22-open-source/gs-quant-installation-study.md).
+See [`../22-open-source/gs-quant-installation-study.md`](22-open-source/gs-quant-installation-study).
 
 ---
 
@@ -73,9 +73,9 @@ When a deployment exists: revoke credentials, rotate secrets, assess artifact in
 
 ## Related docs
 
-- [configuration.md](19-developer/configuration)  
-- [api.md](19-developer/api)  
-- [`../26-policies/`](../26-policies/)  
+- [configuration.md](configuration)  
+- [api.md](api)  
+- [`../26-policies/`](26-policies/)  
 
 ---
 

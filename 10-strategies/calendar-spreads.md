@@ -61,4 +61,4 @@ Simulate joint path of spot **and** surface (or at least near/far IV); mark long
 
 ## Related
 
-- [diagonal-spreads.md](10-strategies/diagonal-spreads) · [../09-options/volatility-surface.md](../09-options/volatility-surface.md)  
+- [diagonal-spreads.md](diagonal-spreads) · [../09-options/volatility-surface.md](09-options/volatility-surface)  

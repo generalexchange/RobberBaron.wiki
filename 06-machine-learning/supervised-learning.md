@@ -2,7 +2,7 @@
 
 > **Status:** RESEARCH / PLANNED. Implementation status: **PLANNED**.
 >
-> Brand: **Robber Baron**. Companions: [`classification.md`](06-machine-learning/classification), [`regression.md`](06-machine-learning/regression), [`../07-financial-machine-learning/labels.md`](../07-financial-machine-learning/labels.md), [`../07-financial-machine-learning/leakage.md`](../07-financial-machine-learning/leakage.md).
+> Brand: **Robber Baron**. Companions: [`classification.md`](classification), [`regression.md`](regression), [`../07-financial-machine-learning/labels.md`](07-financial-machine-learning/labels), [`../07-financial-machine-learning/leakage.md`](07-financial-machine-learning/leakage).
 
 ---
 
@@ -20,7 +20,7 @@ You show the model history’s questions and answers. It tries to answer new que
 
 ## Practical View
 
-1. Define labels with horizon, barriers, costs policy ([`../07-financial-machine-learning/labels.md`](../07-financial-machine-learning/labels.md))  
+1. Define labels with horizon, barriers, costs policy ([`../07-financial-machine-learning/labels.md`](07-financial-machine-learning/labels))  
 2. Align features to information time  
 3. Split forward in time with purge/embargo  
 4. Fit with regularization / early stopping on validation folds that respect time  
@@ -59,8 +59,8 @@ Classification \(\ell\) (log loss, hinge); regression \(\ell\) (squared, absolut
 
 ## Related pages
 
-- [`unsupervised-learning.md`](06-machine-learning/unsupervised-learning)  
-- [`model-selection.md`](06-machine-learning/model-selection)  
+- [`unsupervised-learning.md`](unsupervised-learning)  
+- [`model-selection.md`](model-selection)  
 
 ---
 

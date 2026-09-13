@@ -1,4 +1,4 @@
-# Foundational Books
+﻿# Foundational Books
 
 > **Status:** RESEARCH bibliography notes  
 > **As of:** documentation pass 2026-09  
@@ -78,4 +78,4 @@
 
 ## Usage rule
 
-Cite edition/year when implementing. Do not paste long excerpts. Prefer linking concepts to Robber Baron modules in [`../19-developer/code-to-documentation-mapping.md`](../19-developer/code-to-documentation-mapping.md).
+Cite edition/year when implementing. Do not paste long excerpts. Prefer linking concepts to Robber Baron modules in [`../19-developer/code-to-documentation-mapping.md`](19-developer/code-to-documentation-mapping).

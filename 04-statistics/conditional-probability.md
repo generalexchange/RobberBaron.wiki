@@ -2,7 +2,7 @@
 
 > **Status:** RESEARCH / PLANNED conditioning contracts in forecast APIs. Not implemented as code in this repository.
 >
-> Brand: **Robber Baron**. Companions: [`probability.md`](04-statistics/probability), [`bayesian-statistics.md`](04-statistics/bayesian-statistics), [`regression.md`](04-statistics/regression), [`../07-financial-machine-learning/leakage.md`](../07-financial-machine-learning/leakage.md).
+> Brand: **Robber Baron**. Companions: [`probability.md`](probability), [`bayesian-statistics.md`](bayesian-statistics), [`regression.md`](regression), [`../07-financial-machine-learning/leakage.md`](07-financial-machine-learning/leakage).
 
 ---
 
@@ -14,7 +14,7 @@ Conditional probability answers: “How often does \(A\) happen **when we alread
 Almost every trading claim is conditional: given today’s vol, today’s news embedding, today’s order-flow imbalance—*then* what about tomorrow’s return?
 
 > **IMPORTANT**
-> Conditioning is only valid on information that was **available** at decision time. Conditioning on tomorrow’s newspaper is not forecasting; it is leakage. See point-in-time rules in Floppydisk docs and [`../07-financial-machine-learning/leakage.md`](../07-financial-machine-learning/leakage.md).
+> Conditioning is only valid on information that was **available** at decision time. Conditioning on tomorrow’s newspaper is not forecasting; it is leakage. See point-in-time rules in Floppydisk docs and [`../07-financial-machine-learning/leakage.md`](07-financial-machine-learning/leakage).
 
 ---
 
@@ -38,11 +38,11 @@ and **enumerate** what sits in \(\mathcal{I}_t\): lags of returns, features with
 | Regime proxy | Conditional Sharpe folklore |
 | Earnings date proximity | Jump risk |
 | Market open/close auction flags | Intraday patterns |
-| “Similar historical states” (RAG) | Analog forecasts—see [`../08-rag-cag/similarity-search.md`](../08-rag-cag/similarity-search.md) |
+| “Similar historical states” (RAG) | Analog forecasts—see [`../08-rag-cag/similarity-search.md`](08-rag-cag/similarity-search) |
 
 ### Pitfalls in practice
 
-- **Confounding:** \(P(Y\mid X)\) is not causal \(P(Y\mid do(X))\)—see [`../07-financial-machine-learning/causality-vs-prediction.md`](../07-financial-machine-learning/causality-vs-prediction.md).  
+- **Confounding:** \(P(Y\mid X)\) is not causal \(P(Y\mid do(X))\)—see [`../07-financial-machine-learning/causality-vs-prediction.md`](07-financial-machine-learning/causality-vs-prediction).  
 - **Sparse bins:** Conditioning on rare events → noisy empirical conditionals.  
 - **Selection:** Estimating \(P(\text{success}\mid \text{published strategy})\) is not \(P(\text{success})\).  
 
@@ -70,7 +70,7 @@ With a partition \(\{A_i\}\):
 P(B)=\sum_i P(B\mid A_i)P(A_i).
 \]
 
-This is not magic—it is rearranging joint probability. Bayesian statistics elevates the same identity to belief updating ([`bayesian-statistics.md`](04-statistics/bayesian-statistics)).
+This is not magic—it is rearranging joint probability. Bayesian statistics elevates the same identity to belief updating ([`bayesian-statistics.md`](bayesian-statistics)).
 
 ### Conditional density
 
@@ -109,7 +109,7 @@ In discrete time, information grows: \(\mathcal{F}_t \subset \mathcal{F}_{t+1}\)
 
 1. Conditioning on labels built with future barriers incorrectly timestamped.  
 2. Stacking so many conditions that each bucket has five observations.  
-3. Reporting only the conditional mean that looks best after searching many \(B\)'s (multiple testing—[`../07-financial-machine-learning/multiple-testing.md`](../07-financial-machine-learning/multiple-testing.md)).  
+3. Reporting only the conditional mean that looks best after searching many \(B\)'s (multiple testing—[`../07-financial-machine-learning/multiple-testing.md`](07-financial-machine-learning/multiple-testing)).  
 4. Treating \(P(A\mid B)\) as stable across decades.
 
 ---
@@ -124,10 +124,10 @@ In discrete time, information grows: \(\mathcal{F}_t \subset \mathcal{F}_{t+1}\)
 
 ## Related pages
 
-- [`bayesian-statistics.md`](04-statistics/bayesian-statistics)  
-- [`regression.md`](04-statistics/regression)  
-- [`../02-floppydisk/point-in-time-data.md`](../02-floppydisk/point-in-time-data.md)  
-- [`../08-rag-cag/similarity-search.md`](../08-rag-cag/similarity-search.md)  
+- [`bayesian-statistics.md`](bayesian-statistics)  
+- [`regression.md`](regression)  
+- [`../02-floppydisk/point-in-time-data.md`](02-floppydisk/point-in-time-data)  
+- [`../08-rag-cag/similarity-search.md`](08-rag-cag/similarity-search)  
 
 ---
 

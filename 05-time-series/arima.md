@@ -2,7 +2,7 @@
 
 > **Status:** RESEARCH / PLANNED. Implementation status: **PLANNED**.
 >
-> Brand: **Robber Baron**. Companions: [`arma.md`](05-time-series/arma), [`stationarity.md`](05-time-series/stationarity), [`forecasting.md`](05-time-series/forecasting), [`cointegration.md`](05-time-series/cointegration).
+> Brand: **Robber Baron**. Companions: [`arma.md`](arma), [`stationarity.md`](stationarity), [`forecasting.md`](forecasting), [`cointegration.md`](cointegration).
 
 ---
 
@@ -74,9 +74,9 @@ Breaks can mimic unit roots (Perron-style literature). Robber Baron RESEARCH sho
 
 ## Related pages
 
-- [`arma.md`](05-time-series/arma)  
-- [`cointegration.md`](05-time-series/cointegration)  
-- [`forecasting.md`](05-time-series/forecasting)  
+- [`arma.md`](arma)  
+- [`cointegration.md`](cointegration)  
+- [`forecasting.md`](forecasting)  
 
 ---
 

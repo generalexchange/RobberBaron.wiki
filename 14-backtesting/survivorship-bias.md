@@ -2,7 +2,7 @@
 
 > **Status:** RESEARCH / PLANNED. Implementation status: **PLANNED**.  
 > **Brand:** Robber Baron  
-> **Companions:** [`selection-bias.md`](14-backtesting/selection-bias), [`lookahead-bias.md`](14-backtesting/lookahead-bias), [`../03-market-data/corporate-actions.md`](../03-market-data/corporate-actions.md)
+> **Companions:** [`selection-bias.md`](selection-bias), [`lookahead-bias.md`](lookahead-bias), [`../03-market-data/corporate-actions.md`](03-market-data/corporate-actions)
 
 ---
 
@@ -56,8 +56,8 @@ A correct backtest uses \(\pi_t\) supported on \(\mathcal{U}_t\) constructed fro
 
 ## Related pages
 
-- [`../02-floppydisk/historical-data.md`](../02-floppydisk/historical-data.md)  
-- [`failure-modes.md`](14-backtesting/failure-modes)  
+- [`../02-floppydisk/historical-data.md`](02-floppydisk/historical-data)  
+- [`failure-modes.md`](failure-modes)  
 
 ---
 

@@ -46,7 +46,7 @@ flowchart LR
 ```
 
 > **RESEARCH NOTE**
-> Discretization error (Euler vs exact schemes for \(S\)) is distinct from Monte Carlo error. Shrink \(\Delta t\) and raise \(K\) for different reasons—see [convergence.md](11-monte-carlo/convergence).
+> Discretization error (Euler vs exact schemes for \(S\)) is distinct from Monte Carlo error. Shrink \(\Delta t\) and raise \(K\) for different reasons—see [convergence.md](convergence).
 
 > **WARNING**
 > Plotting one pretty Brownian path teaches almost nothing about risk functionals. Prefer ensembles and distributional metrics.
@@ -66,7 +66,7 @@ Then \(\mathbb{E}[W_t]=0\), \(\mathrm{Var}(W_t)=t\), \(\mathrm{Cov}(W_s,W_t)=\mi
 
 **Martingale:** \(W_t\) is a martingale; so is \(W_t^2-t\).
 
-**Brownian bridge** from \((0,0)\) to \((T,x)\): useful in [stratified-sampling.md](11-monte-carlo/stratified-sampling) and [quasi-monte-carlo.md](11-monte-carlo/quasi-monte-carlo) for path construction given terminal values.
+**Brownian bridge** from \((0,0)\) to \((T,x)\): useful in [stratified-sampling.md](stratified-sampling) and [quasi-monte-carlo.md](quasi-monte-carlo) for path construction given terminal values.
 
 Donsker’s theorem: scaled random walks converge weakly to Brownian motion—justifies discrete approximations in spirit, not in every risk metric.
 
@@ -89,7 +89,7 @@ Donsker’s theorem: scaled random walks converge weakly to Brownian motion—ju
 - Default noise source inside diffusion generators feeding strategy Monte Carlo.  
 - Extend with jumps, stochastic vol, or ML-parameterized increments when research demands.  
 - Always label whether evaluation is under \(\hat{\mathbb{P}}\) (forecast) or \(\mathbb{Q}\) (pricing).  
-- Pair with [geometric-brownian-motion.md](11-monte-carlo/geometric-brownian-motion) and [path-generation.md](11-monte-carlo/path-generation).
+- Pair with [geometric-brownian-motion.md](geometric-brownian-motion) and [path-generation.md](path-generation).
 
 Building BM paths correctly ≠ profitability.
 
@@ -97,9 +97,9 @@ Building BM paths correctly ≠ profitability.
 
 ## Related
 
-- [geometric-brownian-motion.md](11-monte-carlo/geometric-brownian-motion)  
-- [stochastic-processes.md](11-monte-carlo/stochastic-processes)  
-- [random-processes.md](11-monte-carlo/random-processes)  
-- [path-generation.md](11-monte-carlo/path-generation)  
-- [pseudo-random-numbers.md](11-monte-carlo/pseudo-random-numbers)  
-- [monte-carlo-overview.md](11-monte-carlo/monte-carlo-overview)  
+- [geometric-brownian-motion.md](geometric-brownian-motion)  
+- [stochastic-processes.md](stochastic-processes)  
+- [random-processes.md](random-processes)  
+- [path-generation.md](path-generation)  
+- [pseudo-random-numbers.md](pseudo-random-numbers)  
+- [monte-carlo-overview.md](monte-carlo-overview)  

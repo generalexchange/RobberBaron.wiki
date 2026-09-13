@@ -1,6 +1,6 @@
 ﻿# What Is Robber Baron?
 
-> **Status:** RESEARCH / PLANNED definition. See [`current-state.md`](00-overview/current-state) — there is no executable engine in this repository yet.
+> **Status:** RESEARCH / PLANNED definition. See [`current-state.md`](current-state) — there is no executable engine in this repository yet.
 >
 > **Brand:** Always **Robber Baron** (two words) in prose. Code identifiers may use `RobberBaron` or `robber_baron`. Never “Robert Baron.”
 
@@ -285,7 +285,7 @@ The root README mentions options strategies. In Robber Baron’s intended vocabu
 - It is evaluated on **simulated and historical path ensembles**, with transaction costs and constraints treated as first-class (**PLANNED**).
 - It is not “the model.” Models produce forecasts; strategies consume them.
 
-See [`terminology.md`](00-overview/terminology) for canonical definitions of signal vs strategy vs model.
+See [`terminology.md`](terminology) for canonical definitions of signal vs strategy vs model.
 
 ---
 
@@ -322,7 +322,7 @@ flowchart TB
 | General.exchange integration | EXTERNAL + PLANNED |
 | You can run the pipeline today from this repo | **False** |
 
-See [`current-state.md`](00-overview/current-state).
+See [`current-state.md`](current-state).
 
 ---
 

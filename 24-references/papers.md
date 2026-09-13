@@ -36,4 +36,4 @@ Bailey / López de Prado / Zhu backtest-overfitting and Deflated Sharpe line: ci
 
 ---
 
-See also [books.md](24-references/books) and [sources.yaml](24-references/sources.yaml).
+See also [books.md](books) and [sources.yaml](sources.yaml).

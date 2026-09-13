@@ -1,4 +1,4 @@
-# Case Study: Portfolio Risk
+﻿# Case Study: Portfolio Risk
 
 > **Status:** RESEARCH narrative  
 > **As of:** documentation pass 2026-09
@@ -53,4 +53,4 @@ Show a constructed book where trade-level risk looks fine but portfolio ES blows
 
 ## CONCLUSION
 
-Portfolio risk aggregation is mandatory before research results claim readiness for downstream consumption. See [`../12-risk/portfolio-risk.md`](../12-risk/portfolio-risk.md) and [`../13-portfolio/`](../13-portfolio/).
+Portfolio risk aggregation is mandatory before research results claim readiness for downstream consumption. See [`../12-risk/portfolio-risk.md`](12-risk/portfolio-risk) and [`../13-portfolio/`](13-portfolio/).

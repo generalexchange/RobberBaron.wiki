@@ -2,7 +2,7 @@
 
 > **Status:** RESEARCH / PLANNED regime-switching models and labels. Implementation status: **PLANNED**.
 >
-> Brand: **Robber Baron**. Companions: [`state-space-models.md`](05-time-series/state-space-models), [`garch.md`](05-time-series/garch), [`../07-financial-machine-learning/regime-detection.md`](../07-financial-machine-learning/regime-detection.md), [`stationarity.md`](05-time-series/stationarity).
+> Brand: **Robber Baron**. Companions: [`state-space-models.md`](state-space-models), [`garch.md`](garch), [`../07-financial-machine-learning/regime-detection.md`](07-financial-machine-learning/regime-detection), [`stationarity.md`](stationarity).
 
 ---
 
@@ -75,7 +75,7 @@ Label switching; rare regimes poorly estimated; transition persistence vs Gaussi
 
 ## Robber Baron use case (PLANNED)
 
-**Intent:** Regime probabilities as optional conditioning inputs and evaluation strata; hard labels never trained on future P&L. Cross-link [`../07-financial-machine-learning/regime-detection.md`](../07-financial-machine-learning/regime-detection.md).
+**Intent:** Regime probabilities as optional conditioning inputs and evaluation strata; hard labels never trained on future P&L. Cross-link [`../07-financial-machine-learning/regime-detection.md`](07-financial-machine-learning/regime-detection).
 
 **Implementation status:** **PLANNED**.
 
@@ -83,8 +83,8 @@ Label switching; rare regimes poorly estimated; transition persistence vs Gaussi
 
 ## Related pages
 
-- [`garch.md`](05-time-series/garch)  
-- [`../07-financial-machine-learning/regime-detection.md`](../07-financial-machine-learning/regime-detection.md)  
+- [`garch.md`](garch)  
+- [`../07-financial-machine-learning/regime-detection.md`](07-financial-machine-learning/regime-detection)  
 
 ---
 

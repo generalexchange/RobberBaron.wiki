@@ -2,7 +2,7 @@
 
 > **Status:** RESEARCH / PLANNED. Implementation status: **PLANNED**.
 >
-> Brand: **Robber Baron**. Companions: [`calibration.md`](07-financial-machine-learning/calibration), [`labels.md`](07-financial-machine-learning/labels), [`../04-statistics/distributions.md`](../04-statistics/distributions.md), [`../05-time-series/forecasting.md`](../05-time-series/forecasting.md), [`../01-architecture/adr/ADR-008-ml-as-forecast-not-trade-oracle.md`](../01-architecture/adr/ADR-008-ml-as-forecast-not-trade-oracle.md).
+> Brand: **Robber Baron**. Companions: [`calibration.md`](calibration), [`labels.md`](labels), [`../04-statistics/distributions.md`](04-statistics/distributions), [`../05-time-series/forecasting.md`](05-time-series/forecasting), [`../01-architecture/adr/ADR-008-ml-as-forecast-not-trade-oracle.md`](01-architecture/adr/ADR-008-ml-as-forecast-not-trade-oracle).
 
 ---
 
@@ -27,7 +27,7 @@ Robber Baron prefers models that speak in **probabilities or predictive distribu
 
 ## Mathematical View
 
-Issue \(P_t\) for \(Y_{t+h}\). Proper scoring rules incentivize honesty ([`../05-time-series/forecasting.md`](../05-time-series/forecasting.md)). Calibration: \(P(Y=1\mid \hat p=p)\approx p\) ([`calibration.md`](07-financial-machine-learning/calibration)).
+Issue \(P_t\) for \(Y_{t+h}\). Proper scoring rules incentivize honesty ([`../05-time-series/forecasting.md`](05-time-series/forecasting)). Calibration: \(P(Y=1\mid \hat p=p)\approx p\) ([`calibration.md`](calibration)).
 
 ---
 
@@ -47,8 +47,8 @@ Issue \(P_t\) for \(Y_{t+h}\). Proper scoring rules incentivize honesty ([`../05
 
 ## Related pages
 
-- [`calibration.md`](07-financial-machine-learning/calibration)  
-- [`../06-machine-learning/logistic-regression.md`](../06-machine-learning/logistic-regression.md)  
+- [`calibration.md`](calibration)  
+- [`../06-machine-learning/logistic-regression.md`](06-machine-learning/logistic-regression)  
 
 ---
 

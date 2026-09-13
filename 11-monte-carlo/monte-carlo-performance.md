@@ -77,7 +77,7 @@ For bias \(\mathrm{Bias}(\Delta t)\) and MC variance \(V/K\), total MSE \(\appro
 
 - Performance budgets on research hardware documented in experiment cards.  
 - Shared benchmarks: GBM call, barrier, strategy ES—compare backends.  
-- Integrate [parallel-simulation.md](11-monte-carlo/parallel-simulation), [gpu-simulation.md](11-monte-carlo/gpu-simulation), [variance-reduction.md](11-monte-carlo/variance-reduction).  
+- Integrate [parallel-simulation.md](parallel-simulation), [gpu-simulation.md](gpu-simulation), [variance-reduction.md](variance-reduction).  
 - Treat speed as enabling deeper validation, not as a product claim.
 
 High paths/sec ≠ profitability.
@@ -86,9 +86,9 @@ High paths/sec ≠ profitability.
 
 ## Related
 
-- [parallel-simulation.md](11-monte-carlo/parallel-simulation)  
-- [gpu-simulation.md](11-monte-carlo/gpu-simulation)  
-- [variance-reduction.md](11-monte-carlo/variance-reduction)  
-- [convergence.md](11-monte-carlo/convergence)  
-- [../16-research/performance-engineering.md](../16-research/performance-engineering.md)  
-- [monte-carlo-overview.md](11-monte-carlo/monte-carlo-overview)  
+- [parallel-simulation.md](parallel-simulation)  
+- [gpu-simulation.md](gpu-simulation)  
+- [variance-reduction.md](variance-reduction)  
+- [convergence.md](convergence)  
+- [../16-research/performance-engineering.md](16-research/performance-engineering)  
+- [monte-carlo-overview.md](monte-carlo-overview)  

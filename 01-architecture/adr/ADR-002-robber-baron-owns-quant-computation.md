@@ -27,11 +27,11 @@ The ecosystem needs a place where features, ML forecasts, strategy construction,
 
 ### Mitigations
 
-- Enforce boundaries in [../service-boundaries.md](../service-boundaries.md)  
+- Enforce boundaries in [../service-boundaries.md](service-boundaries)  
 - Require validation summaries on published research results  
 
 ## Related
 
-- [../architecture.md](../architecture.md)  
-- [ADR-001](01-architecture/adr/ADR-001-floppydisk-data-layer)  
-- [ADR-003](01-architecture/adr/ADR-003-general-exchange-downstream)  
+- [../architecture.md](architecture)  
+- [ADR-001](ADR-001-floppydisk-data-layer)  
+- [ADR-003](ADR-003-general-exchange-downstream)  

@@ -78,6 +78,6 @@ Under Black, call delta \(\Delta = e^{-q\tau}N(d_1)\) can invert to a strike \(K
 
 ## Related
 
-- [implied-volatility.md](09-options/implied-volatility)  
-- [volatility-surface.md](09-options/volatility-surface)  
-- [expiration.md](09-options/expiration)  
+- [implied-volatility.md](implied-volatility)  
+- [volatility-surface.md](volatility-surface)  
+- [expiration.md](expiration)  

@@ -1,4 +1,4 @@
-# Case Study: Straddle
+﻿# Case Study: Straddle
 
 > **Status:** RESEARCH narrative  
 > **As of:** documentation pass 2026-09
@@ -52,4 +52,4 @@ Show distribution of P&L under at least one jump/fat-tail sensitivity. Point est
 
 ## CONCLUSION
 
-Straddles encode **volatility hypotheses**. Robber Baron should route them through Monte Carlo and explicit vol models, not slogan-based “buy vol.” See [`../10-strategies/straddle.md`](../10-strategies/straddle.md).
+Straddles encode **volatility hypotheses**. Robber Baron should route them through Monte Carlo and explicit vol models, not slogan-based “buy vol.” See [`../10-strategies/straddle.md`](10-strategies/straddle).

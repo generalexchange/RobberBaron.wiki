@@ -30,9 +30,9 @@ Robber Baron cares about options because:
 | Ingest chains / quotes via Floppydisk | PLANNED / EXTERNAL data | Know what was tradable at \(t\) |
 | Price under stated models | PLANNED | Mark-to-model, not “true value” |
 | Compute Greeks under stated models | PLANNED | Sensitivity diagnostics |
-| Map forecast distributions → strategy candidates | PLANNED | See [../10-strategies/](../10-strategies/) |
+| Map forecast distributions → strategy candidates | PLANNED | See [../10-strategies/](10-strategies/) |
 | Monte Carlo strategy P&amp;L ensembles | PLANNED | Uncertainty propagation |
-| Risk summaries on option books | PLANNED | See [../12-risk/](../12-risk/) |
+| Risk summaries on option books | PLANNED | See [../12-risk/](12-risk/) |
 
 ```mermaid
 flowchart TB
@@ -55,7 +55,7 @@ flowchart TB
 ### Lab checklist — before trusting any options number
 
 1. **Contract identity** fixed: root, strike, expiry, put/call, style, multiplier, deliverable.  
-2. **Measure stated:** risk-neutral pricing vs real-world simulation for strategy P&amp;L (see [risk-neutral-vs-real-world.md](09-options/risk-neutral-vs-real-world)).  
+2. **Measure stated:** risk-neutral pricing vs real-world simulation for strategy P&amp;L (see [risk-neutral-vs-real-world.md](risk-neutral-vs-real-world)).  
 3. **Costs and liquidity** not assumed away.  
 4. **Early exercise / barriers / dividends** consistent with the claim type.  
 5. **No fabricated Sharpe or live P&amp;L** presented as evidence that code does not yet produce.
@@ -89,7 +89,7 @@ Many exotics depend on the path \(S_{[0,T]}\):
 V_t = B_t\,\mathbb{E}^{\mathbb{Q}}\!\left[\frac{g\!\left(S_{[0,T]}\right)}{B_T}\,\Big|\,\mathcal{F}_t\right].
 \]
 
-Monte Carlo estimates such expectations by sampling paths (see [monte-carlo-options.md](09-options/monte-carlo-options) and [../11-monte-carlo/](../11-monte-carlo/)).
+Monte Carlo estimates such expectations by sampling paths (see [monte-carlo-options.md](monte-carlo-options) and [../11-monte-carlo/](11-monte-carlo/)).
 
 ### Robber Baron research functional (conceptual)
 
@@ -108,7 +108,7 @@ where \(\Phi\) may be expected shortfall, drawdown statistics, constraint violat
 
 ## Related
 
-- [calls-and-puts.md](09-options/calls-and-puts)  
-- [payoff-functions.md](09-options/payoff-functions)  
-- [black-scholes.md](09-options/black-scholes)  
-- [../10-strategies/ml-to-strategy-selection.md](../10-strategies/ml-to-strategy-selection.md)  
+- [calls-and-puts.md](calls-and-puts)  
+- [payoff-functions.md](payoff-functions)  
+- [black-scholes.md](black-scholes)  
+- [../10-strategies/ml-to-strategy-selection.md](10-strategies/ml-to-strategy-selection)  

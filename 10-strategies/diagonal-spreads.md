@@ -53,4 +53,4 @@ State roll policy as part of \(\pi\); MC with surface dynamics; compare to cover
 
 ## Related
 
-- [calendar-spreads.md](10-strategies/calendar-spreads) · [covered-call.md](10-strategies/covered-call) · [vertical-spreads.md](10-strategies/vertical-spreads)  
+- [calendar-spreads.md](calendar-spreads) · [covered-call.md](covered-call) · [vertical-spreads.md](vertical-spreads)  

@@ -69,4 +69,4 @@ MC under fat-tailed \(\hat{F}\); track assignment events; compare to outright lo
 
 ## Related
 
-- [covered-call.md](10-strategies/covered-call) · [vertical-spreads.md](10-strategies/vertical-spreads) · [long-put.md](10-strategies/long-put)  
+- [covered-call.md](covered-call) · [vertical-spreads.md](vertical-spreads) · [long-put.md](long-put)  

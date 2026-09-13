@@ -55,4 +55,4 @@ Vega vanishes as \(\tau\to 0\) and for extreme moneyness. For stochastic vol mod
 
 ## Related
 
-- [implied-volatility.md](09-options/implied-volatility) · [volga in higher-order-greeks.md](09-options/higher-order-greeks) · [volatility.md](09-options/volatility)  
+- [implied-volatility.md](implied-volatility) · [volga in higher-order-greeks.md](higher-order-greeks) · [volatility.md](volatility)  

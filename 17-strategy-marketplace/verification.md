@@ -2,7 +2,7 @@
 
 > **Status:** RESEARCH / PLANNED. Implementation status: **PLANNED**.  
 > **Brand:** Robber Baron  
-> **Companions:** [`../15-model-validation/verification.md`](../15-model-validation/verification.md), [`../16-research/research-disclaimer.md`](../16-research/research-disclaimer.md)
+> **Companions:** [`../15-model-validation/verification.md`](15-model-validation/verification), [`../16-research/research-disclaimer.md`](16-research/research-disclaimer)
 
 ---
 
@@ -42,8 +42,8 @@ Display map \(T \mapsto \mathrm{UI}(T)\) must preserve non-entailment of future 
 
 ## Related pages
 
-- [`model-health.md`](17-strategy-marketplace/model-health)  
-- [`auditability.md`](17-strategy-marketplace/auditability)  
+- [`model-health.md`](model-health)  
+- [`auditability.md`](auditability)  
 
 ---
 

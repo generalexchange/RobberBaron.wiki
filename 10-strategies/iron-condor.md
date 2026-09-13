@@ -67,4 +67,4 @@ Place shorts at forecast quantiles; stress jumps and vol shocks; compare to iron
 
 ## Related
 
-- [iron-butterfly.md](10-strategies/iron-butterfly) · [strangle.md](10-strategies/strangle) · [vertical-spreads.md](10-strategies/vertical-spreads)  
+- [iron-butterfly.md](iron-butterfly) · [strangle.md](strangle) · [vertical-spreads.md](vertical-spreads)  

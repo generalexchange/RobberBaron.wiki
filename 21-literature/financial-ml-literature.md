@@ -1,4 +1,4 @@
-# Financial Machine Learning Literature
+﻿# Financial Machine Learning Literature
 
 > **Status:** RESEARCH survey  
 > **As of:** documentation pass 2026-09
@@ -37,7 +37,7 @@ Concept drift literature in ML plus practitioner model-risk notes inform ongoing
 
 ## Causality vs prediction
 
-Financial ML often needs predictive systems under nonstationarity; causal identification is a higher bar. Robber Baron docs should label claims accordingly ([`../07-financial-machine-learning/causality-vs-prediction.md`](../07-financial-machine-learning/causality-vs-prediction.md)).
+Financial ML often needs predictive systems under nonstationarity; causal identification is a higher bar. Robber Baron docs should label claims accordingly ([`../07-financial-machine-learning/causality-vs-prediction.md`](07-financial-machine-learning/causality-vs-prediction)).
 
 ---
 

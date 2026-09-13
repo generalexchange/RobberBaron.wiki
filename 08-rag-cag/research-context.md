@@ -2,7 +2,7 @@
 
 > **Status:** RESEARCH / PLANNED. Implementation status: **PLANNED**.
 >
-> Brand: **Robber Baron**. Companions: [`cag.md`](08-rag-cag/cag), [`rag.md`](08-rag-cag/rag), [`llm-role.md`](08-rag-cag/llm-role), [`../00-overview/research-methodology.md`](../00-overview/research-methodology.md), [`../00-overview/philosophy.md`](../00-overview/philosophy.md).
+> Brand: **Robber Baron**. Companions: [`cag.md`](cag), [`rag.md`](rag), [`llm-role.md`](llm-role), [`../00-overview/research-methodology.md`](00-overview/research-methodology), [`../00-overview/philosophy.md`](00-overview/philosophy).
 
 ---
 
@@ -60,8 +60,8 @@ Same retrieval machinery as financial corpora; different access control and rank
 
 ## Related pages
 
-- [`retrieval-evaluation.md`](08-rag-cag/retrieval-evaluation)  
-- [`financial-context.md`](08-rag-cag/financial-context)  
+- [`retrieval-evaluation.md`](retrieval-evaluation)  
+- [`financial-context.md`](financial-context)  
 
 ---
 

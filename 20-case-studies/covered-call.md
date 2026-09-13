@@ -1,4 +1,4 @@
-# Case Study: Covered Call
+﻿# Case Study: Covered Call
 
 > **Status:** RESEARCH narrative  
 > **As of:** documentation pass 2026-09
@@ -53,4 +53,4 @@ Must show regimes where overlay loses to stock-only. If the study only shows sid
 
 ## CONCLUSION
 
-Covered calls are trade-offs, not free yield. Robber Baron should score them inside the full portfolio path, not as isolated “income.” See [`../10-strategies/covered-call.md`](../10-strategies/covered-call.md).
+Covered calls are trade-offs, not free yield. Robber Baron should score them inside the full portfolio path, not as isolated “income.” See [`../10-strategies/covered-call.md`](10-strategies/covered-call).

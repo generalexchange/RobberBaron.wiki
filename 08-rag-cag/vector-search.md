@@ -2,7 +2,7 @@
 
 > **Status:** RESEARCH / PLANNED. Implementation status: **PLANNED**.
 >
-> Brand: **Robber Baron**. Companions: [`embeddings.md`](08-rag-cag/embeddings), [`similarity-search.md`](08-rag-cag/similarity-search), [`rag.md`](08-rag-cag/rag), [`retrieval-evaluation.md`](08-rag-cag/retrieval-evaluation).
+> Brand: **Robber Baron**. Companions: [`embeddings.md`](embeddings), [`similarity-search.md`](similarity-search), [`rag.md`](rag), [`retrieval-evaluation.md`](retrieval-evaluation).
 
 ---
 
@@ -58,8 +58,8 @@ Build \(O(n\log n)\)-ish typical; query ms-scale targets (**PLANNED** SLOs TBDâ€
 
 ## Related pages
 
-- [`similarity-search.md`](08-rag-cag/similarity-search)  
-- [`document-processing.md`](08-rag-cag/document-processing)  
+- [`similarity-search.md`](similarity-search)  
+- [`document-processing.md`](document-processing)  
 
 ---
 

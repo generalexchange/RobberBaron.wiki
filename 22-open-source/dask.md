@@ -59,7 +59,7 @@ Role: scale wrangling and numeric reductions; not strategy logic.
 
 - **Commonly cited:** BSD-style.
 - Verify pinned LICENSE; retain notices.
-- See [license-analysis.md](22-open-source/license-analysis).
+- See [license-analysis.md](license-analysis).
 
 ---
 
@@ -113,7 +113,7 @@ Use Dask delayed/local scheduled map only when profiling proves need.
 
 **Medium optional.** A pragmatic scale rung between single-node Polars/DuckDB and heavier Ray deployments.
 
-Related: [ray.md](22-open-source/ray), [pandas.md](22-open-source/pandas), [polars.md](22-open-source/polars), [duckdb.md](22-open-source/duckdb).
+Related: [ray.md](ray), [pandas.md](pandas), [polars.md](polars), [duckdb.md](duckdb).
 
 ---
 

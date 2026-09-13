@@ -31,6 +31,6 @@ Monte Carlo and related inner loops can dominate wall-clock time once strategies
 
 ## Related
 
-- [../python-rust-coreml.md](../python-rust-coreml.md)  
-- [ADR-004](01-architecture/adr/ADR-004-python-for-research)  
-- [ADR-007](01-architecture/adr/ADR-007-monte-carlo-uncertainty-engine)  
+- [../python-rust-coreml.md](python-rust-coreml)  
+- [ADR-004](ADR-004-python-for-research)  
+- [ADR-007](ADR-007-monte-carlo-uncertainty-engine)  

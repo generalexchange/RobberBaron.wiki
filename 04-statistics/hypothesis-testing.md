@@ -2,7 +2,7 @@
 
 > **Status:** RESEARCH / PLANNED statistical decision battery for research results. No automated test harness ships yet.
 >
-> Brand: **Robber Baron**. Companions: [`confidence-intervals.md`](04-statistics/confidence-intervals), [`resampling.md`](04-statistics/resampling), [`../07-financial-machine-learning/multiple-testing.md`](../07-financial-machine-learning/multiple-testing.md), [`../00-overview/research-methodology.md`](../00-overview/research-methodology.md).
+> Brand: **Robber Baron**. Companions: [`confidence-intervals.md`](confidence-intervals), [`resampling.md`](resampling), [`../07-financial-machine-learning/multiple-testing.md`](07-financial-machine-learning/multiple-testing), [`../00-overview/research-methodology.md`](00-overview/research-methodology).
 
 ---
 
@@ -62,7 +62,7 @@ A \(p\)-value is \(\sup_{\theta\in\Theta_0} P_\theta(T \ge T_{\mathrm{obs}})\) (
 
 ### Asymptotic tests
 
-Wald / score / LR tests rely on regularity and asymptotics. With heavy tails, dependence, and small effective samples, asymptotics lie. Prefer resampling ([`resampling.md`](04-statistics/resampling), [`bootstrap.md`](04-statistics/bootstrap)) with dependence-aware blocks.
+Wald / score / LR tests rely on regularity and asymptotics. With heavy tails, dependence, and small effective samples, asymptotics lie. Prefer resampling ([`resampling.md`](resampling), [`bootstrap.md`](bootstrap)) with dependence-aware blocks.
 
 ### Equivalence and TOST
 
@@ -119,9 +119,9 @@ Interpret rejections as “model \(H_0\) strained by data under assumptions,” 
 
 ## Related pages
 
-- [`confidence-intervals.md`](04-statistics/confidence-intervals)  
-- [`../07-financial-machine-learning/overfitting.md`](../07-financial-machine-learning/overfitting.md)  
-- [`../07-financial-machine-learning/multiple-testing.md`](../07-financial-machine-learning/multiple-testing.md)  
+- [`confidence-intervals.md`](confidence-intervals)  
+- [`../07-financial-machine-learning/overfitting.md`](07-financial-machine-learning/overfitting)  
+- [`../07-financial-machine-learning/multiple-testing.md`](07-financial-machine-learning/multiple-testing)  
 
 ---
 

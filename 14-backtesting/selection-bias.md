@@ -2,7 +2,7 @@
 
 > **Status:** RESEARCH / PLANNED. Implementation status: **PLANNED**.  
 > **Brand:** Robber Baron  
-> **Companions:** [`data-snooping.md`](14-backtesting/data-snooping), [`survivorship-bias.md`](14-backtesting/survivorship-bias), [`overfitting.md`](14-backtesting/overfitting)
+> **Companions:** [`data-snooping.md`](data-snooping), [`survivorship-bias.md`](survivorship-bias), [`overfitting.md`](overfitting)
 
 ---
 
@@ -33,12 +33,12 @@ It is related to snooping and multiple testing, but centers on **which slice of 
 
 - Pre-register universe and eras  
 - Report failures and nulls in the registry  
-- Multiplicity corrections ([`../07-financial-machine-learning/multiple-testing.md`](../07-financial-machine-learning/multiple-testing.md))  
-- Holdout eras sealed ([`out-of-sample.md`](14-backtesting/out-of-sample))  
-- Baselines fixed before search ([`../15-model-validation/baselines.md`](../15-model-validation/baselines.md))
+- Multiplicity corrections ([`../07-financial-machine-learning/multiple-testing.md`](07-financial-machine-learning/multiple-testing))  
+- Holdout eras sealed ([`out-of-sample.md`](out-of-sample))  
+- Baselines fixed before search ([`../15-model-validation/baselines.md`](15-model-validation/baselines))
 
 > **RESEARCH NOTE**
-> Selection bias is organizational as much as statistical: incentive to show wins. Robber Baron culture must reward honest nulls. See [`../15-model-validation/research-integrity.md`](../15-model-validation/research-integrity.md).
+> Selection bias is organizational as much as statistical: incentive to show wins. Robber Baron culture must reward honest nulls. See [`../15-model-validation/research-integrity.md`](15-model-validation/research-integrity).
 
 ---
 
@@ -58,8 +58,8 @@ Suppose \(M\) candidate results \(X_1,\ldots,X_M\) are examined and only \(X_{(1
 
 ## Related pages
 
-- [`data-snooping.md`](14-backtesting/data-snooping)  
-- [`../16-research/experiment-tracking.md`](../16-research/experiment-tracking.md)  
+- [`data-snooping.md`](data-snooping)  
+- [`../16-research/experiment-tracking.md`](16-research/experiment-tracking)  
 
 ---
 

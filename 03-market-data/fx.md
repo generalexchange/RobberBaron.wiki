@@ -66,6 +66,6 @@ FX trades nearly 24/5. Bar boundaries are policy. Weekend gaps and Monday opens 
 
 ## 5. Related
 
-- [futures.md](03-market-data/futures)  
-- [fixed-income.md](03-market-data/fixed-income)  
-- [bars.md](03-market-data/bars)  
+- [futures.md](futures)  
+- [fixed-income.md](fixed-income)  
+- [bars.md](bars)  

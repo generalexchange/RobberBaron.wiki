@@ -63,7 +63,7 @@ Constraints \(\mathbf{q}\in\mathcal{Q}\) (integer contracts, margin). Search ove
 
 ## Related
 
-- [strategy-engine.md](10-strategies/strategy-engine)  
-- [vertical-spreads.md](10-strategies/vertical-spreads)  
-- [iron-condor.md](10-strategies/iron-condor)  
-- [objective-functions.md](10-strategies/objective-functions)  
+- [strategy-engine.md](strategy-engine)  
+- [vertical-spreads.md](vertical-spreads)  
+- [iron-condor.md](iron-condor)  
+- [objective-functions.md](objective-functions)  

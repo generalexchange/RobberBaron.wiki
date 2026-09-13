@@ -2,7 +2,7 @@
 
 > **Status:** RESEARCH / PLANNED. Implementation status: **PLANNED**.  
 > **Brand:** Robber Baron  
-> **Companions:** [`statistical-validation.md`](15-model-validation/statistical-validation), [`../04-statistics/hypothesis-testing.md`](../04-statistics/hypothesis-testing.md), [`../07-financial-machine-learning/multiple-testing.md`](../07-financial-machine-learning/multiple-testing.md)
+> **Companions:** [`statistical-validation.md`](statistical-validation), [`../04-statistics/hypothesis-testing.md`](04-statistics/hypothesis-testing), [`../07-financial-machine-learning/multiple-testing.md`](07-financial-machine-learning/multiple-testing)
 
 ---
 
@@ -54,8 +54,8 @@ Test \(H_0: \theta = \theta_0\) with statistic \(T_n\). Under dependence, \(\sqr
 
 ## Related pages
 
-- [`confidence.md`](15-model-validation/confidence)  
-- [`../14-backtesting/data-snooping.md`](../14-backtesting/data-snooping.md)  
+- [`confidence.md`](confidence)  
+- [`../14-backtesting/data-snooping.md`](14-backtesting/data-snooping)  
 
 ---
 

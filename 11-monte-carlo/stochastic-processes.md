@@ -84,9 +84,9 @@ Weak vs strong solutions, uniqueness, and Feller properties matter for theory; f
 ## How Robber Baron Might Use This (PLANNED)
 
 - Maintain a registry of generators with versioned parameters and measure tags.  
-- Map ML outputs into process interfaces (see [ml-monte-carlo.md](11-monte-carlo/ml-monte-carlo)).  
+- Map ML outputs into process interfaces (see [ml-monte-carlo.md](ml-monte-carlo)).  
 - Prefer the simplest process that stresses the research claim; escalate complexity when failure modes demand it.  
-- Pair with [path-generation.md](11-monte-carlo/path-generation) and [random-processes.md](11-monte-carlo/random-processes).
+- Pair with [path-generation.md](path-generation) and [random-processes.md](random-processes).
 
 Selecting a process carefully ≠ profitability.
 
@@ -94,9 +94,9 @@ Selecting a process carefully ≠ profitability.
 
 ## Related
 
-- [random-processes.md](11-monte-carlo/random-processes)  
-- [brownian-motion.md](11-monte-carlo/brownian-motion)  
-- [geometric-brownian-motion.md](11-monte-carlo/geometric-brownian-motion)  
-- [path-generation.md](11-monte-carlo/path-generation)  
-- [../05-time-series/stochastic-volatility.md](../05-time-series/stochastic-volatility.md)  
-- [monte-carlo-overview.md](11-monte-carlo/monte-carlo-overview)  
+- [random-processes.md](random-processes)  
+- [brownian-motion.md](brownian-motion)  
+- [geometric-brownian-motion.md](geometric-brownian-motion)  
+- [path-generation.md](path-generation)  
+- [../05-time-series/stochastic-volatility.md](05-time-series/stochastic-volatility)  
+- [monte-carlo-overview.md](monte-carlo-overview)  

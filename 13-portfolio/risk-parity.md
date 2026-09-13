@@ -40,5 +40,5 @@ Euler allocation for homogeneous risk measures decomposes \(\rho\) into contribu
 
 ## Related
 
-- [mean-variance.md](13-portfolio/mean-variance)  
-- [../12-risk/portfolio-risk.md](../12-risk/portfolio-risk.md)  
+- [mean-variance.md](mean-variance)  
+- [../12-risk/portfolio-risk.md](12-risk/portfolio-risk)  

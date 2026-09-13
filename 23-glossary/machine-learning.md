@@ -1,4 +1,4 @@
-# Glossary: Machine Learning
+﻿# Glossary: Machine Learning
 
 > **As of:** documentation pass 2026-09
 

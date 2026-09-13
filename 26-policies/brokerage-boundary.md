@@ -2,7 +2,7 @@
 
 > **Status:** RESEARCH / PLANNED policy intent.  
 > **Brand:** Robber Baron  
-> **Companions:** [`what-robber-baron-should-not-become.md`](26-policies/what-robber-baron-should-not-become), [`../14-backtesting/execution-model.md`](../14-backtesting/execution-model.md), [`../17-strategy-marketplace/signal-consumption.md`](../17-strategy-marketplace/signal-consumption.md)
+> **Companions:** [`what-robber-baron-should-not-become.md`](what-robber-baron-should-not-become), [`../14-backtesting/execution-model.md`](14-backtesting/execution-model), [`../17-strategy-marketplace/signal-consumption.md`](17-strategy-marketplace/signal-consumption)
 
 ---
 
@@ -33,7 +33,7 @@ Execution models inside Robber Baron are for **research simulation and evaluatio
 
 ### Marketplace
 
-Selling signals ≠ executing trades. Consumers own venue choice. See [`../16-research/research-disclaimer.md`](../16-research/research-disclaimer.md).
+Selling signals ≠ executing trades. Consumers own venue choice. See [`../16-research/research-disclaimer.md`](16-research/research-disclaimer).
 
 ---
 
@@ -45,8 +45,8 @@ Robber Baron maps \(\mathcal{I}_t \mapsto s_t\) (and evaluates \(\pi\) under \(F
 
 ## Related pages
 
-- [`../00-overview/what-is-robber-baron.md`](../00-overview/what-is-robber-baron.md)  
-- [`../01-architecture/adr/ADR-003-general-exchange-downstream.md`](../01-architecture/adr/ADR-003-general-exchange-downstream.md)  
+- [`../00-overview/what-is-robber-baron.md`](00-overview/what-is-robber-baron)  
+- [`../01-architecture/adr/ADR-003-general-exchange-downstream.md`](01-architecture/adr/ADR-003-general-exchange-downstream)  
 
 ---
 

@@ -54,6 +54,6 @@ w^\star \in \arg\max_{w\in\mathcal{W}} \Phi\big(\mathcal{L}(\Pi(w))\big).
 
 ## Related
 
-- [position-model.md](13-portfolio/position-model)  
-- [portfolio-construction.md](13-portfolio/portfolio-construction)  
-- [../10-strategies/strategy-engine.md](../10-strategies/strategy-engine.md)  
+- [position-model.md](position-model)  
+- [portfolio-construction.md](portfolio-construction)  
+- [../10-strategies/strategy-engine.md](10-strategies/strategy-engine)  

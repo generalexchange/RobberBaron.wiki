@@ -55,4 +55,4 @@ With dividend yield, also define sensitivity to \(q\) (sometimes called **phi** 
 
 ## Related
 
-- [greeks.md](09-options/greeks) · [black-scholes.md](09-options/black-scholes)  
+- [greeks.md](greeks) · [black-scholes.md](black-scholes)  

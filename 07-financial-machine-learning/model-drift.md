@@ -2,7 +2,7 @@
 
 > **Status:** RESEARCH / PLANNED. Implementation status: **PLANNED**.
 >
-> Brand: **Robber Baron**. Companions: [`feature-drift.md`](07-financial-machine-learning/feature-drift), [`walk-forward-validation.md`](07-financial-machine-learning/walk-forward-validation), [`calibration.md`](07-financial-machine-learning/calibration), [`../05-time-series/stationarity.md`](../05-time-series/stationarity.md), [`regime-detection.md`](07-financial-machine-learning/regime-detection).
+> Brand: **Robber Baron**. Companions: [`feature-drift.md`](feature-drift), [`walk-forward-validation.md`](walk-forward-validation), [`calibration.md`](calibration), [`../05-time-series/stationarity.md`](05-time-series/stationarity), [`regime-detection.md`](regime-detection).
 
 ---
 
@@ -26,7 +26,7 @@
 - Scheduled walk-forward refits  
 - Regime-conditional models  
 - Kill switches when score vs naive collapses  
-- Investigate feature drift first ([`feature-drift.md`](07-financial-machine-learning/feature-drift))  
+- Investigate feature drift first ([`feature-drift.md`](feature-drift))  
 
 > **IMPORTANT**
 > Refitting constantly without nested protocol is another path to overfitting the recent past.
@@ -49,8 +49,8 @@ Risk \(R_t(f)=\mathbb{E}_{P_t}[\ell(f(X),Y)]\) under moving \(P_t\). A fixed \(f
 
 ## Related pages
 
-- [`overfitting.md`](07-financial-machine-learning/overfitting)  
-- [`../06-machine-learning/time-series-foundation-models.md`](../06-machine-learning/time-series-foundation-models.md)  
+- [`overfitting.md`](overfitting)  
+- [`../06-machine-learning/time-series-foundation-models.md`](06-machine-learning/time-series-foundation-models)  
 
 ---
 

@@ -54,7 +54,7 @@ flowchart LR
 - Crossed/locked markets  
 - Duplicate messages  
 
-Quality flags should survive into aggregates ([../02-floppydisk/data-quality.md](../02-floppydisk/data-quality.md)).
+Quality flags should survive into aggregates ([../02-floppydisk/data-quality.md](02-floppydisk/data-quality)).
 
 ---
 
@@ -71,6 +71,6 @@ Quality flags should survive into aggregates ([../02-floppydisk/data-quality.md]
 
 ## 5. Related
 
-- [bars.md](03-market-data/bars)  
-- [market-microstructure.md](03-market-data/market-microstructure)  
-- [order-flow.md](03-market-data/order-flow)  
+- [bars.md](bars)  
+- [market-microstructure.md](market-microstructure)  
+- [order-flow.md](order-flow)  

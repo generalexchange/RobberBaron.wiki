@@ -90,4 +90,4 @@ Prefer liquid strikes; short calls can be assigned anytime (American). Costs: st
 
 ## Related
 
-- [protective-put.md](10-strategies/protective-put) · [collars.md](10-strategies/collars) · [../09-options/early-exercise.md](../09-options/early-exercise.md)  
+- [protective-put.md](protective-put) · [collars.md](collars) · [../09-options/early-exercise.md](09-options/early-exercise)  

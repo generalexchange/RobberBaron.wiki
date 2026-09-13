@@ -1,8 +1,8 @@
 ﻿# Walk-Forward Validation
 
-> **Status:** RESEARCH / PLANNED. Implementation status: **PLANNED**. Architectural intent: [`../01-architecture/adr/ADR-010-walk-forward-validation.md`](../01-architecture/adr/ADR-010-walk-forward-validation.md).
+> **Status:** RESEARCH / PLANNED. Implementation status: **PLANNED**. Architectural intent: [`../01-architecture/adr/ADR-010-walk-forward-validation.md`](01-architecture/adr/ADR-010-walk-forward-validation).
 >
-> Brand: **Robber Baron**. Companions: [`purged-cv.md`](07-financial-machine-learning/purged-cv), [`embargo.md`](07-financial-machine-learning/embargo), [`model-drift.md`](07-financial-machine-learning/model-drift), [`../05-time-series/forecasting.md`](../05-time-series/forecasting.md), [`../00-overview/research-methodology.md`](../00-overview/research-methodology.md).
+> Brand: **Robber Baron**. Companions: [`purged-cv.md`](purged-cv), [`embargo.md`](embargo), [`model-drift.md`](model-drift), [`../05-time-series/forecasting.md`](05-time-series/forecasting), [`../00-overview/research-methodology.md`](00-overview/research-methodology).
 
 ---
 
@@ -64,9 +64,9 @@ Sequence of estimation times \(t_1<\cdots<t_M\). At \(t_m\), estimator \(\hat f_
 
 ## Related pages
 
-- [`overfitting.md`](07-financial-machine-learning/overfitting)  
-- [`calibration.md`](07-financial-machine-learning/calibration)  
-- [`../06-machine-learning/time-series-foundation-models.md`](../06-machine-learning/time-series-foundation-models.md)  
+- [`overfitting.md`](overfitting)  
+- [`calibration.md`](calibration)  
+- [`../06-machine-learning/time-series-foundation-models.md`](06-machine-learning/time-series-foundation-models)  
 
 ---
 

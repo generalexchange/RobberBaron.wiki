@@ -74,7 +74,7 @@ Stress map \(\mathcal{S}\) sends model parameters or states \((\theta,X)\mapsto(
 ## How Robber Baron Might Use This (PLANNED)
 
 - Gate strategy research reports on completing a minimum stress pack.  
-- Combine with [scenario-analysis.md](12-risk/scenario-analysis) and [liquidity-risk.md](12-risk/liquidity-risk).  
+- Combine with [scenario-analysis.md](scenario-analysis) and [liquidity-risk.md](liquidity-risk).  
 - Feed stressed generators into MC for hybrid probabilistic stress.  
 - Status remains RESEARCH / PLANNED—not a broker risk system claim.
 
@@ -84,8 +84,8 @@ Surviving model stress ≠ profitability.
 
 ## Related
 
-- [scenario-analysis.md](12-risk/scenario-analysis)  
-- [tail-risk.md](12-risk/tail-risk)  
-- [liquidity-risk.md](12-risk/liquidity-risk)  
-- [model-risk.md](12-risk/model-risk)  
-- [risk-overview.md](12-risk/risk-overview)  
+- [scenario-analysis.md](scenario-analysis)  
+- [tail-risk.md](tail-risk)  
+- [liquidity-risk.md](liquidity-risk)  
+- [model-risk.md](model-risk)  
+- [risk-overview.md](risk-overview)  

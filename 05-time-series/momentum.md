@@ -2,7 +2,7 @@
 
 > **Status:** RESEARCH / PLANNED momentum diagnostics and baselines. Implementation status: **PLANNED**.
 >
-> Brand: **Robber Baron**. Companions: [`mean-reversion.md`](05-time-series/mean-reversion), [`autocorrelation.md`](05-time-series/autocorrelation), [`forecasting.md`](05-time-series/forecasting), [`../07-financial-machine-learning/features.md`](../07-financial-machine-learning/features.md), [`../07-financial-machine-learning/multiple-testing.md`](../07-financial-machine-learning/multiple-testing.md).
+> Brand: **Robber Baron**. Companions: [`mean-reversion.md`](mean-reversion), [`autocorrelation.md`](autocorrelation), [`forecasting.md`](forecasting), [`../07-financial-machine-learning/features.md`](07-financial-machine-learning/features), [`../07-financial-machine-learning/multiple-testing.md`](07-financial-machine-learning/multiple-testing).
 
 ---
 
@@ -52,7 +52,7 @@ with forecast link \(\mathbb{E}[r_{t+1}\mid s_t]\) estimated carefully under dep
 
 Cross-sectional: ranks \(R_t^{(i)}\) of lookback returns; portfolio weights \(w_t^{(i)}=f(R_t^{(i)})\).
 
-Overlap induces strong serial correlation in strategy returns—use HAC / block methods for inference ([`../04-statistics/bootstrap.md`](../04-statistics/bootstrap.md)).
+Overlap induces strong serial correlation in strategy returns—use HAC / block methods for inference ([`../04-statistics/bootstrap.md`](04-statistics/bootstrap)).
 
 ---
 
@@ -85,9 +85,9 @@ Overlap induces strong serial correlation in strategy returns—use HAC / block 
 
 ## Related pages
 
-- [`mean-reversion.md`](05-time-series/mean-reversion)  
-- [`../07-financial-machine-learning/multiple-testing.md`](../07-financial-machine-learning/multiple-testing.md)  
-- [`../07-financial-machine-learning/overfitting.md`](../07-financial-machine-learning/overfitting.md)  
+- [`mean-reversion.md`](mean-reversion)  
+- [`../07-financial-machine-learning/multiple-testing.md`](07-financial-machine-learning/multiple-testing)  
+- [`../07-financial-machine-learning/overfitting.md`](07-financial-machine-learning/overfitting)  
 
 ---
 

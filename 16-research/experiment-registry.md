@@ -2,7 +2,7 @@
 
 > **Status:** RESEARCH / PLANNED. Implementation status: **PLANNED**.  
 > **Brand:** Robber Baron  
-> **Companions:** [`experiment-tracking.md`](16-research/experiment-tracking), [`research-lineage.md`](16-research/research-lineage), [`../15-model-validation/research-output.md`](../15-model-validation/research-output.md)
+> **Companions:** [`experiment-tracking.md`](experiment-tracking), [`research-lineage.md`](research-lineage), [`../15-model-validation/research-output.md`](15-model-validation/research-output)
 
 ---
 
@@ -40,8 +40,8 @@ Registry approximates the set \(\{(e_i, E_i, T_i)\}\) with integrity constraints
 
 ## Related pages
 
-- [`../17-strategy-marketplace/model-registry.md`](../17-strategy-marketplace/model-registry.md)  
-- [`../15-model-validation/verification.md`](../15-model-validation/verification.md)  
+- [`../17-strategy-marketplace/model-registry.md`](17-strategy-marketplace/model-registry)  
+- [`../15-model-validation/verification.md`](15-model-validation/verification)  
 
 ---
 

@@ -85,7 +85,7 @@ This is **not** a Black–Scholes price unless \(\hat{\mathbb{P}}\) is replaced 
 
 ## Related
 
-- [calls-and-puts.md](09-options/calls-and-puts)  
-- [barrier-options.md](09-options/barrier-options)  
-- [exotic-options.md](09-options/exotic-options)  
-- [../11-monte-carlo/ml-monte-carlo.md](../11-monte-carlo/ml-monte-carlo.md)  
+- [calls-and-puts.md](calls-and-puts)  
+- [barrier-options.md](barrier-options)  
+- [exotic-options.md](exotic-options)  
+- [../11-monte-carlo/ml-monte-carlo.md](11-monte-carlo/ml-monte-carlo)  

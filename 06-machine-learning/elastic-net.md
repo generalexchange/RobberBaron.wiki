@@ -2,7 +2,7 @@
 
 > **Status:** RESEARCH / PLANNED. Implementation status: **PLANNED**.
 >
-> Brand: **Robber Baron**. Companions: [`lasso.md`](06-machine-learning/lasso), [`ridge.md`](06-machine-learning/ridge), [`feature-selection.md`](06-machine-learning/feature-selection), [`../07-financial-machine-learning/regularization.md`](../07-financial-machine-learning/regularization.md).
+> Brand: **Robber Baron**. Companions: [`lasso.md`](lasso), [`ridge.md`](ridge), [`feature-selection.md`](feature-selection), [`../07-financial-machine-learning/regularization.md`](07-financial-machine-learning/regularization).
 
 ---
 
@@ -81,9 +81,9 @@ Similar to lasso; slightly heavier with \(\alpha\) search.
 
 ## Related pages
 
-- [`lasso.md`](06-machine-learning/lasso)  
-- [`ridge.md`](06-machine-learning/ridge)  
-- [`model-selection.md`](06-machine-learning/model-selection)  
+- [`lasso.md`](lasso)  
+- [`ridge.md`](ridge)  
+- [`model-selection.md`](model-selection)  
 
 ---
 

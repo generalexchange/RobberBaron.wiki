@@ -8,7 +8,7 @@
 
 ## Purpose
 
-If [data-flow.md](01-architecture/data-flow) is *where facts travel*, this document is *how computation proceeds* from features to a research result: the ordered transforms, their inputs/outputs, and the discipline that keeps fancy math from becoming self-deception.
+If [data-flow.md](data-flow) is *where facts travel*, this document is *how computation proceeds* from features to a research result: the ordered transforms, their inputs/outputs, and the discipline that keeps fancy math from becoming self-deception.
 
 ### Three levels
 
@@ -220,7 +220,7 @@ flowchart TB
 - **Rust (PLANNED):** performance-sensitive simulation when measured need exists.  
 - Parity tests bind them.
 
-See [python-rust-coreml.md](01-architecture/python-rust-coreml).
+See [python-rust-coreml.md](python-rust-coreml).
 
 ---
 
@@ -271,12 +271,12 @@ run_id ← hash(
 
 ## 7. Related documents
 
-- [architecture.md](01-architecture/architecture) — equation and layers  
-- [data-flow.md](01-architecture/data-flow) — movement and clocks  
-- [research-vs-production.md](01-architecture/research-vs-production)  
-- [adr/ADR-007-monte-carlo-uncertainty-engine.md](01-architecture/adr/ADR-007-monte-carlo-uncertainty-engine)  
-- [adr/ADR-008-ml-as-forecast-not-trade-oracle.md](01-architecture/adr/ADR-008-ml-as-forecast-not-trade-oracle)  
-- [adr/ADR-010-walk-forward-validation.md](01-architecture/adr/ADR-010-walk-forward-validation)  
+- [architecture.md](architecture) — equation and layers  
+- [data-flow.md](data-flow) — movement and clocks  
+- [research-vs-production.md](research-vs-production)  
+- [adr/ADR-007-monte-carlo-uncertainty-engine.md](adr/ADR-007-monte-carlo-uncertainty-engine)  
+- [adr/ADR-008-ml-as-forecast-not-trade-oracle.md](adr/ADR-008-ml-as-forecast-not-trade-oracle)  
+- [adr/ADR-010-walk-forward-validation.md](adr/ADR-010-walk-forward-validation)  
 
 ---
 

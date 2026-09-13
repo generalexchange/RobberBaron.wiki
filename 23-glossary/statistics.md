@@ -1,4 +1,4 @@
-# Glossary: Statistics
+﻿# Glossary: Statistics
 
 > **As of:** documentation pass 2026-09
 

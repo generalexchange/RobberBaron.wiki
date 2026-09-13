@@ -8,7 +8,7 @@
 
 ## Purpose
 
-This document explains **how data moves** through Robber Baron: from Floppydisk origins, through canonicalization and features, into models and research artifacts, and finally toward General.exchange. Computation semantics (how numbers are calculated) live in [computation-flow.md](01-architecture/computation-flow); this page is about **movement, clocks, and contracts**.
+This document explains **how data moves** through Robber Baron: from Floppydisk origins, through canonicalization and features, into models and research artifacts, and finally toward General.exchange. Computation semantics (how numbers are calculated) live in [computation-flow.md](computation-flow); this page is about **movement, clocks, and contracts**.
 
 ### Three levels
 
@@ -181,7 +181,7 @@ These stages still move **data objects**:
 | Strategy score | Scorer | Research result |
 | Research result | Publisher | General.exchange |
 
-Details of transforms: [computation-flow.md](01-architecture/computation-flow).
+Details of transforms: [computation-flow.md](computation-flow).
 
 ---
 
@@ -251,10 +251,10 @@ flowchart LR
 
 ## 9. Related documents
 
-- [architecture.md](01-architecture/architecture)  
-- [computation-flow.md](01-architecture/computation-flow)  
-- [../02-floppydisk/point-in-time-data.md](../02-floppydisk/point-in-time-data.md)  
-- [../02-floppydisk/data-provenance.md](../02-floppydisk/data-provenance.md)  
+- [architecture.md](architecture)  
+- [computation-flow.md](computation-flow)  
+- [../02-floppydisk/point-in-time-data.md](02-floppydisk/point-in-time-data)  
+- [../02-floppydisk/data-provenance.md](02-floppydisk/data-provenance)  
 
 ---
 

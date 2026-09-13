@@ -2,7 +2,7 @@
 
 > **Status:** RESEARCH / PLANNED. Implementation status: **PLANNED**.  
 > **Brand:** Robber Baron  
-> **Companions:** [`robustness.md`](15-model-validation/robustness), [`../12-risk/sensitivity-analysis.md`](../12-risk/sensitivity-analysis.md), [`../14-backtesting/execution-assumptions.md`](../14-backtesting/execution-assumptions.md)
+> **Companions:** [`robustness.md`](robustness), [`../12-risk/sensitivity-analysis.md`](12-risk/sensitivity-analysis), [`../14-backtesting/execution-assumptions.md`](14-backtesting/execution-assumptions)
 
 ---
 
@@ -52,8 +52,8 @@ For output \(Y = f(\mathbf{x})\), local sensitivity \(\partial f / \partial x_i\
 
 ## Related pages
 
-- [`stress-testing.md`](15-model-validation/stress-testing)  
-- [`uncertainty.md`](15-model-validation/uncertainty)  
+- [`stress-testing.md`](stress-testing)  
+- [`uncertainty.md`](uncertainty)  
 
 ---
 

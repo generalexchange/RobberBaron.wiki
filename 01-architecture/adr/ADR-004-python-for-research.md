@@ -28,9 +28,9 @@ Quantitative research requires rapid experimentation across features, models, di
 ### Mitigations
 
 - Promote recipes via metadata + parity, not notebook folklore  
-- Use Rust where profiling demands ([ADR-005](01-architecture/adr/ADR-005-rust-for-performance-sim))  
+- Use Rust where profiling demands ([ADR-005](ADR-005-rust-for-performance-sim))  
 
 ## Related
 
-- [../research-vs-production.md](../research-vs-production.md)  
-- [../python-rust-coreml.md](../python-rust-coreml.md)  
+- [../research-vs-production.md](research-vs-production)  
+- [../python-rust-coreml.md](python-rust-coreml)  

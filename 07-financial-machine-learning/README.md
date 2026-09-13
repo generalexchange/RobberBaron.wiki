@@ -4,7 +4,7 @@
 >
 > Brand: **Robber Baron**. This domain is where generic ML becomes **market-honest** ML: labels, leakage, purging, embargo, walk-forward, drift, multiplicity, and the humility to separate prediction from causality.
 >
-> Companions: [`../06-machine-learning/README.md`](../06-machine-learning/README.md), [`../05-time-series/forecasting.md`](../05-time-series/forecasting.md), [`../00-overview/research-methodology.md`](../00-overview/research-methodology.md), [`../01-architecture/adr/ADR-010-walk-forward-validation.md`](../01-architecture/adr/ADR-010-walk-forward-validation.md).
+> Companions: [`../06-machine-learning/README.md`](06-machine-learning/README), [`../05-time-series/forecasting.md`](05-time-series/forecasting), [`../00-overview/research-methodology.md`](00-overview/research-methodology), [`../01-architecture/adr/ADR-010-walk-forward-validation.md`](01-architecture/adr/ADR-010-walk-forward-validation).
 
 ---
 
@@ -21,24 +21,24 @@ Standard sklearn instincts (shuffle, accuracy, unlimited feature shopping) destr
 
 | Page | Focus |
 |------|-------|
-| [financial-ml-overview.md](07-financial-machine-learning/financial-ml-overview) | Map of the discipline |
-| [labels.md](07-financial-machine-learning/labels) | Triple-barrier, meta-labeling (conceptual) |
-| [features.md](07-financial-machine-learning/features) | PIT feature craft |
-| [leakage.md](07-financial-machine-learning/leakage) | Information contamination |
-| [purged-cv.md](07-financial-machine-learning/purged-cv) | CV with overlapping labels |
-| [embargo.md](07-financial-machine-learning/embargo) | Gaps after purge |
-| [walk-forward-validation.md](07-financial-machine-learning/walk-forward-validation) | Time-respecting evaluation |
-| [regime-detection.md](07-financial-machine-learning/regime-detection) | Soft regimes for evaluation/features |
-| [probability-forecasting.md](07-financial-machine-learning/probability-forecasting) | Probabilistic targets |
-| [calibration.md](07-financial-machine-learning/calibration) | Reliability of probabilities |
-| [model-drift.md](07-financial-machine-learning/model-drift) | Model performance drift |
-| [feature-drift.md](07-financial-machine-learning/feature-drift) | Input distribution drift |
-| [overfitting.md](07-financial-machine-learning/overfitting) | Backtest overfitting |
-| [multiple-testing.md](07-financial-machine-learning/multiple-testing) | Selection bias / deflated claims |
-| [causality-vs-prediction.md](07-financial-machine-learning/causality-vs-prediction) | Different questions |
-| [regularization.md](07-financial-machine-learning/regularization) | Capacity control in finance |
-| [feature-importance.md](07-financial-machine-learning/feature-importance) | Attribution hazards |
-| [reinforcement-learning.md](07-financial-machine-learning/reinforcement-learning) | Honest RL difficulties |
+| [financial-ml-overview.md](financial-ml-overview) | Map of the discipline |
+| [labels.md](labels) | Triple-barrier, meta-labeling (conceptual) |
+| [features.md](features) | PIT feature craft |
+| [leakage.md](leakage) | Information contamination |
+| [purged-cv.md](purged-cv) | CV with overlapping labels |
+| [embargo.md](embargo) | Gaps after purge |
+| [walk-forward-validation.md](walk-forward-validation) | Time-respecting evaluation |
+| [regime-detection.md](regime-detection) | Soft regimes for evaluation/features |
+| [probability-forecasting.md](probability-forecasting) | Probabilistic targets |
+| [calibration.md](calibration) | Reliability of probabilities |
+| [model-drift.md](model-drift) | Model performance drift |
+| [feature-drift.md](feature-drift) | Input distribution drift |
+| [overfitting.md](overfitting) | Backtest overfitting |
+| [multiple-testing.md](multiple-testing) | Selection bias / deflated claims |
+| [causality-vs-prediction.md](causality-vs-prediction) | Different questions |
+| [regularization.md](regularization) | Capacity control in finance |
+| [feature-importance.md](feature-importance) | Attribution hazards |
+| [reinforcement-learning.md](reinforcement-learning) | Honest RL difficulties |
 
 ---
 

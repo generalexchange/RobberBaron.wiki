@@ -2,7 +2,7 @@
 
 > **Status:** RESEARCH / PLANNED. Implementation status: **PLANNED**.
 >
-> Brand: **Robber Baron**. Companions: [`random-forests.md`](06-machine-learning/random-forests), [`gradient-boosting.md`](06-machine-learning/gradient-boosting), [`model-selection.md`](06-machine-learning/model-selection), [`../07-financial-machine-learning/overfitting.md`](../07-financial-machine-learning/overfitting.md).
+> Brand: **Robber Baron**. Companions: [`random-forests.md`](random-forests), [`gradient-boosting.md`](gradient-boosting), [`model-selection.md`](model-selection), [`../07-financial-machine-learning/overfitting.md`](07-financial-machine-learning/overfitting).
 
 ---
 
@@ -56,9 +56,9 @@ Bagging reduces variance of unstable learners (Breiman). Boosting can be seen as
 
 ## Related pages
 
-- [`random-forests.md`](06-machine-learning/random-forests)  
-- [`gradient-boosting.md`](06-machine-learning/gradient-boosting)  
-- [`machine-learning-overview.md`](06-machine-learning/machine-learning-overview)  
+- [`random-forests.md`](random-forests)  
+- [`gradient-boosting.md`](gradient-boosting)  
+- [`machine-learning-overview.md`](machine-learning-overview)  
 
 ---
 

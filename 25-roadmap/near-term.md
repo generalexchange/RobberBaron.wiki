@@ -2,7 +2,7 @@
 
 > **Status:** PLANNED intent. Not a schedule commitment.  
 > **Brand:** Robber Baron  
-> **Depends on:** [`current-state.md`](25-roadmap/current-state), [`../00-overview/current-state.md`](../00-overview/current-state.md)
+> **Depends on:** [`current-state.md`](current-state), [`../00-overview/current-state.md`](00-overview/current-state)
 
 ---
 
@@ -15,7 +15,7 @@ Near-term means **foundation**: repository engineering skeleton, data contracts 
 ## Practical View — Priority themes
 
 1. **Monorepo / package skeleton** — Python research package layout; optional Rust crate placeholders; lockfiles.  
-2. **Config & schema** — Experiment/protocol schemas matching cards in [`../15-model-validation/`](../15-model-validation/).  
+2. **Config & schema** — Experiment/protocol schemas matching cards in [`../15-model-validation/`](15-model-validation/).  
 3. **PIT data access stubs** — Interfaces only; no pretend datasets.  
 4. **Leakage lint prototypes** — Static checks for same-bar patterns.  
 5. **Deterministic runner smoke** — Seeded hello-pipeline without claiming alpha.  
@@ -42,9 +42,9 @@ Near-term delivers identity of \(R(c,d,s)\) as a callable stub with provenance�
 
 ## Related pages
 
-- [`../16-research/research-workflow.md`](../16-research/research-workflow.md)  
-- [`../01-architecture/`](../01-architecture/)  
-- [`medium-term.md`](25-roadmap/medium-term)  
+- [`../16-research/research-workflow.md`](16-research/research-workflow)  
+- [`../01-architecture/`](01-architecture/)  
+- [`medium-term.md`](medium-term)  
 
 ---
 

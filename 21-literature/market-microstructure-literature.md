@@ -1,4 +1,4 @@
-# Market Microstructure Literature
+﻿# Market Microstructure Literature
 
 > **Status:** RESEARCH survey  
 > **As of:** documentation pass 2026-09
@@ -40,5 +40,5 @@ Tick data licensing is often restrictive. Do not assume redistributable samples 
 
 ## Cross-links
 
-- [`../03-market-data/market-microstructure.md`](../03-market-data/market-microstructure.md)  
-- [`../20-case-studies/the-perfect-backtest.md`](../20-case-studies/the-perfect-backtest.md)  
+- [`../03-market-data/market-microstructure.md`](03-market-data/market-microstructure)  
+- [`../20-case-studies/the-perfect-backtest.md`](20-case-studies/the-perfect-backtest)  

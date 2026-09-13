@@ -32,56 +32,56 @@ Options knowledge feeds payoff construction and mark-to-model analytics. It does
 
 | Document | Role |
 |----------|------|
-| [options-overview.md](09-options/options-overview) | What options are; how Robber Baron plans to use them |
-| [calls-and-puts.md](09-options/calls-and-puts) | Call/put rights and obligations |
-| [payoff-functions.md](09-options/payoff-functions) | Terminal and path-dependent payoffs |
-| [moneyness.md](09-options/moneyness) | ITM / ATM / OTM; log-moneyness |
-| [expiration.md](09-options/expiration) | Time to expiry, calendars, settlement |
+| [options-overview.md](options-overview) | What options are; how Robber Baron plans to use them |
+| [calls-and-puts.md](calls-and-puts) | Call/put rights and obligations |
+| [payoff-functions.md](payoff-functions) | Terminal and path-dependent payoffs |
+| [moneyness.md](moneyness) | ITM / ATM / OTM; log-moneyness |
+| [expiration.md](expiration) | Time to expiry, calendars, settlement |
 
 ### Volatility
 
 | Document | Role |
 |----------|------|
-| [implied-volatility.md](09-options/implied-volatility) | IV as inverted price |
-| [volatility-surface.md](09-options/volatility-surface) | Strike × expiry surface |
-| [volatility-smile.md](09-options/volatility-smile) | Smile phenomenology |
-| [volatility-skew.md](09-options/volatility-skew) | Skew as asymmetry |
-| [volatility.md](09-options/volatility) | Hist / realized / IV / forward / Heston / SABR / GARCH / EWMA / local / stochastic |
+| [implied-volatility.md](implied-volatility) | IV as inverted price |
+| [volatility-surface.md](volatility-surface) | Strike × expiry surface |
+| [volatility-smile.md](volatility-smile) | Smile phenomenology |
+| [volatility-skew.md](volatility-skew) | Skew as asymmetry |
+| [volatility.md](volatility) | Hist / realized / IV / forward / Heston / SABR / GARCH / EWMA / local / stochastic |
 
 ### Greeks
 
 | Document | Role |
 |----------|------|
-| [greeks.md](09-options/greeks) | Greek taxonomy and caveats |
-| [delta.md](09-options/delta) | \(\partial V/\partial S\) |
-| [gamma.md](09-options/gamma) | \(\partial^2 V/\partial S^2\) |
-| [theta.md](09-options/theta) | Time decay |
-| [vega.md](09-options/vega) | Vol sensitivity |
-| [rho.md](09-options/rho) | Rate sensitivity |
-| [higher-order-greeks.md](09-options/higher-order-greeks) | Vanna, volga, charm, color, speed, zomma |
+| [greeks.md](greeks) | Greek taxonomy and caveats |
+| [delta.md](delta) | \(\partial V/\partial S\) |
+| [gamma.md](gamma) | \(\partial^2 V/\partial S^2\) |
+| [theta.md](theta) | Time decay |
+| [vega.md](vega) | Vol sensitivity |
+| [rho.md](rho) | Rate sensitivity |
+| [higher-order-greeks.md](higher-order-greeks) | Vanna, volga, charm, color, speed, zomma |
 
 ### Models & styles
 
 | Document | Role |
 |----------|------|
-| [black-scholes.md](09-options/black-scholes) | BS assumptions, formula, limitations |
-| [binomial-trees.md](09-options/binomial-trees) | CRR / trees, early exercise |
-| [monte-carlo-options.md](09-options/monte-carlo-options) | MC for path-dependent claims |
-| [american-options.md](09-options/american-options) | Early exercise rights |
-| [european-options.md](09-options/european-options) | Exercise only at expiry |
-| [barrier-options.md](09-options/barrier-options) | Knock-in / knock-out |
-| [exotic-options.md](09-options/exotic-options) | Broader exotic zoo |
-| [early-exercise.md](09-options/early-exercise) | When early exercise can be rational |
+| [black-scholes.md](black-scholes) | BS assumptions, formula, limitations |
+| [binomial-trees.md](binomial-trees) | CRR / trees, early exercise |
+| [monte-carlo-options.md](monte-carlo-options) | MC for path-dependent claims |
+| [american-options.md](american-options) | Early exercise rights |
+| [european-options.md](european-options) | Exercise only at expiry |
+| [barrier-options.md](barrier-options) | Knock-in / knock-out |
+| [exotic-options.md](exotic-options) | Broader exotic zoo |
+| [early-exercise.md](early-exercise) | When early exercise can be rational |
 
 ### Probability, risk objects, calibration
 
 | Document | Role |
 |----------|------|
-| [risk-neutral-vs-real-world.md](09-options/risk-neutral-vs-real-world) | \(\mathbb{Q}\) vs \(\mathbb{P}\) |
-| [calibration.md](09-options/calibration) | Fitting models to markets |
-| [jump-risk.md](09-options/jump-risk) | Discontinuous moves |
-| [fat-tails.md](09-options/fat-tails) | Excess kurtosis |
-| [extreme-value-theory.md](09-options/extreme-value-theory) | Tail asymptotics |
+| [risk-neutral-vs-real-world.md](risk-neutral-vs-real-world) | \(\mathbb{Q}\) vs \(\mathbb{P}\) |
+| [calibration.md](calibration) | Fitting models to markets |
+| [jump-risk.md](jump-risk) | Discontinuous moves |
+| [fat-tails.md](fat-tails) | Excess kurtosis |
+| [extreme-value-theory.md](extreme-value-theory) | Tail asymptotics |
 
 ---
 
@@ -109,11 +109,11 @@ Options knowledge feeds payoff construction and mark-to-model analytics. It does
 
 ## Related Sections
 
-- [../10-strategies/](../10-strategies/) — strategy templates for **evaluation research**
-- [../11-monte-carlo/](../11-monte-carlo/) — path ensembles and uncertainty propagation
-- [../12-risk/](../12-risk/) — VaR, ES, stress, model risk
-- [../03-market-data/options.md](../03-market-data/options.md) — data-domain view via Floppydisk
-- [../01-architecture/adr/ADR-007-monte-carlo-uncertainty-engine.md](../01-architecture/adr/ADR-007-monte-carlo-uncertainty-engine.md)
+- [../10-strategies/](10-strategies/) — strategy templates for **evaluation research**
+- [../11-monte-carlo/](11-monte-carlo/) — path ensembles and uncertainty propagation
+- [../12-risk/](12-risk/) — VaR, ES, stress, model risk
+- [../03-market-data/options.md](03-market-data/options) — data-domain view via Floppydisk
+- [../01-architecture/adr/ADR-007-monte-carlo-uncertainty-engine.md](01-architecture/adr/ADR-007-monte-carlo-uncertainty-engine)
 
 ---
 

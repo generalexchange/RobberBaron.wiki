@@ -87,7 +87,7 @@ Bayesian / multi-model approaches put priors on \(\theta\) or model index \(m\);
 
 - Model cards mandatory on ResearchResults.  
 - Challenger generators and baselines in evaluation harness.  
-- Tie to [sensitivity-analysis.md](12-risk/sensitivity-analysis) and [../11-monte-carlo/latin-hypercube.md](../11-monte-carlo/latin-hypercube.md).  
+- Tie to [sensitivity-analysis.md](sensitivity-analysis) and [../11-monte-carlo/latin-hypercube.md](11-monte-carlo/latin-hypercube).  
 - Treat verification badges as process quality—not profitability.
 
 Model humility ≠ profitability.
@@ -96,8 +96,8 @@ Model humility ≠ profitability.
 
 ## Related
 
-- [sensitivity-analysis.md](12-risk/sensitivity-analysis)  
-- [stress-testing.md](12-risk/stress-testing)  
-- [../11-monte-carlo/monte-carlo-overview.md](../11-monte-carlo/monte-carlo-overview.md)  
-- [../01-architecture/adr/ADR-008-ml-as-forecast-not-trade-oracle.md](../01-architecture/adr/ADR-008-ml-as-forecast-not-trade-oracle.md)  
-- [risk-overview.md](12-risk/risk-overview)  
+- [sensitivity-analysis.md](sensitivity-analysis)  
+- [stress-testing.md](stress-testing)  
+- [../11-monte-carlo/monte-carlo-overview.md](11-monte-carlo/monte-carlo-overview)  
+- [../01-architecture/adr/ADR-008-ml-as-forecast-not-trade-oracle.md](01-architecture/adr/ADR-008-ml-as-forecast-not-trade-oracle)  
+- [risk-overview.md](risk-overview)  

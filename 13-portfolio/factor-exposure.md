@@ -13,7 +13,7 @@
 
 ## Practical View
 
-1. Estimate loadings (see [../12-risk/beta.md](../12-risk/beta.md)).  
+1. Estimate loadings (see [../12-risk/beta.md](12-risk/beta)).  
 2. Set caps / targets per factor.  
 3. Stress factor realizations in MC.  
 4. Recompute exposures after options moves (nonlinear).  
@@ -41,6 +41,6 @@ r_p \approx \alpha + \beta^\top f + \varepsilon,\qquad
 
 ## Related
 
-- [factor-models.md](13-portfolio/factor-models)  
-- [../12-risk/factor-risk.md](../12-risk/factor-risk.md)  
-- [hedging.md](13-portfolio/hedging)  
+- [factor-models.md](factor-models)  
+- [../12-risk/factor-risk.md](12-risk/factor-risk)  
+- [hedging.md](hedging)  

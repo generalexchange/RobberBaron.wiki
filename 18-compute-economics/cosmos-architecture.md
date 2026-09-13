@@ -2,7 +2,7 @@
 
 > **Status:** RESEARCH / PLANNED. **NOT IMPLEMENTED.**  
 > **Brand:** Robber Baron  
-> **Companions:** [`usdc-settlement.md`](18-compute-economics/usdc-settlement), [`../01-architecture/architecture.md`](../01-architecture/architecture.md)
+> **Companions:** [`usdc-settlement.md`](usdc-settlement), [`../01-architecture/architecture.md`](01-architecture/architecture)
 
 ---
 
@@ -55,9 +55,9 @@ Message-passing settlement can be modeled as ordered logs of transfers; quant st
 
 ## Related pages
 
-- [`usage-credits.md`](18-compute-economics/usage-credits)  
-- [`../25-roadmap/long-term.md`](../25-roadmap/long-term.md)  
-- [`../17-strategy-marketplace/auditability.md`](../17-strategy-marketplace/auditability.md)  
+- [`usage-credits.md`](usage-credits)  
+- [`../25-roadmap/long-term.md`](25-roadmap/long-term)  
+- [`../17-strategy-marketplace/auditability.md`](17-strategy-marketplace/auditability)  
 
 ---
 

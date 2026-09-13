@@ -87,7 +87,7 @@ ES is coherent under common conditions; elicitable only in limited senses (pair 
 
 - Default tail objective component in strategy scoring \(\Phi\).  
 - Monte Carlo ES under \(\hat{F}\) as primary research output with CI/bootstrap when feasible.  
-- Cross-link [cvar.md](12-risk/cvar) as synonymous in product language only after definitions align.  
+- Cross-link [cvar.md](cvar) as synonymous in product language only after definitions align.  
 - Never market ES as guaranteed loss bounds.
 
 Model ES ≠ profitability.
@@ -96,9 +96,9 @@ Model ES ≠ profitability.
 
 ## Related
 
-- [cvar.md](12-risk/cvar)  
-- [var.md](12-risk/var)  
-- [tail-risk.md](12-risk/tail-risk)  
-- [drawdown.md](12-risk/drawdown)  
-- [../11-monte-carlo/monte-carlo-overview.md](../11-monte-carlo/monte-carlo-overview.md)  
-- [risk-overview.md](12-risk/risk-overview)  
+- [cvar.md](cvar)  
+- [var.md](var)  
+- [tail-risk.md](tail-risk)  
+- [drawdown.md](drawdown)  
+- [../11-monte-carlo/monte-carlo-overview.md](11-monte-carlo/monte-carlo-overview)  
+- [risk-overview.md](risk-overview)  

@@ -1,8 +1,8 @@
 ﻿# Resampling
 
-> **Status:** RESEARCH / PLANNED resampling utilities for inference under awkward sampling distributions. Companion specialty: [`bootstrap.md`](04-statistics/bootstrap).
+> **Status:** RESEARCH / PLANNED resampling utilities for inference under awkward sampling distributions. Companion specialty: [`bootstrap.md`](bootstrap).
 >
-> Brand: **Robber Baron**. Companions: [`hypothesis-testing.md`](04-statistics/hypothesis-testing), [`confidence-intervals.md`](04-statistics/confidence-intervals), [`../07-financial-machine-learning/purged-cv.md`](../07-financial-machine-learning/purged-cv.md).
+> Brand: **Robber Baron**. Companions: [`hypothesis-testing.md`](hypothesis-testing), [`confidence-intervals.md`](confidence-intervals), [`../07-financial-machine-learning/purged-cv.md`](07-financial-machine-learning/purged-cv).
 
 ---
 
@@ -13,7 +13,7 @@ When analytic standard errors are a fairy tale, **resample the data** under a nu
 Families:
 
 - **Permutation / randomization tests** — shuffle labels (or signs) under exchangeability nulls  
-- **Bootstrap** — resample to approximate sampling distributions ([`bootstrap.md`](04-statistics/bootstrap))  
+- **Bootstrap** — resample to approximate sampling distributions ([`bootstrap.md`](bootstrap))  
 - **Subsampling / jackknife** — leave-out style uncertainty  
 - **Monte Carlo under a fitted model** — parametric resampling  
 
@@ -59,7 +59,7 @@ Politis–Romano style methods use blocks of length \(b\) with theory for depend
 
 ### Relationship to CV
 
-Cross-validation resamples **training sets** for prediction error estimation; it is not automatically a valid test of economic edge. Finance needs purged CV ([`../07-financial-machine-learning/purged-cv.md`](../07-financial-machine-learning/purged-cv.md)).
+Cross-validation resamples **training sets** for prediction error estimation; it is not automatically a valid test of economic edge. Finance needs purged CV ([`../07-financial-machine-learning/purged-cv.md`](07-financial-machine-learning/purged-cv)).
 
 ---
 
@@ -102,9 +102,9 @@ Typically \(B\times\) cost of one statistic evaluation. Parallelizable.
 
 ## Related pages
 
-- [`bootstrap.md`](04-statistics/bootstrap)  
-- [`hypothesis-testing.md`](04-statistics/hypothesis-testing)  
-- [`../07-financial-machine-learning/multiple-testing.md`](../07-financial-machine-learning/multiple-testing.md)  
+- [`bootstrap.md`](bootstrap)  
+- [`hypothesis-testing.md`](hypothesis-testing)  
+- [`../07-financial-machine-learning/multiple-testing.md`](07-financial-machine-learning/multiple-testing)  
 
 ---
 

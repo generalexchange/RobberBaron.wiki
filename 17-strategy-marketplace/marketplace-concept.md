@@ -2,7 +2,7 @@
 
 > **Status:** RESEARCH / PLANNED. Implementation status: **PLANNED**.  
 > **Brand:** Robber Baron  
-> **Companions:** [`marketplace-economics.md`](17-strategy-marketplace/marketplace-economics), [`verification.md`](17-strategy-marketplace/verification), [`../16-research/research-disclaimer.md`](../16-research/research-disclaimer.md)
+> **Companions:** [`marketplace-economics.md`](marketplace-economics), [`verification.md`](verification), [`../16-research/research-disclaimer.md`](16-research/research-disclaimer)
 
 ---
 
@@ -62,8 +62,8 @@ A listing is a tuple \((A, T, H, L, \pi_{\mathrm{price}})\) artifact, tier, heal
 
 ## Related pages
 
-- [`creator-economy.md`](17-strategy-marketplace/creator-economy)  
-- [`../26-policies/brokerage-boundary.md`](../26-policies/brokerage-boundary.md)  
+- [`creator-economy.md`](creator-economy)  
+- [`../26-policies/brokerage-boundary.md`](26-policies/brokerage-boundary)  
 
 ---
 

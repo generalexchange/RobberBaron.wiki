@@ -2,7 +2,7 @@
 
 > **Status:** RESEARCH / PLANNED cointegration testing and residual modeling. Implementation status: **PLANNED**.
 >
-> Brand: **Robber Baron**. Companions: [`stationarity.md`](05-time-series/stationarity), [`mean-reversion.md`](05-time-series/mean-reversion), [`arima.md`](05-time-series/arima), [`../04-statistics/regression.md`](../04-statistics/regression.md), [`kalman-filter.md`](05-time-series/kalman-filter).
+> Brand: **Robber Baron**. Companions: [`stationarity.md`](stationarity), [`mean-reversion.md`](mean-reversion), [`arima.md`](arima), [`../04-statistics/regression.md`](04-statistics/regression), [`kalman-filter.md`](kalman-filter).
 
 ---
 
@@ -34,7 +34,7 @@ Two drunks connected by a rubber band: each path is wild; the distance is discip
 
 ### Hedge ratio instability
 
-OLS hedge ratios drift. Rolling or Kalman TVP ratios ([`kalman-filter.md`](05-time-series/kalman-filter)) are common RESEARCH options—each needs OOS discipline.
+OLS hedge ratios drift. Rolling or Kalman TVP ratios ([`kalman-filter.md`](kalman-filter)) are common RESEARCH options—each needs OOS discipline.
 
 ---
 
@@ -83,8 +83,8 @@ with \(\Pi=\alpha\beta^\top\) reduced rank under cointegration.
 
 ## Related pages
 
-- [`mean-reversion.md`](05-time-series/mean-reversion)  
-- [`../07-financial-machine-learning/multiple-testing.md`](../07-financial-machine-learning/multiple-testing.md)  
+- [`mean-reversion.md`](mean-reversion)  
+- [`../07-financial-machine-learning/multiple-testing.md`](07-financial-machine-learning/multiple-testing)  
 
 ---
 

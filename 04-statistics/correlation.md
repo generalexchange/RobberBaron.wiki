@@ -2,7 +2,7 @@
 
 > **Status:** RESEARCH / PLANNED dependence summaries in research QC and risk views. Not a live correlation service in this repo.
 >
-> Brand: **Robber Baron**. Companions: [`covariance.md`](04-statistics/covariance), [`descriptive-statistics.md`](04-statistics/descriptive-statistics), [`regression.md`](04-statistics/regression), [`../05-time-series/cointegration.md`](../05-time-series/cointegration.md).
+> Brand: **Robber Baron**. Companions: [`covariance.md`](covariance), [`descriptive-statistics.md`](descriptive-statistics), [`regression.md`](regression), [`../05-time-series/cointegration.md`](05-time-series/cointegration).
 
 ---
 
@@ -34,7 +34,7 @@ Pearson correlation is famous because it is simple—and infamous in finance bec
 - Plot scatter before quoting \(\hat\rho\)  
 - Report rolling windows with window length justified  
 - For returns, state whether you used raw, rank, or vol-standardized series  
-- For portfolios, prefer full covariance thinking ([`covariance.md`](04-statistics/covariance))  
+- For portfolios, prefer full covariance thinking ([`covariance.md`](covariance))  
 
 ### Spurious correlation
 
@@ -100,9 +100,9 @@ Correlation matrix \(R = D^{-1/2}\Sigma D^{-1/2}\) with \(D=\mathrm{diag}(\Sigma
 
 ## Related pages
 
-- [`covariance.md`](04-statistics/covariance)  
-- [`../05-time-series/cointegration.md`](../05-time-series/cointegration.md)  
-- [`../07-financial-machine-learning/features.md`](../07-financial-machine-learning/features.md)  
+- [`covariance.md`](covariance)  
+- [`../05-time-series/cointegration.md`](05-time-series/cointegration)  
+- [`../07-financial-machine-learning/features.md`](07-financial-machine-learning/features)  
 
 ---
 

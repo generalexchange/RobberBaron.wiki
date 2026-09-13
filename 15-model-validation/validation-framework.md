@@ -2,7 +2,7 @@
 
 > **Status:** RESEARCH / PLANNED. Implementation status: **PLANNED**.  
 > **Brand:** Robber Baron  
-> **Companions:** [`verification.md`](15-model-validation/verification), [`research-output.md`](15-model-validation/research-output), [`../00-overview/research-methodology.md`](../00-overview/research-methodology.md)
+> **Companions:** [`verification.md`](verification), [`research-output.md`](research-output), [`../00-overview/research-methodology.md`](00-overview/research-methodology)
 
 ---
 
@@ -68,9 +68,9 @@ A research claim is a tuple \((\pi, P, \mathcal{D}, \Phi, \mathcal{V})\) where \
 
 ## Related pages
 
-- [`verification-tests.md`](15-model-validation/verification-tests)  
-- [`statistical-validation.md`](15-model-validation/statistical-validation)  
-- [`economic-validation.md`](15-model-validation/economic-validation)  
+- [`verification-tests.md`](verification-tests)  
+- [`statistical-validation.md`](statistical-validation)  
+- [`economic-validation.md`](economic-validation)  
 
 ---
 

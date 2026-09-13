@@ -2,7 +2,7 @@
 
 > **Status:** RESEARCH / PLANNED mean-reversion hypotheses and estimators. Implementation status: **PLANNED**.
 >
-> Brand: **Robber Baron**. Companions: [`cointegration.md`](05-time-series/cointegration), [`momentum.md`](05-time-series/momentum), [`arma.md`](05-time-series/arma), [`kalman-filter.md`](05-time-series/kalman-filter), [`../07-financial-machine-learning/labels.md`](../07-financial-machine-learning/labels.md).
+> Brand: **Robber Baron**. Companions: [`cointegration.md`](cointegration), [`momentum.md`](momentum), [`arma.md`](arma), [`kalman-filter.md`](kalman-filter), [`../07-financial-machine-learning/labels.md`](07-financial-machine-learning/labels).
 
 ---
 
@@ -82,9 +82,9 @@ Stationarity requires reversion strong enough relative to noise; unit-root bound
 
 ## Related pages
 
-- [`momentum.md`](05-time-series/momentum)  
-- [`cointegration.md`](05-time-series/cointegration)  
-- [`../07-financial-machine-learning/overfitting.md`](../07-financial-machine-learning/overfitting.md)  
+- [`momentum.md`](momentum)  
+- [`cointegration.md`](cointegration)  
+- [`../07-financial-machine-learning/overfitting.md`](07-financial-machine-learning/overfitting)  
 
 ---
 

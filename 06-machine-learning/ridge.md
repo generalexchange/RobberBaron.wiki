@@ -2,7 +2,7 @@
 
 > **Status:** RESEARCH / PLANNED. Implementation status: **PLANNED**.
 >
-> Brand: **Robber Baron**. Companions: [`lasso.md`](06-machine-learning/lasso), [`elastic-net.md`](06-machine-learning/elastic-net), [`logistic-regression.md`](06-machine-learning/logistic-regression), [`../04-statistics/regression.md`](../04-statistics/regression.md), [`../07-financial-machine-learning/regularization.md`](../07-financial-machine-learning/regularization.md).
+> Brand: **Robber Baron**. Companions: [`lasso.md`](lasso), [`elastic-net.md`](elastic-net), [`logistic-regression.md`](logistic-regression), [`../04-statistics/regression.md`](04-statistics/regression), [`../07-financial-machine-learning/regularization.md`](07-financial-machine-learning/regularization).
 
 ---
 
@@ -85,9 +85,9 @@ Very low (\(O(p^3)\) or better with structure).
 
 ## Related pages
 
-- [`lasso.md`](06-machine-learning/lasso)  
-- [`elastic-net.md`](06-machine-learning/elastic-net)  
-- [`../04-statistics/covariance.md`](../04-statistics/covariance.md)  
+- [`lasso.md`](lasso)  
+- [`elastic-net.md`](elastic-net)  
+- [`../04-statistics/covariance.md`](04-statistics/covariance)  
 
 ---
 

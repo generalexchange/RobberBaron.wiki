@@ -2,7 +2,7 @@
 
 > **Status:** RESEARCH / PLANNED. Implementation status: **PLANNED**.  
 > **Brand:** Robber Baron  
-> **Companions:** [`../02-floppydisk/data-versioning.md`](../02-floppydisk/data-versioning.md), [`computational-provenance.md`](16-research/computational-provenance), [`local-compute.md`](16-research/local-compute)
+> **Companions:** [`../02-floppydisk/data-versioning.md`](02-floppydisk/data-versioning), [`computational-provenance.md`](computational-provenance), [`local-compute.md`](local-compute)
 
 ---
 
@@ -43,8 +43,8 @@ Cache is memoization of pure \(f(d, c)\). Impure reads (clock, “now”) forbid
 
 ## Related pages
 
-- [`../14-backtesting/lookahead-bias.md`](../14-backtesting/lookahead-bias.md)  
-- [`../18-compute-economics/compute-metering.md`](../18-compute-economics/compute-metering.md)  
+- [`../14-backtesting/lookahead-bias.md`](14-backtesting/lookahead-bias)  
+- [`../18-compute-economics/compute-metering.md`](18-compute-economics/compute-metering)  
 
 ---
 

@@ -30,29 +30,29 @@ Robber Baron should compose these layers, not reimplement them.
 
 | Document | Topic |
 |----------|-------|
-| [comparison-matrix.md](22-open-source/comparison-matrix) | Side-by-side roles |
-| [gs-quant.md](22-open-source/gs-quant) | GS Quant overview |
-| [gs-quant-case-study.md](22-open-source/gs-quant-case-study) | What Robber Baron can learn |
-| [gs-quant-and-open-source-tradition.md](22-open-source/gs-quant-and-open-source-tradition) | OSS tradition context |
-| [gs-quant-installation-study.md](22-open-source/gs-quant-installation-study) | Analytics vs Marquee; no credentials |
-| [quantlib.md](22-open-source/quantlib) | QuantLib |
-| [numpy.md](22-open-source/numpy) | NumPy |
-| [scipy.md](22-open-source/scipy) | SciPy |
-| [pandas.md](22-open-source/pandas) | pandas |
-| [polars.md](22-open-source/polars) | Polars |
-| [statsmodels.md](22-open-source/statsmodels) | statsmodels |
-| [scikit-learn.md](22-open-source/scikit-learn) | scikit-learn |
-| [pytorch.md](22-open-source/pytorch) | PyTorch |
-| [xgboost.md](22-open-source/xgboost) | XGBoost |
-| [lightgbm.md](22-open-source/lightgbm) | LightGBM |
-| [jax.md](22-open-source/jax) | JAX |
-| [duckdb.md](22-open-source/duckdb) | DuckDB |
-| [mlflow.md](22-open-source/mlflow) | MLflow |
-| [optuna.md](22-open-source/optuna) | Optuna |
-| [ray.md](22-open-source/ray) | Ray |
-| [dask.md](22-open-source/dask) | Dask |
-| [backtesting-frameworks.md](22-open-source/backtesting-frameworks) | Backtest libraries |
-| [license-analysis.md](22-open-source/license-analysis) | License posture |
+| [comparison-matrix.md](comparison-matrix) | Side-by-side roles |
+| [gs-quant.md](gs-quant) | GS Quant overview |
+| [gs-quant-case-study.md](gs-quant-case-study) | What Robber Baron can learn |
+| [gs-quant-and-open-source-tradition.md](gs-quant-and-open-source-tradition) | OSS tradition context |
+| [gs-quant-installation-study.md](gs-quant-installation-study) | Analytics vs Marquee; no credentials |
+| [quantlib.md](quantlib) | QuantLib |
+| [numpy.md](numpy) | NumPy |
+| [scipy.md](scipy) | SciPy |
+| [pandas.md](pandas) | pandas |
+| [polars.md](polars) | Polars |
+| [statsmodels.md](statsmodels) | statsmodels |
+| [scikit-learn.md](scikit-learn) | scikit-learn |
+| [pytorch.md](pytorch) | PyTorch |
+| [xgboost.md](xgboost) | XGBoost |
+| [lightgbm.md](lightgbm) | LightGBM |
+| [jax.md](jax) | JAX |
+| [duckdb.md](duckdb) | DuckDB |
+| [mlflow.md](mlflow) | MLflow |
+| [optuna.md](optuna) | Optuna |
+| [ray.md](ray) | Ray |
+| [dask.md](dask) | Dask |
+| [backtesting-frameworks.md](backtesting-frameworks) | Backtest libraries |
+| [license-analysis.md](license-analysis) | License posture |
 
 ---
 

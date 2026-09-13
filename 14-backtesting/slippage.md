@@ -2,7 +2,7 @@
 
 > **Status:** RESEARCH / PLANNED. Implementation status: **PLANNED**.  
 > **Brand:** Robber Baron  
-> **Companions:** [`transaction-costs.md`](14-backtesting/transaction-costs), [`liquidity.md`](14-backtesting/liquidity), [`execution-model.md`](14-backtesting/execution-model)
+> **Companions:** [`transaction-costs.md`](transaction-costs), [`liquidity.md`](liquidity), [`execution-model.md`](execution-model)
 
 ---
 
@@ -38,7 +38,7 @@
 
 - Prefer reporting **ranges** under slippage stress  
 - Disallow “zero slippage” for capacity claims  
-- Tie slippage severity to liquidity tags from Floppydisk when available ([`../02-floppydisk/`](../02-floppydisk/))
+- Tie slippage severity to liquidity tags from Floppydisk when available ([`../02-floppydisk/`](02-floppydisk/))
 
 > **RESEARCH NOTE**
 > Slippage is not a fudge factor to tune until the Sharpe looks good. Fix the model version before searching strategy parameters—or count the joint search in multiplicity.
@@ -75,9 +75,9 @@ Pathwise cost contribution \(\approx q_t \cdot \mathrm{Slip}_t\).
 
 ## Related pages
 
-- [`liquidity.md`](14-backtesting/liquidity)  
-- [`execution-assumptions.md`](14-backtesting/execution-assumptions)  
-- [`../12-risk/liquidity-risk.md`](../12-risk/liquidity-risk.md)  
+- [`liquidity.md`](liquidity)  
+- [`execution-assumptions.md`](execution-assumptions)  
+- [`../12-risk/liquidity-risk.md`](12-risk/liquidity-risk)  
 
 ---
 

@@ -2,7 +2,7 @@
 
 > **Status:** RESEARCH / PLANNED. Implementation status: **PLANNED**.  
 > **Brand:** Robber Baron  
-> **Companions:** [`strategy-registry.md`](17-strategy-marketplace/strategy-registry), [`model-lifecycle.md`](17-strategy-marketplace/model-lifecycle)
+> **Companions:** [`strategy-registry.md`](strategy-registry), [`model-lifecycle.md`](model-lifecycle)
 
 ---
 
@@ -28,8 +28,8 @@ Evaluation refresh schedules are policy (**PLANNED**)—no fake SLA percentages 
 
 ## Related pages
 
-- [`../15-model-validation/strategy-score.md`](../15-model-validation/strategy-score.md)  
-- [`verification.md`](17-strategy-marketplace/verification)  
+- [`../15-model-validation/strategy-score.md`](15-model-validation/strategy-score)  
+- [`verification.md`](verification)  
 
 ---
 

@@ -2,7 +2,7 @@
 
 > **Status:** Binding project policy.  
 > **Brand:** Robber Baron  
-> **Companions:** [`../19-developer/quality-gates.md`](../19-developer/quality-gates.md), [`security-and-secrets.md`](26-policies/security-and-secrets)
+> **Companions:** [`../19-developer/quality-gates.md`](19-developer/quality-gates), [`security-and-secrets.md`](security-and-secrets)
 
 ---
 
@@ -42,9 +42,9 @@ Every change that lands in this repository is **human-owned**. Assistive generat
 
 ## Related pages
 
-- [`../19-developer/getting-started.md`](../19-developer/getting-started.md)  
-- [`../00-overview/current-state.md`](../00-overview/current-state.md)  
-- [`what-robber-baron-should-not-become.md`](26-policies/what-robber-baron-should-not-become)  
+- [`../19-developer/getting-started.md`](19-developer/getting-started)  
+- [`../00-overview/current-state.md`](00-overview/current-state)  
+- [`what-robber-baron-should-not-become.md`](what-robber-baron-should-not-become)  
 
 ---
 

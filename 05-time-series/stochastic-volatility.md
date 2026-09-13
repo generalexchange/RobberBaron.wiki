@@ -2,7 +2,7 @@
 
 > **Status:** RESEARCH / PLANNED latent volatility models. Implementation status: **PLANNED**.
 >
-> Brand: **Robber Baron**. Companions: [`garch.md`](05-time-series/garch), [`state-space-models.md`](05-time-series/state-space-models), [`kalman-filter.md`](05-time-series/kalman-filter), [`../04-statistics/bayesian-statistics.md`](../04-statistics/bayesian-statistics.md).
+> Brand: **Robber Baron**. Companions: [`garch.md`](garch), [`state-space-models.md`](state-space-models), [`kalman-filter.md`](kalman-filter), [`../04-statistics/bayesian-statistics.md`](04-statistics/bayesian-statistics).
 
 ---
 
@@ -46,7 +46,7 @@ Hull–White / Heston-type SDEs in derivatives modeling—related spirit, differ
 
 ### Filtering
 
-Need \(p(h_t\mid r_{1:t})\). Kalman applies after approximations (e.g., log \(r_t^2\) linearization—noisy). Particle filters more general ([`state-space-models.md`](05-time-series/state-space-models)).
+Need \(p(h_t\mid r_{1:t})\). Kalman applies after approximations (e.g., log \(r_t^2\) linearization—noisy). Particle filters more general ([`state-space-models.md`](state-space-models)).
 
 ---
 
@@ -79,9 +79,9 @@ Need \(p(h_t\mid r_{1:t})\). Kalman applies after approximations (e.g., log \(r_
 
 ## Related pages
 
-- [`garch.md`](05-time-series/garch)  
-- [`kalman-filter.md`](05-time-series/kalman-filter)  
-- [`../01-architecture/adr/ADR-007-monte-carlo-uncertainty-engine.md`](../01-architecture/adr/ADR-007-monte-carlo-uncertainty-engine.md)  
+- [`garch.md`](garch)  
+- [`kalman-filter.md`](kalman-filter)  
+- [`../01-architecture/adr/ADR-007-monte-carlo-uncertainty-engine.md`](01-architecture/adr/ADR-007-monte-carlo-uncertainty-engine)  
 
 ---
 

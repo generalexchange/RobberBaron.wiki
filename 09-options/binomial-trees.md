@@ -70,7 +70,7 @@ Under suitable scaling, CRR converges to BS for European claims. Rate of converg
 
 ## Related
 
-- [american-options.md](09-options/american-options)  
-- [early-exercise.md](09-options/early-exercise)  
-- [black-scholes.md](09-options/black-scholes)  
-- [monte-carlo-options.md](09-options/monte-carlo-options)  
+- [american-options.md](american-options)  
+- [early-exercise.md](early-exercise)  
+- [black-scholes.md](black-scholes)  
+- [monte-carlo-options.md](monte-carlo-options)  

@@ -2,7 +2,7 @@
 
 > **Status:** RESEARCH / PLANNED. Implementation status: **PLANNED**.  
 > **Brand:** Robber Baron  
-> **Companions:** [`research-hardware.md`](16-research/research-hardware), [`../01-architecture/adr/ADR-006-coreml-local-deploy.md`](../01-architecture/adr/ADR-006-coreml-local-deploy.md), [`../18-compute-economics/`](../18-compute-economics/)
+> **Companions:** [`research-hardware.md`](research-hardware), [`../01-architecture/adr/ADR-006-coreml-local-deploy.md`](01-architecture/adr/ADR-006-coreml-local-deploy), [`../18-compute-economics/`](18-compute-economics/)
 
 ---
 
@@ -41,8 +41,8 @@ Local and remote runners implement the same \(R(c,d,s)\); environment class beco
 
 ## Related pages
 
-- [`performance-engineering.md`](16-research/performance-engineering)  
-- [`../26-policies/security-and-secrets.md`](../26-policies/security-and-secrets.md)  
+- [`performance-engineering.md`](performance-engineering)  
+- [`../26-policies/security-and-secrets.md`](26-policies/security-and-secrets)  
 
 ---
 

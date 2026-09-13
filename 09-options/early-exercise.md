@@ -48,6 +48,6 @@ At each \((t,S)\), compare intrinsic \(g(S)\) to continuation value \(C(t,S)\). 
 
 ## Related
 
-- [american-options.md](09-options/american-options)  
-- [binomial-trees.md](09-options/binomial-trees)  
-- [../10-strategies/covered-call.md](../10-strategies/covered-call.md)  
+- [american-options.md](american-options)  
+- [binomial-trees.md](binomial-trees)  
+- [../10-strategies/covered-call.md](10-strategies/covered-call)  

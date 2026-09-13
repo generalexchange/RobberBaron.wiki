@@ -54,6 +54,6 @@ May be represented as CDF \(F\), density \(f\), characteristic function, or weig
 
 ## Related
 
-- [ml-to-strategy-selection.md](10-strategies/ml-to-strategy-selection)  
-- [../09-options/risk-neutral-vs-real-world.md](../09-options/risk-neutral-vs-real-world.md)  
-- [../11-monte-carlo/ml-monte-carlo.md](../11-monte-carlo/ml-monte-carlo.md)  
+- [ml-to-strategy-selection.md](ml-to-strategy-selection)  
+- [../09-options/risk-neutral-vs-real-world.md](09-options/risk-neutral-vs-real-world)  
+- [../11-monte-carlo/ml-monte-carlo.md](11-monte-carlo/ml-monte-carlo)  

@@ -1,4 +1,4 @@
-# Case Study: Iron Condor
+﻿# Case Study: Iron Condor
 
 > **Status:** RESEARCH narrative  
 > **As of:** documentation pass 2026-09
@@ -58,4 +58,4 @@ A condor research result should report:
 
 ## CONCLUSION
 
-Iron condors are a **mapping from range-bound probabilistic views to structure**, not an income product by slogan. See [`../10-strategies/iron-condor.md`](../10-strategies/iron-condor.md) and [`../11-monte-carlo/`](../11-monte-carlo/).
+Iron condors are a **mapping from range-bound probabilistic views to structure**, not an income product by slogan. See [`../10-strategies/iron-condor.md`](10-strategies/iron-condor) and [`../11-monte-carlo/`](11-monte-carlo/).

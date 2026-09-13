@@ -2,7 +2,7 @@
 
 > **Status:** RESEARCH / PLANNED. Implementation status: **PLANNED**.
 >
-> Brand: **Robber Baron**. Companions: [`purged-cv.md`](07-financial-machine-learning/purged-cv), [`walk-forward-validation.md`](07-financial-machine-learning/walk-forward-validation), [`leakage.md`](07-financial-machine-learning/leakage), [`labels.md`](07-financial-machine-learning/labels).
+> Brand: **Robber Baron**. Companions: [`purged-cv.md`](purged-cv), [`walk-forward-validation.md`](walk-forward-validation), [`leakage.md`](leakage), [`labels.md`](labels).
 
 ---
 
@@ -44,8 +44,8 @@ Expand each test support \(S_j\) to \(S_j^{+} = S_j \oplus [-\tau,\tau]\) (Minko
 
 ## Related pages
 
-- [`purged-cv.md`](07-financial-machine-learning/purged-cv)  
-- [`../05-time-series/autocorrelation.md`](../05-time-series/autocorrelation.md)  
+- [`purged-cv.md`](purged-cv)  
+- [`../05-time-series/autocorrelation.md`](05-time-series/autocorrelation)  
 
 ---
 

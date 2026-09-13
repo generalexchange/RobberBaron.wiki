@@ -2,7 +2,7 @@
 
 > **Status:** RESEARCH catalog / PLANNED distributional forecast library. No fitted distribution service exists in-repo yet.
 >
-> Brand: **Robber Baron**. Companions: [`probability.md`](04-statistics/probability), [`descriptive-statistics.md`](04-statistics/descriptive-statistics), [`../05-time-series/garch.md`](../05-time-series/garch.md), [`../07-financial-machine-learning/probability-forecasting.md`](../07-financial-machine-learning/probability-forecasting.md).
+> Brand: **Robber Baron**. Companions: [`probability.md`](probability), [`descriptive-statistics.md`](descriptive-statistics), [`../05-time-series/garch.md`](05-time-series/garch), [`../07-financial-machine-learning/probability-forecasting.md`](07-financial-machine-learning/probability-forecasting).
 
 ---
 
@@ -77,7 +77,7 @@ If \(\log X \sim \mathcal{N}\), then \(X>0\). Used for prices under GBM folklore
 
 ### Bernoulli / Binomial / Bernoulli-logit path
 
-Binary outcomes (up/down) connect to logistic regression ([`../06-machine-learning/logistic-regression.md`](../06-machine-learning/logistic-regression.md)) and calibration.
+Binary outcomes (up/down) connect to logistic regression ([`../06-machine-learning/logistic-regression.md`](06-machine-learning/logistic-regression)) and calibration.
 
 ### Multivariate normal
 
@@ -95,7 +95,7 @@ Many MLE-friendly models sit in exponential families:
 f(x\mid\theta)=h(x)\exp\big(\eta(\theta)\cdot T(x)-A(\theta)\big).
 \]
 
-Useful for recognizing conjugacy in Bayesian work ([`bayesian-statistics.md`](04-statistics/bayesian-statistics)).
+Useful for recognizing conjugacy in Bayesian work ([`bayesian-statistics.md`](bayesian-statistics)).
 
 ### Heavy tails and stable laws
 
@@ -171,10 +171,10 @@ Closed-form densities: cheap. Mixture EM: moderate. EVT threshold selection: hum
 
 ## Related pages
 
-- [`descriptive-statistics.md`](04-statistics/descriptive-statistics)  
-- [`../05-time-series/garch.md`](../05-time-series/garch.md)  
-- [`../05-time-series/stochastic-volatility.md`](../05-time-series/stochastic-volatility.md)  
-- [`bootstrap.md`](04-statistics/bootstrap)  
+- [`descriptive-statistics.md`](descriptive-statistics)  
+- [`../05-time-series/garch.md`](05-time-series/garch)  
+- [`../05-time-series/stochastic-volatility.md`](05-time-series/stochastic-volatility)  
+- [`bootstrap.md`](bootstrap)  
 
 ---
 

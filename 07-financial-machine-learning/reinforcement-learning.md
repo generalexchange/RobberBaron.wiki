@@ -2,7 +2,7 @@
 
 > **Status:** RESEARCH / PLANNED (exploratory only). Implementation status: **PLANNED** — no RL trading agent ships in this repository.
 >
-> Brand: **Robber Baron**. Companions: [`causality-vs-prediction.md`](07-financial-machine-learning/causality-vs-prediction), [`overfitting.md`](07-financial-machine-learning/overfitting), [`../01-architecture/adr/ADR-008-ml-as-forecast-not-trade-oracle.md`](../01-architecture/adr/ADR-008-ml-as-forecast-not-trade-oracle.md), [`../00-overview/philosophy.md`](../00-overview/philosophy.md), [`../01-architecture/adr/ADR-007-monte-carlo-uncertainty-engine.md`](../01-architecture/adr/ADR-007-monte-carlo-uncertainty-engine.md).
+> Brand: **Robber Baron**. Companions: [`causality-vs-prediction.md`](causality-vs-prediction), [`overfitting.md`](overfitting), [`../01-architecture/adr/ADR-008-ml-as-forecast-not-trade-oracle.md`](01-architecture/adr/ADR-008-ml-as-forecast-not-trade-oracle), [`../00-overview/philosophy.md`](00-overview/philosophy), [`../01-architecture/adr/ADR-007-monte-carlo-uncertainty-engine.md`](01-architecture/adr/ADR-007-monte-carlo-uncertainty-engine).
 
 ---
 
@@ -103,9 +103,9 @@ Opaque policies; enormous compute for modern deep RL.
 
 ## Related pages
 
-- [`../01-architecture/adr/ADR-008-ml-as-forecast-not-trade-oracle.md`](../01-architecture/adr/ADR-008-ml-as-forecast-not-trade-oracle.md)  
-- [`overfitting.md`](07-financial-machine-learning/overfitting)  
-- [`causality-vs-prediction.md`](07-financial-machine-learning/causality-vs-prediction)  
+- [`../01-architecture/adr/ADR-008-ml-as-forecast-not-trade-oracle.md`](01-architecture/adr/ADR-008-ml-as-forecast-not-trade-oracle)  
+- [`overfitting.md`](overfitting)  
+- [`causality-vs-prediction.md`](causality-vs-prediction)  
 
 ---
 

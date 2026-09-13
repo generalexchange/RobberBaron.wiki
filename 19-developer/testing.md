@@ -89,10 +89,10 @@
 
 ## Related docs
 
-- [quality-gates.md](19-developer/quality-gates)  
-- [performance.md](19-developer/performance)  
-- [`../20-case-studies/the-perfect-backtest.md`](../20-case-studies/the-perfect-backtest.md)  
-- [`../15-model-validation/`](../15-model-validation/)  
+- [quality-gates.md](quality-gates)  
+- [performance.md](performance)  
+- [`../20-case-studies/the-perfect-backtest.md`](20-case-studies/the-perfect-backtest)  
+- [`../15-model-validation/`](15-model-validation/)  
 
 ---
 

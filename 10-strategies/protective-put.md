@@ -63,4 +63,4 @@ Compare P&amp;L distributions: naked stock vs protective put vs collar; cost of 
 
 ## Related
 
-- [collars.md](10-strategies/collars) · [covered-call.md](10-strategies/covered-call) · [long-put.md](10-strategies/long-put)  
+- [collars.md](collars) · [covered-call.md](covered-call) · [long-put.md](long-put)  

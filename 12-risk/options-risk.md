@@ -84,7 +84,7 @@ Incomplete under jumps: add \(\Delta V_{\mathrm{jump}}\). Strategy \(\Pi=\sum_i 
 ## How Robber Baron Might Use This (PLANNED)
 
 - Unified options risk reports: MC tails + Greeks + scenarios.  
-- Strategy templates link here from [../10-strategies/](../10-strategies/).  
+- Strategy templates link here from [../10-strategies/](10-strategies/).  
 - Prefer distributional evaluation over folklore income narratives.  
 - Status PLANNED—research evaluation, not advice.
 
@@ -94,9 +94,9 @@ Options risk literacy ≠ profitability.
 
 ## Related
 
-- [tail-risk.md](12-risk/tail-risk)  
-- [liquidity-risk.md](12-risk/liquidity-risk)  
-- [../09-options/greeks.md](../09-options/greeks.md)  
-- [../09-options/jump-risk.md](../09-options/jump-risk.md)  
-- [../11-monte-carlo/ml-monte-carlo.md](../11-monte-carlo/ml-monte-carlo.md)  
-- [risk-overview.md](12-risk/risk-overview)  
+- [tail-risk.md](tail-risk)  
+- [liquidity-risk.md](liquidity-risk)  
+- [../09-options/greeks.md](09-options/greeks)  
+- [../09-options/jump-risk.md](09-options/jump-risk)  
+- [../11-monte-carlo/ml-monte-carlo.md](11-monte-carlo/ml-monte-carlo)  
+- [risk-overview.md](risk-overview)  

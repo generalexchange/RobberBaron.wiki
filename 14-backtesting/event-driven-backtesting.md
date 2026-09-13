@@ -2,7 +2,7 @@
 
 > **Status:** RESEARCH / PLANNED. Implementation status: **PLANNED**.  
 > **Brand:** Robber Baron  
-> **Companions:** [`vectorized-backtesting.md`](14-backtesting/vectorized-backtesting), [`execution-model.md`](14-backtesting/execution-model), [`../03-market-data/tick-data.md`](../03-market-data/tick-data.md)
+> **Companions:** [`vectorized-backtesting.md`](vectorized-backtesting), [`execution-model.md`](execution-model), [`../03-market-data/tick-data.md`](03-market-data/tick-data)
 
 ---
 
@@ -56,7 +56,7 @@ while events remain:
 
 ### Costs of fidelity
 
-Event-driven sims are slower, harder to parallelize naively, and require careful determinism (seeded RNGs for stochastic fills). See [`../16-research/deterministic-research.md`](../16-research/deterministic-research.md).
+Event-driven sims are slower, harder to parallelize naively, and require careful determinism (seeded RNGs for stochastic fills). See [`../16-research/deterministic-research.md`](16-research/deterministic-research).
 
 > **WARNING**
 > “Event-driven” on daily bars with same-bar fills is still a fiction. Naming the architecture does not create tick realism.
@@ -81,7 +81,7 @@ Correctness requirement:
 \pi_t = \pi(\mathcal{F}_t) \quad\text{a.s.}
 \]
 
-Any dependence on \(\mathcal{F}_{t+\varepsilon}\) for \(\varepsilon>0\) is lookahead. See [`lookahead-bias.md`](14-backtesting/lookahead-bias).
+Any dependence on \(\mathcal{F}_{t+\varepsilon}\) for \(\varepsilon>0\) is lookahead. See [`lookahead-bias.md`](lookahead-bias).
 
 ---
 
@@ -95,9 +95,9 @@ Any dependence on \(\mathcal{F}_{t+\varepsilon}\) for \(\varepsilon>0\) is looka
 
 ## Related pages
 
-- [`execution-assumptions.md`](14-backtesting/execution-assumptions)  
-- [`liquidity.md`](14-backtesting/liquidity)  
-- [`../11-monte-carlo/path-generation.md`](../11-monte-carlo/path-generation.md)  
+- [`execution-assumptions.md`](execution-assumptions)  
+- [`liquidity.md`](liquidity)  
+- [`../11-monte-carlo/path-generation.md`](11-monte-carlo/path-generation)  
 
 ---
 

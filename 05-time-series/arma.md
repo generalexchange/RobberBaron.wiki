@@ -2,7 +2,7 @@
 
 > **Status:** RESEARCH / PLANNED classical mean-model baselines. Implementation status: **PLANNED**.
 >
-> Brand: **Robber Baron**. Companions: [`arima.md`](05-time-series/arima), [`autocorrelation.md`](05-time-series/autocorrelation), [`partial-autocorrelation.md`](05-time-series/partial-autocorrelation), [`garch.md`](05-time-series/garch), [`forecasting.md`](05-time-series/forecasting).
+> Brand: **Robber Baron**. Companions: [`arima.md`](arima), [`autocorrelation.md`](autocorrelation), [`partial-autocorrelation.md`](partial-autocorrelation), [`garch.md`](garch), [`forecasting.md`](forecasting).
 
 ---
 
@@ -97,9 +97,9 @@ Linear predictors from the ARMA recursion; MSE-optimal among linear forecasts un
 
 ## Related pages
 
-- [`arima.md`](05-time-series/arima)  
-- [`garch.md`](05-time-series/garch)  
-- [`../06-machine-learning/time-series-foundation-models.md`](../06-machine-learning/time-series-foundation-models.md)  
+- [`arima.md`](arima)  
+- [`garch.md`](garch)  
+- [`../06-machine-learning/time-series-foundation-models.md`](06-machine-learning/time-series-foundation-models)  
 
 ---
 

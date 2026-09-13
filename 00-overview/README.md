@@ -9,7 +9,7 @@
 ## Start Here
 
 > **IMPORTANT**
-> This repository currently contains essentially **only** a root `README.md` and git history. There is **no** application source code, **no** tests, **no** configured languages/frameworks, **no** data, and **no** APIs in-tree. Read [`current-state.md`](00-overview/current-state) before treating any architectural diagram as shipping software.
+> This repository currently contains essentially **only** a root `README.md` and git history. There is **no** application source code, **no** tests, **no** configured languages/frameworks, **no** data, and **no** APIs in-tree. Read [`current-state.md`](current-state) before treating any architectural diagram as shipping software.
 
 **Tagline:** OBSERVE. LEARN. SIMULATE. EVALUATE.
 
@@ -24,13 +24,13 @@ DATA → FEATURES → MODELS → FORECASTS → MONTE CARLO → STRATEGIES → RI
 
 | Document | Role | Primary labels |
 |----------|------|----------------|
-| [current-state.md](00-overview/current-state) | **Source of truth audit** — what exists vs what does not | IMPLEMENTED (minimal), PLANNED, EXTERNAL, RESEARCH |
-| [what-is-robber-baron.md](00-overview/what-is-robber-baron) | Product definition, non-goals, ecosystem, research pipeline | RESEARCH / PLANNED |
-| [philosophy.md](00-overview/philosophy) | Epistemic constraints: prediction ≠ proof; evidence pipeline | RESEARCH |
-| [terminology.md](00-overview/terminology) | Canonical vocabulary (forecast, signal, strategy, leakage, …) | RESEARCH |
-| [system-map.md](00-overview/system-map) | Master architecture, loops, lifecycles, boundaries | PLANNED |
-| [research-methodology.md](00-overview/research-methodology) | Workflow, baselines, reproducibility equation, checklists | RESEARCH / PLANNED |
-| [README.md](00-overview/README) | This index | — |
+| [current-state.md](current-state) | **Source of truth audit** — what exists vs what does not | IMPLEMENTED (minimal), PLANNED, EXTERNAL, RESEARCH |
+| [what-is-robber-baron.md](what-is-robber-baron) | Product definition, non-goals, ecosystem, research pipeline | RESEARCH / PLANNED |
+| [philosophy.md](philosophy) | Epistemic constraints: prediction ≠ proof; evidence pipeline | RESEARCH |
+| [terminology.md](terminology) | Canonical vocabulary (forecast, signal, strategy, leakage, …) | RESEARCH |
+| [system-map.md](system-map) | Master architecture, loops, lifecycles, boundaries | PLANNED |
+| [research-methodology.md](research-methodology) | Workflow, baselines, reproducibility equation, checklists | RESEARCH / PLANNED |
+| [README.md](README) | This index | — |
 
 ---
 
@@ -38,26 +38,26 @@ DATA → FEATURES → MODELS → FORECASTS → MONTE CARLO → STRATEGIES → RI
 
 ### For a new contributor
 
-1. [current-state.md](00-overview/current-state) — calibrate expectations  
-2. [what-is-robber-baron.md](00-overview/what-is-robber-baron) — learn the intended product  
-3. [terminology.md](00-overview/terminology) — share vocabulary  
-4. [philosophy.md](00-overview/philosophy) — learn what claims are forbidden  
-5. [system-map.md](00-overview/system-map) — see boundaries  
-6. [research-methodology.md](00-overview/research-methodology) — learn how work should be done  
+1. [current-state.md](current-state) — calibrate expectations  
+2. [what-is-robber-baron.md](what-is-robber-baron) — learn the intended product  
+3. [terminology.md](terminology) — share vocabulary  
+4. [philosophy.md](philosophy) — learn what claims are forbidden  
+5. [system-map.md](system-map) — see boundaries  
+6. [research-methodology.md](research-methodology) — learn how work should be done  
 
 ### For a skeptical reviewer / auditor
 
-1. [current-state.md](00-overview/current-state)  
-2. [philosophy.md](00-overview/philosophy)  
-3. [research-methodology.md](00-overview/research-methodology)  
-4. Skim [system-map.md](00-overview/system-map) for anti-goals  
+1. [current-state.md](current-state)  
+2. [philosophy.md](philosophy)  
+3. [research-methodology.md](research-methodology)  
+4. Skim [system-map.md](system-map) for anti-goals  
 
 ### For someone designing the first modules (future)
 
-1. [terminology.md](00-overview/terminology)  
-2. [system-map.md](00-overview/system-map)  
-3. [research-methodology.md](00-overview/research-methodology)  
-4. Re-check [current-state.md](00-overview/current-state) so you do not document fiction as done  
+1. [terminology.md](terminology)  
+2. [system-map.md](system-map)  
+3. [research-methodology.md](research-methodology)  
+4. Re-check [current-state.md](current-state) so you do not document fiction as done  
 
 ---
 
@@ -129,10 +129,10 @@ Documents in this tree use callouts such as:
 
 When code lands:
 
-1. Update [current-state.md](00-overview/current-state) **first** (flip status bits only with evidence).  
-2. Adjust [system-map.md](00-overview/system-map) to match real module boundaries.  
-3. Keep [terminology.md](00-overview/terminology) normative; change it deliberately.  
-4. Do not weaken [philosophy.md](00-overview/philosophy) to excuse a demo.
+1. Update [current-state.md](current-state) **first** (flip status bits only with evidence).  
+2. Adjust [system-map.md](system-map) to match real module boundaries.  
+3. Keep [terminology.md](terminology) normative; change it deliberately.  
+4. Do not weaken [philosophy.md](philosophy) to excuse a demo.
 
 ---
 

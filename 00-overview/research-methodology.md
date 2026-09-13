@@ -1,8 +1,8 @@
 ﻿# Research Methodology
 
-> **Status:** RESEARCH process specification / PLANNED operationalization. No experiment runner exists in this repository yet—see [`current-state.md`](00-overview/current-state).
+> **Status:** RESEARCH process specification / PLANNED operationalization. No experiment runner exists in this repository yet—see [`current-state.md`](current-state).
 >
-> Companions: [`philosophy.md`](00-overview/philosophy), [`terminology.md`](00-overview/terminology), [`system-map.md`](00-overview/system-map).
+> Companions: [`philosophy.md`](philosophy), [`terminology.md`](terminology), [`system-map.md`](system-map).
 
 ---
 

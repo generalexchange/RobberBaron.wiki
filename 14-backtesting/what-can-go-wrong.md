@@ -2,7 +2,7 @@
 
 > **Status:** RESEARCH / PLANNED. Implementation status: **PLANNED**.  
 > **Brand:** Robber Baron  
-> **Companions:** [`failure-modes.md`](14-backtesting/failure-modes), [`../15-model-validation/quantitative-research-checklist.md`](../15-model-validation/quantitative-research-checklist.md)
+> **Companions:** [`failure-modes.md`](failure-modes), [`../15-model-validation/quantitative-research-checklist.md`](15-model-validation/quantitative-research-checklist)
 
 ---
 
@@ -10,7 +10,7 @@
 
 This is the **operator-facing short list**: what goes wrong most often when humans (or future automation) run historical simulations in the Robber Baron research loop.
 
-For the full encyclopedia, see [`failure-modes.md`](14-backtesting/failure-modes).
+For the full encyclopedia, see [`failure-modes.md`](failure-modes).
 
 > **WARNING**
 > If you only remember one thing: **beautiful ≠ true**.
@@ -60,9 +60,9 @@ Operator errors map to bias in \(\hat\Phi\) or understated uncertainty \(\wideha
 
 ## Related pages
 
-- [`backtesting-overview.md`](14-backtesting/backtesting-overview)  
-- [`../16-research/research-disclaimer.md`](../16-research/research-disclaimer.md)  
-- [`../26-policies/what-robber-baron-should-not-become.md`](../26-policies/what-robber-baron-should-not-become.md)  
+- [`backtesting-overview.md`](backtesting-overview)  
+- [`../16-research/research-disclaimer.md`](16-research/research-disclaimer)  
+- [`../26-policies/what-robber-baron-should-not-become.md`](26-policies/what-robber-baron-should-not-become)  
 
 ---
 

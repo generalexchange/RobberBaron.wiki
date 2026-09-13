@@ -2,7 +2,7 @@
 
 > **Status:** RESEARCH / PLANNED. Implementation status: **PLANNED**.
 >
-> Brand: **Robber Baron**. Companions: [`model-selection.md`](06-machine-learning/model-selection), [`lasso.md`](06-machine-learning/lasso), [`../07-financial-machine-learning/features.md`](../07-financial-machine-learning/features.md), [`../07-financial-machine-learning/feature-importance.md`](../07-financial-machine-learning/feature-importance.md), [`../07-financial-machine-learning/leakage.md`](../07-financial-machine-learning/leakage.md).
+> Brand: **Robber Baron**. Companions: [`model-selection.md`](model-selection), [`lasso.md`](lasso), [`../07-financial-machine-learning/features.md`](07-financial-machine-learning/features), [`../07-financial-machine-learning/feature-importance.md`](07-financial-machine-learning/feature-importance), [`../07-financial-machine-learning/leakage.md`](07-financial-machine-learning/leakage).
 
 ---
 
@@ -33,7 +33,7 @@ Throwing out features feels virtuous. Shopping for the 10 that “worked” on y
 
 ## Mathematical View
 
-Best-subset is combinatorial. \(\ell_1\) relaxations ([`lasso.md`](06-machine-learning/lasso)) induce sparsity. Stability selection (Meinshausen–Bühlmann name-level) resamples to find features that recur—still needs time-aware resampling.
+Best-subset is combinatorial. \(\ell_1\) relaxations ([`lasso.md`](lasso)) induce sparsity. Stability selection (Meinshausen–Bühlmann name-level) resamples to find features that recur—still needs time-aware resampling.
 
 ---
 
@@ -50,8 +50,8 @@ Best-subset is combinatorial. \(\ell_1\) relaxations ([`lasso.md`](06-machine-le
 
 ## Related pages
 
-- [`../07-financial-machine-learning/features.md`](../07-financial-machine-learning/features.md)  
-- [`elastic-net.md`](06-machine-learning/elastic-net)  
+- [`../07-financial-machine-learning/features.md`](07-financial-machine-learning/features)  
+- [`elastic-net.md`](elastic-net)  
 
 ---
 

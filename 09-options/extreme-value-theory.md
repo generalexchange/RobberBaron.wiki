@@ -64,7 +64,7 @@ VaR/ES estimators follow from the fitted tail model; standard errors and bias ca
 
 ## Related
 
-- [fat-tails.md](09-options/fat-tails)  
-- [../12-risk/var.md](../12-risk/var.md)  
-- [../12-risk/expected-shortfall.md](../12-risk/expected-shortfall.md)  
-- [../12-risk/tail-risk.md](../12-risk/tail-risk.md)  
+- [fat-tails.md](fat-tails)  
+- [../12-risk/var.md](12-risk/var)  
+- [../12-risk/expected-shortfall.md](12-risk/expected-shortfall)  
+- [../12-risk/tail-risk.md](12-risk/tail-risk)  

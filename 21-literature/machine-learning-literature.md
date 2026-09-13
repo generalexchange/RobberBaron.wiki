@@ -42,6 +42,6 @@ Clustering, PCA, and manifold methods appear as feature tools—not alpha engine
 
 ## Cross-links
 
-- [`../06-machine-learning/`](../06-machine-learning/)  
-- [`financial-ml-literature.md`](21-literature/financial-ml-literature)  
-- [`deep-learning-literature.md`](21-literature/deep-learning-literature)  
+- [`../06-machine-learning/`](06-machine-learning/)  
+- [`financial-ml-literature.md`](financial-ml-literature)  
+- [`deep-learning-literature.md`](deep-learning-literature)  

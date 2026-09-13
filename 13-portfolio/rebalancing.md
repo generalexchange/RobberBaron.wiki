@@ -44,6 +44,6 @@ Discrete times \(t_j\); after marks, project \(w_{t_j}\) onto target set \(\math
 
 ## Related
 
-- [hedging.md](13-portfolio/hedging)  
-- [portfolio-construction.md](13-portfolio/portfolio-construction)  
-- [../12-risk/liquidity-risk.md](../12-risk/liquidity-risk.md)  
+- [hedging.md](hedging)  
+- [portfolio-construction.md](portfolio-construction)  
+- [../12-risk/liquidity-risk.md](12-risk/liquidity-risk)  

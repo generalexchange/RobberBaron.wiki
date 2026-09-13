@@ -41,7 +41,7 @@ flowchart LR
 ### Lab methods (PLANNED)
 
 1. One-at-a-time (OAT) bumps for interpretability.  
-2. Screening designs / LHS for high-dimensional knobs ([../11-monte-carlo/latin-hypercube.md](../11-monte-carlo/latin-hypercube.md)).  
+2. Screening designs / LHS for high-dimensional knobs ([../11-monte-carlo/latin-hypercube.md](11-monte-carlo/latin-hypercube)).  
 3. Sobol’ indices when interactions matter (compute-heavy).  
 4. Freeze seeds across bumps for cleaner differences.  
 5. Record that sensitivities are under stated models.
@@ -84,7 +84,7 @@ Global sensitivity: variance decomposition \(D_i=\mathrm{Var}(\mathbb{E}[m\mid\t
 
 - Automatic bump reports for strategy ES vs vol/jump/cost knobs.  
 - Feature ablation for forecast models feeding MC.  
-- Tie to [model-risk.md](12-risk/model-risk) and [scenario-analysis.md](12-risk/scenario-analysis).  
+- Tie to [model-risk.md](model-risk) and [scenario-analysis.md](scenario-analysis).  
 - Sensitivities as diagnostics, not knobs for live advice.
 
 Sensitive understanding ≠ profitability.
@@ -93,8 +93,8 @@ Sensitive understanding ≠ profitability.
 
 ## Related
 
-- [scenario-analysis.md](12-risk/scenario-analysis)  
-- [model-risk.md](12-risk/model-risk)  
-- [../09-options/greeks.md](../09-options/greeks.md)  
-- [../11-monte-carlo/latin-hypercube.md](../11-monte-carlo/latin-hypercube.md)  
-- [risk-overview.md](12-risk/risk-overview)  
+- [scenario-analysis.md](scenario-analysis)  
+- [model-risk.md](model-risk)  
+- [../09-options/greeks.md](09-options/greeks)  
+- [../11-monte-carlo/latin-hypercube.md](11-monte-carlo/latin-hypercube)  
+- [risk-overview.md](risk-overview)  

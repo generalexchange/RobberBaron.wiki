@@ -2,7 +2,7 @@
 
 > **Status:** RESEARCH / PLANNED. Implementation status: **PLANNED**.
 >
-> Brand: **Robber Baron**. Companions: [`../08-rag-cag/association-clustering.md`](../08-rag-cag/association-clustering.md), [`../08-rag-cag/anomaly-detection.md`](../08-rag-cag/anomaly-detection.md), [`../07-financial-machine-learning/regime-detection.md`](../07-financial-machine-learning/regime-detection.md), [`../05-time-series/regime-models.md`](../05-time-series/regime-models.md).
+> Brand: **Robber Baron**. Companions: [`../08-rag-cag/association-clustering.md`](08-rag-cag/association-clustering), [`../08-rag-cag/anomaly-detection.md`](08-rag-cag/anomaly-detection), [`../07-financial-machine-learning/regime-detection.md`](07-financial-machine-learning/regime-detection), [`../05-time-series/regime-models.md`](05-time-series/regime-models).
 
 ---
 
@@ -55,8 +55,8 @@ Examples: maximize likelihood under mixture models; minimize within-cluster sum 
 
 ## Related pages
 
-- [`supervised-learning.md`](06-machine-learning/supervised-learning)  
-- [`../08-rag-cag/similarity-search.md`](../08-rag-cag/similarity-search.md)  
+- [`supervised-learning.md`](supervised-learning)  
+- [`../08-rag-cag/similarity-search.md`](08-rag-cag/similarity-search)  
 
 ---
 

@@ -87,9 +87,9 @@ GPU throughput ≠ profitability.
 
 ## Related
 
-- [parallel-simulation.md](11-monte-carlo/parallel-simulation)  
-- [monte-carlo-performance.md](11-monte-carlo/monte-carlo-performance)  
-- [pseudo-random-numbers.md](11-monte-carlo/pseudo-random-numbers)  
-- [path-generation.md](11-monte-carlo/path-generation)  
-- [../16-research/performance-engineering.md](../16-research/performance-engineering.md)  
-- [monte-carlo-overview.md](11-monte-carlo/monte-carlo-overview)  
+- [parallel-simulation.md](parallel-simulation)  
+- [monte-carlo-performance.md](monte-carlo-performance)  
+- [pseudo-random-numbers.md](pseudo-random-numbers)  
+- [path-generation.md](path-generation)  
+- [../16-research/performance-engineering.md](16-research/performance-engineering)  
+- [monte-carlo-overview.md](monte-carlo-overview)  

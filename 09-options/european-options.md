@@ -36,12 +36,12 @@ flowchart LR
 V_t = e^{-r(T-t)}\mathbb{E}^{\mathbb{Q}}[g(S_T)\mid\mathcal{F}_t]
 \]
 
-for constant \(r\). Put–call parity holds for European options under standard assumptions (see [calls-and-puts.md](09-options/calls-and-puts)).
+for constant \(r\). Put–call parity holds for European options under standard assumptions (see [calls-and-puts.md](calls-and-puts)).
 
 ---
 
 ## Related
 
-- [black-scholes.md](09-options/black-scholes)  
-- [american-options.md](09-options/american-options)  
-- [payoff-functions.md](09-options/payoff-functions)  
+- [black-scholes.md](black-scholes)  
+- [american-options.md](american-options)  
+- [payoff-functions.md](payoff-functions)  

@@ -2,7 +2,7 @@
 
 > **Status:** RESEARCH / PLANNED. Implementation status: **PLANNED**.  
 > **Brand:** Robber Baron  
-> **Companions:** [`compute-metering.md`](18-compute-economics/compute-metering), [`usage-credits.md`](18-compute-economics/usage-credits), [`../16-research/research-hardware.md`](../16-research/research-hardware.md)
+> **Companions:** [`compute-metering.md`](compute-metering), [`usage-credits.md`](usage-credits), [`../16-research/research-hardware.md`](16-research/research-hardware)
 
 ---
 
@@ -37,8 +37,8 @@ Price \(p(h)\) per meter on hardware class \(h\); total \(\sum_i p(h_i) u_i\). V
 
 ## Related pages
 
-- [`model-pricing.md`](18-compute-economics/model-pricing)  
-- [`cosmos-architecture.md`](18-compute-economics/cosmos-architecture)  
+- [`model-pricing.md`](model-pricing)  
+- [`cosmos-architecture.md`](cosmos-architecture)  
 
 ---
 

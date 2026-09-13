@@ -1,8 +1,8 @@
 ﻿# Regression (Statistical)
 
-> **Status:** RESEARCH / PLANNED classical regression toolkit inside research notebooks and baselines. Distinct from ML regression page in spirit but overlapping math—see also [`../06-machine-learning/regression.md`](../06-machine-learning/regression.md).
+> **Status:** RESEARCH / PLANNED classical regression toolkit inside research notebooks and baselines. Distinct from ML regression page in spirit but overlapping math—see also [`../06-machine-learning/regression.md`](06-machine-learning/regression).
 >
-> Brand: **Robber Baron**. Companions: [`correlation.md`](04-statistics/correlation), [`hypothesis-testing.md`](04-statistics/hypothesis-testing), [`../06-machine-learning/lasso.md`](../06-machine-learning/lasso.md), [`../07-financial-machine-learning/leakage.md`](../07-financial-machine-learning/leakage.md).
+> Brand: **Robber Baron**. Companions: [`correlation.md`](correlation), [`hypothesis-testing.md`](hypothesis-testing), [`../06-machine-learning/lasso.md`](06-machine-learning/lasso), [`../07-financial-machine-learning/leakage.md`](07-financial-machine-learning/leakage).
 
 ---
 
@@ -32,7 +32,7 @@ is a *linear projection* story. Even if the true conditional mean is nonlinear, 
 1. Define \(Y_{t+h}\) with horizon and costs policy if economic  
 2. Ensure \(X_t\) known at \(t\) (PIT)  
 3. Start with OLS + HAC se + residual diagnostics  
-4. Add regularization when \(p\) large ([`../06-machine-learning/ridge.md`](../06-machine-learning/ridge.md), lasso, elastic net)  
+4. Add regularization when \(p\) large ([`../06-machine-learning/ridge.md`](06-machine-learning/ridge), lasso, elastic net)  
 5. Walk-forward validate; refuse random K-fold on time series  
 
 **Diagnostics:** residual plots vs time, ACF of residuals, QQ, leverage/Cook, recursive \(\hat\beta_t\), Chow-style breaks (classical names).
@@ -105,9 +105,9 @@ when \(X^\top X\) invertible. Projection geometry: \(\hat Y = P_X Y\) with \(P_X
 
 ## Related pages
 
-- [`../06-machine-learning/regression.md`](../06-machine-learning/regression.md)  
-- [`../06-machine-learning/logistic-regression.md`](../06-machine-learning/logistic-regression.md)  
-- [`../07-financial-machine-learning/regularization.md`](../07-financial-machine-learning/regularization.md)  
+- [`../06-machine-learning/regression.md`](06-machine-learning/regression)  
+- [`../06-machine-learning/logistic-regression.md`](06-machine-learning/logistic-regression)  
+- [`../07-financial-machine-learning/regularization.md`](07-financial-machine-learning/regularization)  
 
 ---
 

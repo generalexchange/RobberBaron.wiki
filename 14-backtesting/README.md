@@ -6,7 +6,7 @@
 
 > **Status:** RESEARCH / PLANNED. No backtesting engine code exists in this repository yet.  
 > **Brand:** Robber Baron  
-> **Companions:** [`../07-financial-machine-learning/walk-forward-validation.md`](../07-financial-machine-learning/walk-forward-validation.md), [`../15-model-validation/`](../15-model-validation/), [`../00-overview/philosophy.md`](../00-overview/philosophy.md)
+> **Companions:** [`../07-financial-machine-learning/walk-forward-validation.md`](07-financial-machine-learning/walk-forward-validation), [`../15-model-validation/`](15-model-validation/), [`../00-overview/philosophy.md`](00-overview/philosophy)
 
 ---
 
@@ -23,23 +23,23 @@ Backtesting in Robber Baron is **historical simulation under an explicit protoco
 
 | Document | Role |
 |----------|------|
-| [backtesting-overview.md](14-backtesting/backtesting-overview) | Immersive intro: what a backtest is and is not |
-| [event-driven-backtesting.md](14-backtesting/event-driven-backtesting) | Clock-by-clock, order/fill simulation |
-| [vectorized-backtesting.md](14-backtesting/vectorized-backtesting) | Array-oriented historical evaluation |
-| [transaction-costs.md](14-backtesting/transaction-costs) | Fees, spreads, borrow, financing |
-| [slippage.md](14-backtesting/slippage) | Adverse price movement at execution |
-| [liquidity.md](14-backtesting/liquidity) | Capacity, depth, and fill feasibility |
-| [execution-assumptions.md](14-backtesting/execution-assumptions) | Declaring what you pretend about fills |
-| [execution-model.md](14-backtesting/execution-model) | Formal fill models for research |
-| [lookahead-bias.md](14-backtesting/lookahead-bias) | Using information not yet knowable |
-| [survivorship-bias.md](14-backtesting/survivorship-bias) | Studying only survivors |
-| [selection-bias.md](14-backtesting/selection-bias) | Choosing winners after the fact |
-| [data-snooping.md](14-backtesting/data-snooping) | Repeated testing without multiplicity control |
-| [overfitting.md](14-backtesting/overfitting) | Fitting noise and calling it strategy |
-| [walk-forward.md](14-backtesting/walk-forward) | Rolling train/test discipline |
-| [out-of-sample.md](14-backtesting/out-of-sample) | Holdout eras and sealed evaluation |
-| [failure-modes.md](14-backtesting/failure-modes) | Encyclopedia of backtest failures |
-| [what-can-go-wrong.md](14-backtesting/what-can-go-wrong) | Operator checklist of common traps |
+| [backtesting-overview.md](backtesting-overview) | Immersive intro: what a backtest is and is not |
+| [event-driven-backtesting.md](event-driven-backtesting) | Clock-by-clock, order/fill simulation |
+| [vectorized-backtesting.md](vectorized-backtesting) | Array-oriented historical evaluation |
+| [transaction-costs.md](transaction-costs) | Fees, spreads, borrow, financing |
+| [slippage.md](slippage) | Adverse price movement at execution |
+| [liquidity.md](liquidity) | Capacity, depth, and fill feasibility |
+| [execution-assumptions.md](execution-assumptions) | Declaring what you pretend about fills |
+| [execution-model.md](execution-model) | Formal fill models for research |
+| [lookahead-bias.md](lookahead-bias) | Using information not yet knowable |
+| [survivorship-bias.md](survivorship-bias) | Studying only survivors |
+| [selection-bias.md](selection-bias) | Choosing winners after the fact |
+| [data-snooping.md](data-snooping) | Repeated testing without multiplicity control |
+| [overfitting.md](overfitting) | Fitting noise and calling it strategy |
+| [walk-forward.md](walk-forward) | Rolling train/test discipline |
+| [out-of-sample.md](out-of-sample) | Holdout eras and sealed evaluation |
+| [failure-modes.md](failure-modes) | Encyclopedia of backtest failures |
+| [what-can-go-wrong.md](what-can-go-wrong) | Operator checklist of common traps |
 
 ---
 
@@ -55,10 +55,10 @@ Change any factor and the equity curve is a different experiment. Robber Baron w
 
 ## Related
 
-- [`../15-model-validation/verification.md`](../15-model-validation/verification.md) — tiers; verification ≠ profit  
-- [`../16-research/research-workflow.md`](../16-research/research-workflow.md)  
-- [`../01-architecture/adr/ADR-010-walk-forward-validation.md`](../01-architecture/adr/ADR-010-walk-forward-validation.md)  
-- [`../12-risk/`](../12-risk/)  
+- [`../15-model-validation/verification.md`](15-model-validation/verification) — tiers; verification ≠ profit  
+- [`../16-research/research-workflow.md`](16-research/research-workflow)  
+- [`../01-architecture/adr/ADR-010-walk-forward-validation.md`](01-architecture/adr/ADR-010-walk-forward-validation)  
+- [`../12-risk/`](12-risk/)  
 
 ---
 

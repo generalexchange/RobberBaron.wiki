@@ -2,7 +2,7 @@
 
 > **Status:** RESEARCH / PLANNED robust estimators for QC and fragile market samples. Not implemented as a library here yet.
 >
-> Brand: **Robber Baron**. Companions: [`descriptive-statistics.md`](04-statistics/descriptive-statistics), [`regression.md`](04-statistics/regression), [`covariance.md`](04-statistics/covariance), [`../03-market-data/tick-data.md`](../03-market-data/tick-data.md).
+> Brand: **Robber Baron**. Companions: [`descriptive-statistics.md`](descriptive-statistics), [`regression.md`](regression), [`covariance.md`](covariance), [`../03-market-data/tick-data.md`](03-market-data/tick-data).
 
 ---
 
@@ -104,9 +104,9 @@ Medians cheap; high-breakdown multivariate estimators can be expensive (\(O(p)\)
 
 ## Related pages
 
-- [`descriptive-statistics.md`](04-statistics/descriptive-statistics)  
-- [`bootstrap.md`](04-statistics/bootstrap)  
-- [`../07-financial-machine-learning/overfitting.md`](../07-financial-machine-learning/overfitting.md)  
+- [`descriptive-statistics.md`](descriptive-statistics)  
+- [`bootstrap.md`](bootstrap)  
+- [`../07-financial-machine-learning/overfitting.md`](07-financial-machine-learning/overfitting)  
 
 ---
 

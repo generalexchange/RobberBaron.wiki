@@ -51,7 +51,7 @@ As of 2026-09, the planned scientific spine is largely permissive—**still veri
 
 ### Backtesting and misc toolkits
 
-Licenses in the backtesting-framework category **vary widely**. Do not assume MIT/Apache. Record name, version, license file hash before any experiment that might be vendored ([backtesting-frameworks.md](22-open-source/backtesting-frameworks)).
+Licenses in the backtesting-framework category **vary widely**. Do not assume MIT/Apache. Record name, version, license file hash before any experiment that might be vendored ([backtesting-frameworks.md](backtesting-frameworks)).
 
 ---
 
@@ -80,7 +80,7 @@ Licenses in the backtesting-framework category **vary widely**. Do not assume MI
 
 - Apache-2.0 study/use as allowed by license terms.  
 - Still forbidden: proprietary materials, secrets, endorsement claims.  
-- Architecture lessons documented in [gs-quant-case-study.md](22-open-source/gs-quant-case-study).
+- Architecture lessons documented in [gs-quant-case-study.md](gs-quant-case-study).
 
 ### Adding a random GitHub backtester
 
@@ -110,10 +110,10 @@ Open-source copyright licenses and trademark law are different instruments. Robb
 
 ## See also
 
-- [comparison-matrix.md](22-open-source/comparison-matrix)  
-- [gs-quant-and-open-source-tradition.md](22-open-source/gs-quant-and-open-source-tradition)  
-- [`../19-developer/security.md`](../19-developer/security.md)  
-- [`../26-policies/`](../26-policies/)  
+- [comparison-matrix.md](comparison-matrix)  
+- [gs-quant-and-open-source-tradition.md](gs-quant-and-open-source-tradition)  
+- [`../19-developer/security.md`](19-developer/security)  
+- [`../26-policies/`](26-policies/)  
 
 ---
 

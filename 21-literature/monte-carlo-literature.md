@@ -1,4 +1,4 @@
-# Monte Carlo Literature
+﻿# Monte Carlo Literature
 
 > **Status:** RESEARCH survey  
 > **As of:** documentation pass 2026-09
@@ -45,5 +45,5 @@ Portfolio risk often needs nested simulation (outer scenarios × inner repricing
 
 ## Cross-links
 
-- [`../11-monte-carlo/`](../11-monte-carlo/)  
-- [`../20-case-studies/monte-carlo-vs-point-forecast.md`](../20-case-studies/monte-carlo-vs-point-forecast.md)  
+- [`../11-monte-carlo/`](11-monte-carlo/)  
+- [`../20-case-studies/monte-carlo-vs-point-forecast.md`](20-case-studies/monte-carlo-vs-point-forecast)  

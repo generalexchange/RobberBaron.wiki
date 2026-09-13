@@ -53,6 +53,6 @@ s(\pi)=\Phi(\mathrm{MC}(\hat{F},\pi)),\quad
 
 ## Related
 
-- [strategy-engine.md](10-strategies/strategy-engine)  
-- [objective-functions.md](10-strategies/objective-functions)  
-- [ml-to-strategy-selection.md](10-strategies/ml-to-strategy-selection)  
+- [strategy-engine.md](strategy-engine)  
+- [objective-functions.md](objective-functions)  
+- [ml-to-strategy-selection.md](ml-to-strategy-selection)  

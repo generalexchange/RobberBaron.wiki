@@ -1,4 +1,4 @@
-# Case Study: Cash-Secured Put
+﻿# Case Study: Cash-Secured Put
 
 > **Status:** RESEARCH narrative  
 > **As of:** documentation pass 2026-09
@@ -53,4 +53,4 @@ Report P&L and capital path including assignment scenarios. Yield-only tables ar
 
 ## CONCLUSION
 
-Cash-secured puts are **contingent long inventory** plus short put convexity—not a savings account. See [`../10-strategies/cash-secured-put.md`](../10-strategies/cash-secured-put.md).
+Cash-secured puts are **contingent long inventory** plus short put convexity—not a savings account. See [`../10-strategies/cash-secured-put.md`](10-strategies/cash-secured-put).

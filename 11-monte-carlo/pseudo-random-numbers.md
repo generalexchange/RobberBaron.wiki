@@ -57,7 +57,7 @@ A PRNG is a map \(x_{n+1}=f(x_n)\) on a finite state space, with output function
 
 For Monte Carlo CLTs, we treat outputs as i.i.d. samples from the target—an approximation whose quality depends on the generator and dimension.
 
-Quasi-Monte Carlo replaces randomness with low-discrepancy sequences—see [quasi-monte-carlo.md](11-monte-carlo/quasi-monte-carlo)—still often **randomized** for error estimation.
+Quasi-Monte Carlo replaces randomness with low-discrepancy sequences—see [quasi-monte-carlo.md](quasi-monte-carlo)—still often **randomized** for error estimation.
 
 ---
 
@@ -86,9 +86,9 @@ Reproducible noise ≠ profitability.
 
 ## Related
 
-- [quasi-monte-carlo.md](11-monte-carlo/quasi-monte-carlo)  
-- [parallel-simulation.md](11-monte-carlo/parallel-simulation)  
-- [gpu-simulation.md](11-monte-carlo/gpu-simulation)  
-- [path-generation.md](11-monte-carlo/path-generation)  
-- [../16-research/deterministic-research.md](../16-research/deterministic-research.md)  
-- [monte-carlo-overview.md](11-monte-carlo/monte-carlo-overview)  
+- [quasi-monte-carlo.md](quasi-monte-carlo)  
+- [parallel-simulation.md](parallel-simulation)  
+- [gpu-simulation.md](gpu-simulation)  
+- [path-generation.md](path-generation)  
+- [../16-research/deterministic-research.md](16-research/deterministic-research)  
+- [monte-carlo-overview.md](monte-carlo-overview)  

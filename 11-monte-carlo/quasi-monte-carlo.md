@@ -86,9 +86,9 @@ Even spacing in the cube ≠ profitability.
 
 ## Related
 
-- [pseudo-random-numbers.md](11-monte-carlo/pseudo-random-numbers)  
-- [variance-reduction.md](11-monte-carlo/variance-reduction)  
-- [stratified-sampling.md](11-monte-carlo/stratified-sampling)  
-- [path-generation.md](11-monte-carlo/path-generation)  
-- [convergence.md](11-monte-carlo/convergence)  
-- [monte-carlo-overview.md](11-monte-carlo/monte-carlo-overview)  
+- [pseudo-random-numbers.md](pseudo-random-numbers)  
+- [variance-reduction.md](variance-reduction)  
+- [stratified-sampling.md](stratified-sampling)  
+- [path-generation.md](path-generation)  
+- [convergence.md](convergence)  
+- [monte-carlo-overview.md](monte-carlo-overview)  

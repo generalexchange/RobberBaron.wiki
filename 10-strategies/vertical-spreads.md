@@ -68,4 +68,4 @@ Enumerate strikes from forecast quantiles; MC with jumps; compare debit vs credi
 
 ## Related
 
-- [iron-condor.md](10-strategies/iron-condor) · [butterfly.md](10-strategies/butterfly) · [multi-leg-strategies.md](10-strategies/multi-leg-strategies)  
+- [iron-condor.md](iron-condor) · [butterfly.md](butterfly) · [multi-leg-strategies.md](multi-leg-strategies)  

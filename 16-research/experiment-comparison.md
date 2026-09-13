@@ -2,7 +2,7 @@
 
 > **Status:** RESEARCH / PLANNED. Implementation status: **PLANNED**.  
 > **Brand:** Robber Baron  
-> **Companions:** [`../15-model-validation/model-comparison.md`](../15-model-validation/model-comparison.md), [`experiment-registry.md`](16-research/experiment-registry)
+> **Companions:** [`../15-model-validation/model-comparison.md`](15-model-validation/model-comparison), [`experiment-registry.md`](experiment-registry)
 
 ---
 
@@ -36,8 +36,8 @@ Comparable estimators require common \(P\) or a transport map \(P_1\to P_2\) doc
 
 ## Related pages
 
-- [`benchmark-suite.md`](16-research/benchmark-suite)  
-- [`research-lineage.md`](16-research/research-lineage)  
+- [`benchmark-suite.md`](benchmark-suite)  
+- [`research-lineage.md`](research-lineage)  
 
 ---
 

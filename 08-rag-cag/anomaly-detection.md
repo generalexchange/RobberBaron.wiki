@@ -2,7 +2,7 @@
 
 > **Status:** RESEARCH / PLANNED. Implementation status: **PLANNED**.
 >
-> Brand: **Robber Baron**. Companions: [`similarity-search.md`](08-rag-cag/similarity-search), [`association-clustering.md`](08-rag-cag/association-clustering), [`../07-financial-machine-learning/feature-drift.md`](../07-financial-machine-learning/feature-drift.md), [`../04-statistics/robust-statistics.md`](../04-statistics/robust-statistics.md), [`../03-market-data/tick-data.md`](../03-market-data/tick-data.md), [`document-processing.md`](08-rag-cag/document-processing).
+> Brand: **Robber Baron**. Companions: [`similarity-search.md`](similarity-search), [`association-clustering.md`](association-clustering), [`../07-financial-machine-learning/feature-drift.md`](07-financial-machine-learning/feature-drift), [`../04-statistics/robust-statistics.md`](04-statistics/robust-statistics), [`../03-market-data/tick-data.md`](03-market-data/tick-data), [`document-processing.md`](document-processing).
 
 ---
 
@@ -71,9 +71,9 @@ Score \(a(x)\) high means atypical under model \(P_{\mathrm{ref}}\). Density-lev
 
 ## Related pages
 
-- [`../02-floppydisk/data-quality.md`](../02-floppydisk/data-quality.md)  
-- [`llm-role.md`](08-rag-cag/llm-role)  
-- [`../07-financial-machine-learning/model-drift.md`](../07-financial-machine-learning/model-drift.md)  
+- [`../02-floppydisk/data-quality.md`](02-floppydisk/data-quality)  
+- [`llm-role.md`](llm-role)  
+- [`../07-financial-machine-learning/model-drift.md`](07-financial-machine-learning/model-drift)  
 
 ---
 

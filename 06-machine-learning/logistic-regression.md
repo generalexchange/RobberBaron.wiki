@@ -2,7 +2,7 @@
 
 > **Status:** RESEARCH / PLANNED. Implementation status: **PLANNED**.
 >
-> Brand: **Robber Baron**. Companions: [`classification.md`](06-machine-learning/classification), [`ridge.md`](06-machine-learning/ridge), [`lasso.md`](06-machine-learning/lasso), [`../04-statistics/regression.md`](../04-statistics/regression.md), [`../07-financial-machine-learning/calibration.md`](../07-financial-machine-learning/calibration.md).
+> Brand: **Robber Baron**. Companions: [`classification.md`](classification), [`ridge.md`](ridge), [`lasso.md`](lasso), [`../04-statistics/regression.md`](04-statistics/regression), [`../07-financial-machine-learning/calibration.md`](07-financial-machine-learning/calibration).
 
 ---
 
@@ -87,9 +87,9 @@ Low; scales to large \(n\) with SGD.
 
 ## Related pages
 
-- [`naive-bayes.md`](06-machine-learning/naive-bayes)  
-- [`svm.md`](06-machine-learning/svm)  
-- [`../07-financial-machine-learning/probability-forecasting.md`](../07-financial-machine-learning/probability-forecasting.md)  
+- [`naive-bayes.md`](naive-bayes)  
+- [`svm.md`](svm)  
+- [`../07-financial-machine-learning/probability-forecasting.md`](07-financial-machine-learning/probability-forecasting)  
 
 ---
 

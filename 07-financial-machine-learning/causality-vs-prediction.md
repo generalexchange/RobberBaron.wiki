@@ -2,7 +2,7 @@
 
 > **Status:** RESEARCH / PLANNED. Implementation status: **PLANNED** (guidance & claim labeling—not a full causal engine).
 >
-> Brand: **Robber Baron**. Companions: [`../04-statistics/conditional-probability.md`](../04-statistics/conditional-probability.md), [`../04-statistics/regression.md`](../04-statistics/regression.md), [`features.md`](07-financial-machine-learning/features), [`../00-overview/philosophy.md`](../00-overview/philosophy.md).
+> Brand: **Robber Baron**. Companions: [`../04-statistics/conditional-probability.md`](04-statistics/conditional-probability), [`../04-statistics/regression.md`](04-statistics/regression), [`features.md`](features), [`../00-overview/philosophy.md`](00-overview/philosophy).
 
 ---
 
@@ -25,7 +25,7 @@ Most trading systems need good predictions under the world’s natural measure. 
 | Execution impact | Causal / structural microstructure models |
 
 > **WARNING**
-> Feature importance rankings are not causal discoveries ([`feature-importance.md`](07-financial-machine-learning/feature-importance)).
+> Feature importance rankings are not causal discoveries ([`feature-importance.md`](feature-importance)).
 
 Pearl-style DAGs and potential outcomes (Imbens/Rubin name-level) are RESEARCH tools when interventions matter—not required decorations on every forecast model.
 
@@ -47,8 +47,8 @@ Associational: \(P(Y\mid X)\). Causal: \(P(Y\mid do(X))\). Equal only under spec
 
 ## Related pages
 
-- [`reinforcement-learning.md`](07-financial-machine-learning/reinforcement-learning)  
-- [`../08-rag-cag/llm-role.md`](../08-rag-cag/llm-role.md)  
+- [`reinforcement-learning.md`](reinforcement-learning)  
+- [`../08-rag-cag/llm-role.md`](08-rag-cag/llm-role)  
 
 ---
 

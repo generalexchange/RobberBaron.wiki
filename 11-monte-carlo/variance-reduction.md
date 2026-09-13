@@ -23,11 +23,11 @@ Think of it as better laboratory optics: you see the model’s expectation more 
 
 | Method | Idea | Doc |
 |--------|------|-----|
-| Antithetic | Pair \(Z\) with \(-Z\) | [antithetic-variates.md](11-monte-carlo/antithetic-variates) |
-| Control variate | Subtract known-mean cousin | [control-variates.md](11-monte-carlo/control-variates) |
-| Stratification | Force coverage of strata | [stratified-sampling.md](11-monte-carlo/stratified-sampling) |
-| Importance sampling | Tilt to rare regions | [importance-sampling.md](11-monte-carlo/importance-sampling) |
-| LHS / QMC | Space-filling designs | [latin-hypercube.md](11-monte-carlo/latin-hypercube), [quasi-monte-carlo.md](11-monte-carlo/quasi-monte-carlo) |
+| Antithetic | Pair \(Z\) with \(-Z\) | [antithetic-variates.md](antithetic-variates) |
+| Control variate | Subtract known-mean cousin | [control-variates.md](control-variates) |
+| Stratification | Force coverage of strata | [stratified-sampling.md](stratified-sampling) |
+| Importance sampling | Tilt to rare regions | [importance-sampling.md](importance-sampling) |
+| LHS / QMC | Space-filling designs | [latin-hypercube.md](latin-hypercube), [quasi-monte-carlo.md](quasi-monte-carlo) |
 
 ### Lab policy (PLANNED)
 
@@ -88,10 +88,10 @@ Verification of VR efficiency ≠ profitability.
 
 ## Related
 
-- [antithetic-variates.md](11-monte-carlo/antithetic-variates)  
-- [control-variates.md](11-monte-carlo/control-variates)  
-- [stratified-sampling.md](11-monte-carlo/stratified-sampling)  
-- [importance-sampling.md](11-monte-carlo/importance-sampling)  
-- [quasi-monte-carlo.md](11-monte-carlo/quasi-monte-carlo)  
-- [convergence.md](11-monte-carlo/convergence)  
-- [monte-carlo-overview.md](11-monte-carlo/monte-carlo-overview)  
+- [antithetic-variates.md](antithetic-variates)  
+- [control-variates.md](control-variates)  
+- [stratified-sampling.md](stratified-sampling)  
+- [importance-sampling.md](importance-sampling)  
+- [quasi-monte-carlo.md](quasi-monte-carlo)  
+- [convergence.md](convergence)  
+- [monte-carlo-overview.md](monte-carlo-overview)  

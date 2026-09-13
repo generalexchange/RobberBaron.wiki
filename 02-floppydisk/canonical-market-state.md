@@ -91,6 +91,6 @@ Two CMS objects with the same timestamps but different `policy_version` are **di
 
 ## 5. Related
 
-- [data-layer.md](02-floppydisk/data-layer)  
-- [point-in-time-data.md](02-floppydisk/point-in-time-data)  
-- [../03-market-data/corporate-actions.md](../03-market-data/corporate-actions.md)  
+- [data-layer.md](data-layer)  
+- [point-in-time-data.md](point-in-time-data)  
+- [../03-market-data/corporate-actions.md](03-market-data/corporate-actions)  

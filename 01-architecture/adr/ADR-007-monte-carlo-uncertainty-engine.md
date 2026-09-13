@@ -27,9 +27,9 @@ Options and strategy payoffs are nonlinear. Point forecasts hide the questions t
 ### Mitigations
 
 - Document variance / convergence checks in research results  
-- Rust acceleration when measured ([ADR-005](01-architecture/adr/ADR-005-rust-for-performance-sim))  
+- Rust acceleration when measured ([ADR-005](ADR-005-rust-for-performance-sim))  
 
 ## Related
 
-- [../computation-flow.md](../computation-flow.md)  
-- [ADR-008](01-architecture/adr/ADR-008-ml-as-forecast-not-trade-oracle)  
+- [../computation-flow.md](computation-flow)  
+- [ADR-008](ADR-008-ml-as-forecast-not-trade-oracle)  

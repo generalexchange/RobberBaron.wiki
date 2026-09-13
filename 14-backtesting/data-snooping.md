@@ -2,7 +2,7 @@
 
 > **Status:** RESEARCH / PLANNED. Implementation status: **PLANNED**.  
 > **Brand:** Robber Baron  
-> **Companions:** [`selection-bias.md`](14-backtesting/selection-bias), [`overfitting.md`](14-backtesting/overfitting), [`../07-financial-machine-learning/multiple-testing.md`](../07-financial-machine-learning/multiple-testing.md)
+> **Companions:** [`selection-bias.md`](selection-bias), [`overfitting.md`](overfitting), [`../07-financial-machine-learning/multiple-testing.md`](07-financial-machine-learning/multiple-testing)
 
 ---
 
@@ -60,8 +60,8 @@ Let \(T_{(1)}\) be the max test statistic. Under a global null, \(P(T_{(1)} > c)
 
 ## Related pages
 
-- [`../15-model-validation/statistical-significance.md`](../15-model-validation/statistical-significance.md)  
-- [`walk-forward.md`](14-backtesting/walk-forward)  
+- [`../15-model-validation/statistical-significance.md`](15-model-validation/statistical-significance)  
+- [`walk-forward.md`](walk-forward)  
 
 ---
 

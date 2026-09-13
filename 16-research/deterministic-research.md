@@ -2,7 +2,7 @@
 
 > **Status:** RESEARCH / PLANNED. Implementation status: **PLANNED**.  
 > **Brand:** Robber Baron  
-> **Companions:** [`reproducibility.md`](16-research/reproducibility), [`../11-monte-carlo/pseudo-random-numbers.md`](../11-monte-carlo/pseudo-random-numbers.md), [`../15-model-validation/numerical-accuracy.md`](../15-model-validation/numerical-accuracy.md)
+> **Companions:** [`reproducibility.md`](reproducibility), [`../11-monte-carlo/pseudo-random-numbers.md`](11-monte-carlo/pseudo-random-numbers), [`../15-model-validation/numerical-accuracy.md`](15-model-validation/numerical-accuracy)
 
 ---
 
@@ -39,8 +39,8 @@ A computation is deterministic if it is a pure function of \((c,d,s,\mathrm{env}
 
 ## Related pages
 
-- [`performance-engineering.md`](16-research/performance-engineering)  
-- [`error-handling.md`](16-research/error-handling)  
+- [`performance-engineering.md`](performance-engineering)  
+- [`error-handling.md`](error-handling)  
 
 ---
 

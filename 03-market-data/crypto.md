@@ -69,6 +69,6 @@ Dead coins, delisted pairs, and failed venues matter. Terminal â€œtop N by capâ€
 
 ## 5. Related
 
-- [market-microstructure.md](03-market-data/market-microstructure)  
-- [futures.md](03-market-data/futures)  
-- [../02-floppydisk/historical-data.md](../02-floppydisk/historical-data.md)  
+- [market-microstructure.md](market-microstructure)  
+- [futures.md](futures)  
+- [../02-floppydisk/historical-data.md](02-floppydisk/historical-data)  

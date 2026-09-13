@@ -68,5 +68,5 @@ Inventory and crop reports are classic look-ahead traps: aligning to “week end
 
 ## 5. Related
 
-- [futures.md](03-market-data/futures)  
-- [../02-floppydisk/point-in-time-data.md](../02-floppydisk/point-in-time-data.md)  
+- [futures.md](futures)  
+- [../02-floppydisk/point-in-time-data.md](02-floppydisk/point-in-time-data)  

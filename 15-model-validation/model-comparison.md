@@ -2,7 +2,7 @@
 
 > **Status:** RESEARCH / PLANNED. Implementation status: **PLANNED**.  
 > **Brand:** Robber Baron  
-> **Companions:** [`baselines.md`](15-model-validation/baselines), [`statistical-significance.md`](15-model-validation/statistical-significance), [`model-complexity.md`](15-model-validation/model-complexity)
+> **Companions:** [`baselines.md`](baselines), [`statistical-significance.md`](statistical-significance), [`model-complexity.md`](model-complexity)
 
 ---
 
@@ -50,8 +50,8 @@ Diebold–Mariano-type tests, reality check / SPA-style multiple model tests, an
 
 ## Related pages
 
-- [`../16-research/experiment-comparison.md`](../16-research/experiment-comparison.md)  
-- [`verification.md`](15-model-validation/verification)  
+- [`../16-research/experiment-comparison.md`](16-research/experiment-comparison)  
+- [`verification.md`](verification)  
 
 ---
 

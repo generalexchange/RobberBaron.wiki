@@ -2,7 +2,7 @@
 
 > **Status:** RESEARCH / PLANNED. Implementation status: **PLANNED**.  
 > **Brand:** Robber Baron  
-> **Companions:** [`reproducibility.md`](15-model-validation/reproducibility), [`../16-research/deterministic-research.md`](../16-research/deterministic-research.md), [`../11-monte-carlo/convergence.md`](../11-monte-carlo/convergence.md)
+> **Companions:** [`reproducibility.md`](reproducibility), [`../16-research/deterministic-research.md`](16-research/deterministic-research), [`../11-monte-carlo/convergence.md`](11-monte-carlo/convergence)
 
 ---
 
@@ -45,8 +45,8 @@ Let \(u^\star\) be the mathematical target and \(\hat u_h\) the numerical approx
 
 ## Related pages
 
-- [`verification-tests.md`](15-model-validation/verification-tests)  
-- [`../01-architecture/python-rust-coreml.md`](../01-architecture/python-rust-coreml.md)  
+- [`verification-tests.md`](verification-tests)  
+- [`../01-architecture/python-rust-coreml.md`](01-architecture/python-rust-coreml)  
 
 ---
 

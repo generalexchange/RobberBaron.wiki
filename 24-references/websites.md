@@ -1,4 +1,4 @@
-# Websites & Official Documentation
+﻿# Websites & Official Documentation
 
 > **As of:** documentation pass 2026-09  
 > Label: OFFICIAL-DOCUMENTATION unless noted.

@@ -295,10 +295,10 @@ See `../03-market-data/` for textbook treatments.
 
 ## 6. Related documents
 
-- [architecture.md](01-architecture/architecture) — master paper  
-- [data-flow.md](01-architecture/data-flow) — data movement  
-- [computation-flow.md](01-architecture/computation-flow) — compute movement  
-- [service-boundaries.md](01-architecture/service-boundaries) — ownership lines  
+- [architecture.md](architecture) — master paper  
+- [data-flow.md](data-flow) — data movement  
+- [computation-flow.md](computation-flow) — compute movement  
+- [service-boundaries.md](service-boundaries) — ownership lines  
 
 ---
 

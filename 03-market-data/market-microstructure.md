@@ -77,6 +77,6 @@ Until then, Robber Baron should use conservative cost models and wide uncertaint
 
 ## 5. Related
 
-- [order-flow.md](03-market-data/order-flow)  
-- [tick-data.md](03-market-data/tick-data)  
-- [bars.md](03-market-data/bars)  
+- [order-flow.md](order-flow)  
+- [tick-data.md](tick-data)  
+- [bars.md](bars)  

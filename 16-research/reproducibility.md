@@ -2,7 +2,7 @@
 
 > **Status:** RESEARCH / PLANNED. Implementation status: **PLANNED**.  
 > **Brand:** Robber Baron  
-> **Companions:** [`../15-model-validation/reproducibility.md`](../15-model-validation/reproducibility.md), [`deterministic-research.md`](16-research/deterministic-research), [`research-hardware.md`](16-research/research-hardware)
+> **Companions:** [`../15-model-validation/reproducibility.md`](15-model-validation/reproducibility), [`deterministic-research.md`](deterministic-research), [`research-hardware.md`](research-hardware)
 
 ---
 
@@ -37,8 +37,8 @@ See validation companion; practice implements \(R(c,d,s)\) repeatedly under CI.
 
 ## Related pages
 
-- [`computational-provenance.md`](16-research/computational-provenance)  
-- [`performance-benchmarking.md`](16-research/performance-benchmarking)  
+- [`computational-provenance.md`](computational-provenance)  
+- [`performance-benchmarking.md`](performance-benchmarking)  
 
 ---
 

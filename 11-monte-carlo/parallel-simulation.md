@@ -77,7 +77,7 @@ Nested estimators \(\mathbb{E}[\phi(\mathbb{E}[g\mid\theta])]\) need careful par
 - Parallel path engine on local research hardware and optional remote workers.  
 - Deterministic stream assignment tied to experiment IDs.  
 - Correct distributed reducers for mean, variance, histograms, ES.  
-- Pair with [gpu-simulation.md](11-monte-carlo/gpu-simulation) and [monte-carlo-performance.md](11-monte-carlo/monte-carlo-performance).
+- Pair with [gpu-simulation.md](gpu-simulation) and [monte-carlo-performance.md](monte-carlo-performance).
 
 Parallel speedups ≠ profitability.
 
@@ -85,9 +85,9 @@ Parallel speedups ≠ profitability.
 
 ## Related
 
-- [gpu-simulation.md](11-monte-carlo/gpu-simulation)  
-- [pseudo-random-numbers.md](11-monte-carlo/pseudo-random-numbers)  
-- [monte-carlo-performance.md](11-monte-carlo/monte-carlo-performance)  
-- [path-generation.md](11-monte-carlo/path-generation)  
-- [confidence-intervals.md](11-monte-carlo/confidence-intervals)  
-- [monte-carlo-overview.md](11-monte-carlo/monte-carlo-overview)  
+- [gpu-simulation.md](gpu-simulation)  
+- [pseudo-random-numbers.md](pseudo-random-numbers)  
+- [monte-carlo-performance.md](monte-carlo-performance)  
+- [path-generation.md](path-generation)  
+- [confidence-intervals.md](confidence-intervals)  
+- [monte-carlo-overview.md](monte-carlo-overview)  

@@ -68,9 +68,9 @@ Illustrative artifact names only—**no** conversion pipeline exists yet.
 
 ## Related docs
 
-- [`../01-architecture/adr/ADR-006-coreml-local-deploy.md`](../01-architecture/adr/ADR-006-coreml-local-deploy.md)  
-- [python.md](19-developer/python), [quality-gates.md](19-developer/quality-gates)  
-- [`../07-financial-machine-learning/`](../07-financial-machine-learning/)  
+- [`../01-architecture/adr/ADR-006-coreml-local-deploy.md`](01-architecture/adr/ADR-006-coreml-local-deploy)  
+- [python.md](python), [quality-gates.md](quality-gates)  
+- [`../07-financial-machine-learning/`](07-financial-machine-learning/)  
 
 ---
 

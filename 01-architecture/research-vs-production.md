@@ -59,7 +59,7 @@ Research is where ideas are born, tortured, and either killed or promoted. Flexi
 - “It works on my laptop CSV” is not a promotion criterion.  
 - Research may prototype features that never ship — but prototypes that *do* ship need definition hashes.
 
-> **Decision intent:** [ADR-004](01-architecture/adr/ADR-004-python-for-research).
+> **Decision intent:** [ADR-004](adr/ADR-004-python-for-research).
 
 ---
 
@@ -85,7 +85,7 @@ Production serves promoted recipes under latency, availability, and audit constr
 - Production may refuse a research model that cannot meet latency **or** cannot prove PIT safety.  
 - “We rewrote it in Rust, trust us” without parity tests is a production incident waiting for a calendar date.
 
-> **Decision intent:** [ADR-005](01-architecture/adr/ADR-005-rust-for-performance-sim).
+> **Decision intent:** [ADR-005](adr/ADR-005-rust-for-performance-sim).
 
 ---
 
@@ -99,8 +99,8 @@ Core ML is **not** the research environment and **not** the system of record for
 | Constraint | Conversion fidelity measured against reference outputs |
 | Non-role | Training authority; numerical oracle for Greeks/MC |
 
-> **Decision intent:** [ADR-006](01-architecture/adr/ADR-006-coreml-local-deploy).  
-> Details: [python-rust-coreml.md](01-architecture/python-rust-coreml).
+> **Decision intent:** [ADR-006](adr/ADR-006-coreml-local-deploy).  
+> Details: [python-rust-coreml.md](python-rust-coreml).
 
 ---
 
@@ -159,11 +159,11 @@ flowchart TB
 
 ## 8. Related documents
 
-- [python-rust-coreml.md](01-architecture/python-rust-coreml)  
-- [computation-flow.md](01-architecture/computation-flow)  
-- [service-boundaries.md](01-architecture/service-boundaries)  
-- [adr/ADR-009-point-in-time-data.md](01-architecture/adr/ADR-009-point-in-time-data)  
-- [adr/ADR-010-walk-forward-validation.md](01-architecture/adr/ADR-010-walk-forward-validation)  
+- [python-rust-coreml.md](python-rust-coreml)  
+- [computation-flow.md](computation-flow)  
+- [service-boundaries.md](service-boundaries)  
+- [adr/ADR-009-point-in-time-data.md](adr/ADR-009-point-in-time-data)  
+- [adr/ADR-010-walk-forward-validation.md](adr/ADR-010-walk-forward-validation)  
 
 ---
 

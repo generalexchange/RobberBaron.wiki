@@ -1,4 +1,4 @@
-# Repositories of Interest
+﻿# Repositories of Interest
 
 > **As of:** documentation pass 2026-09  
 > Studying a repository ≠ vendoring it. Check LICENSE on the commit you pin.

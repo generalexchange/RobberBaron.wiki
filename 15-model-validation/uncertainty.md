@@ -2,7 +2,7 @@
 
 > **Status:** RESEARCH / PLANNED. Implementation status: **PLANNED**.  
 > **Brand:** Robber Baron  
-> **Companions:** [`confidence.md`](15-model-validation/confidence), [`calibration.md`](15-model-validation/calibration), [`../11-monte-carlo/monte-carlo-overview.md`](../11-monte-carlo/monte-carlo-overview.md)
+> **Companions:** [`confidence.md`](confidence), [`calibration.md`](calibration), [`../11-monte-carlo/monte-carlo-overview.md`](11-monte-carlo/monte-carlo-overview)
 
 ---
 
@@ -59,8 +59,8 @@ p(y\mid\mathrm{data}) = \int p(y\mid\theta,\mathcal{M})\,d\pi(\theta,\mathcal{M}
 
 ## Related pages
 
-- [`../04-statistics/bayesian-statistics.md`](../04-statistics/bayesian-statistics.md)  
-- [`../01-architecture/adr/ADR-007-monte-carlo-uncertainty-engine.md`](../01-architecture/adr/ADR-007-monte-carlo-uncertainty-engine.md)  
+- [`../04-statistics/bayesian-statistics.md`](04-statistics/bayesian-statistics)  
+- [`../01-architecture/adr/ADR-007-monte-carlo-uncertainty-engine.md`](01-architecture/adr/ADR-007-monte-carlo-uncertainty-engine)  
 
 ---
 

@@ -2,7 +2,7 @@
 
 > **Status:** RESEARCH / PLANNED. Implementation status: **PLANNED**.
 >
-> Brand: **Robber Baron**. Companions: [`feature-selection.md`](06-machine-learning/feature-selection), [`ensembles.md`](06-machine-learning/ensembles), [`../05-time-series/forecasting.md`](../05-time-series/forecasting.md), [`../07-financial-machine-learning/purged-cv.md`](../07-financial-machine-learning/purged-cv.md), [`../07-financial-machine-learning/multiple-testing.md`](../07-financial-machine-learning/multiple-testing.md).
+> Brand: **Robber Baron**. Companions: [`feature-selection.md`](feature-selection), [`ensembles.md`](ensembles), [`../05-time-series/forecasting.md`](05-time-series/forecasting), [`../07-financial-machine-learning/purged-cv.md`](07-financial-machine-learning/purged-cv), [`../07-financial-machine-learning/multiple-testing.md`](07-financial-machine-learning/multiple-testing).
 
 ---
 
@@ -37,7 +37,7 @@ Outer loop: test eras. Inner loop: hyperparams. Never tune on outer test. See AD
 
 AIC/BIC approximate predictive criteria under i.i.d.-ish assumptions—useful clues, insufficient for markets. Cross-validation estimates risk; purged CV adapts to overlapping labels (López de Prado methodological emphasis—conceptual citation).
 
-False discovery control when many models searched ([`../07-financial-machine-learning/multiple-testing.md`](../07-financial-machine-learning/multiple-testing.md)).
+False discovery control when many models searched ([`../07-financial-machine-learning/multiple-testing.md`](07-financial-machine-learning/multiple-testing)).
 
 ---
 
@@ -54,8 +54,8 @@ False discovery control when many models searched ([`../07-financial-machine-lea
 
 ## Related pages
 
-- [`feature-selection.md`](06-machine-learning/feature-selection)  
-- [`../07-financial-machine-learning/overfitting.md`](../07-financial-machine-learning/overfitting.md)  
+- [`feature-selection.md`](feature-selection)  
+- [`../07-financial-machine-learning/overfitting.md`](07-financial-machine-learning/overfitting)  
 
 ---
 

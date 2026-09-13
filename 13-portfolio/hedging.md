@@ -45,6 +45,6 @@ Minimum-variance hedge ratio \(h^\star=\mathrm{Cov}(\Pi,H)/\mathrm{Var}(H)\) for
 
 ## Related
 
-- [../10-strategies/protective-put.md](../10-strategies/protective-put.md)  
-- [../10-strategies/collars.md](../10-strategies/collars.md)  
-- [rebalancing.md](13-portfolio/rebalancing)  
+- [../10-strategies/protective-put.md](10-strategies/protective-put)  
+- [../10-strategies/collars.md](10-strategies/collars)  
+- [rebalancing.md](rebalancing)  

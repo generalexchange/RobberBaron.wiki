@@ -2,7 +2,7 @@
 
 > **Status:** RESEARCH / PLANNED. Implementation status: **PLANNED**.
 >
-> Brand: **Robber Baron**. Companions: [`logistic-regression.md`](06-machine-learning/logistic-regression), [`supervised-learning.md`](06-machine-learning/supervised-learning), [`../07-financial-machine-learning/labels.md`](../07-financial-machine-learning/labels.md), [`../07-financial-machine-learning/calibration.md`](../07-financial-machine-learning/calibration.md), [`../07-financial-machine-learning/probability-forecasting.md`](../07-financial-machine-learning/probability-forecasting.md).
+> Brand: **Robber Baron**. Companions: [`logistic-regression.md`](logistic-regression), [`supervised-learning.md`](supervised-learning), [`../07-financial-machine-learning/labels.md`](07-financial-machine-learning/labels), [`../07-financial-machine-learning/calibration.md`](07-financial-machine-learning/calibration), [`../07-financial-machine-learning/probability-forecasting.md`](07-financial-machine-learning/probability-forecasting).
 
 ---
 
@@ -57,9 +57,9 @@ Confusion matrices, ROC/PR—PR more informative under rarity. Still secondary t
 
 ## Related pages
 
-- [`regression.md`](06-machine-learning/regression)  
-- [`naive-bayes.md`](06-machine-learning/naive-bayes)  
-- [`random-forests.md`](06-machine-learning/random-forests)  
+- [`regression.md`](regression)  
+- [`naive-bayes.md`](naive-bayes)  
+- [`random-forests.md`](random-forests)  
 
 ---
 

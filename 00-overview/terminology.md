@@ -4,7 +4,7 @@
 >
 > **Brand:** Prose uses **Robber Baron** (two words). Identifiers may use `RobberBaron` / `robber_baron`. Never “Robert Baron.”
 >
-> If two docs disagree on a term, **this file wins** unless [`current-state.md`](00-overview/current-state) says a capability does not exist yet (status labels always win over aspirational tone).
+> If two docs disagree on a term, **this file wins** unless [`current-state.md`](current-state) says a capability does not exist yet (status labels always win over aspirational tone).
 
 ---
 
@@ -155,7 +155,7 @@ Historical simulation of a strategy under a protocol on past data. A backtest is
 
 The battery of checks that decide claim maturity: holdout evaluation, walk-forward, leakage tests, baseline comparisons, calibration diagnostics, economic significance after costs, reproducibility.
 
-**Validated** is a status, not a vibe. See [`philosophy.md`](00-overview/philosophy).
+**Validated** is a status, not a vibe. See [`philosophy.md`](philosophy).
 
 ### Baseline
 
@@ -215,7 +215,7 @@ The archived bundle that makes a claim reproducible and reviewable:
 
 **code + data references + model + config + seed + environment + metrics + protocol.**
 
-See [`research-methodology.md`](00-overview/research-methodology).
+See [`research-methodology.md`](research-methodology).
 
 ### Provenance
 
@@ -231,7 +231,7 @@ Metadata tracing how an artifact was produced (versions, hashes, timestamps, ups
 
 ### Robber Baron
 
-This product / repository’s intended quantitative engine: ML + Monte Carlo research transforming upstream data/context into validated research outputs. **Almost nothing IMPLEMENTED yet**—see [`current-state.md`](00-overview/current-state).
+This product / repository’s intended quantitative engine: ML + Monte Carlo research transforming upstream data/context into validated research outputs. **Almost nothing IMPLEMENTED yet**—see [`current-state.md`](current-state).
 
 ### GS Quant (reference only)
 

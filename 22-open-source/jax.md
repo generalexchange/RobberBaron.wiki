@@ -59,7 +59,7 @@ Potential RB niches: custom scoring rules, differentiable simulations (carefully
 
 - **Commonly cited:** Apache-2.0.
 - Verify NOTICE/LICENSE on pin; track XLA/toolchain terms when distributing.
-- See [license-analysis.md](22-open-source/license-analysis).
+- See [license-analysis.md](license-analysis).
 
 ---
 
@@ -113,7 +113,7 @@ Use JAX only for small pure functions where autograd clearly helps (e.g., calibr
 
 **Experimental / selective.** High intellectual leverage; not assumed in the default stack slogan.
 
-Related: [pytorch.md](22-open-source/pytorch), [numpy.md](22-open-source/numpy), [`../11-monte-carlo/`](../11-monte-carlo/).
+Related: [pytorch.md](pytorch), [numpy.md](numpy), [`../11-monte-carlo/`](11-monte-carlo/).
 
 ---
 

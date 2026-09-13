@@ -93,8 +93,8 @@ Verification of VaR pipelines ≠ profitability.
 
 ## Related
 
-- [cvar.md](12-risk/cvar)  
-- [expected-shortfall.md](12-risk/expected-shortfall)  
-- [tail-risk.md](12-risk/tail-risk)  
-- [../11-monte-carlo/confidence-intervals.md](../11-monte-carlo/confidence-intervals.md)  
-- [risk-overview.md](12-risk/risk-overview)  
+- [cvar.md](cvar)  
+- [expected-shortfall.md](expected-shortfall)  
+- [tail-risk.md](tail-risk)  
+- [../11-monte-carlo/confidence-intervals.md](11-monte-carlo/confidence-intervals)  
+- [risk-overview.md](risk-overview)  

@@ -37,7 +37,7 @@ Which *public, open-source* design habits in GS Quant should influence Robber Ba
 | PyData / QuantLib ecosystem | How GS Quant sits on shared OSS | “We are equivalent because both use NumPy” rhetoric |
 
 > **NOTE**
-> If a workflow needs platform login, it is **out of scope** for Robber Baron documentation study. See [gs-quant-installation-study.md](22-open-source/gs-quant-installation-study).
+> If a workflow needs platform login, it is **out of scope** for Robber Baron documentation study. See [gs-quant-installation-study.md](gs-quant-installation-study).
 
 ---
 
@@ -129,7 +129,7 @@ See also ADR-003 (general exchange downstream) and ADR-002 (Robber Baron owns qu
 
 **Robber Baron application:**
 
-- Prefer permissive, well-documented licenses in the core ([license-analysis.md](22-open-source/license-analysis)).
+- Prefer permissive, well-documented licenses in the core ([license-analysis.md](license-analysis)).
 - Record SBOM at release time (**PLANNED**).
 - Never confuse license permission with trademark permission to imply partnership.
 
@@ -159,8 +159,8 @@ See also ADR-003 (general exchange downstream) and ADR-002 (Robber Baron owns qu
 
 **Robber Baron application:**
 
-- Align glossary ([`../23-glossary/`](../23-glossary/)) with implementation names early.
-- Keep measure honesty: real-world \(P\) forecasts vs risk-neutral \(Q\) valuation ([`../09-options/risk-neutral-vs-real-world.md`](../09-options/risk-neutral-vs-real-world.md)).
+- Align glossary ([`../23-glossary/`](23-glossary/)) with implementation names early.
+- Keep measure honesty: real-world \(P\) forecasts vs risk-neutral \(Q\) valuation ([`../09-options/risk-neutral-vs-real-world.md`](09-options/risk-neutral-vs-real-world)).
 
 ---
 
@@ -190,7 +190,7 @@ See also ADR-003 (general exchange downstream) and ADR-002 (Robber Baron owns qu
 | Plotting / report helpers | Research reports | Optional later |
 | Session / platform auth | **None in RB core** | Firewall |
 
-Implementation map pointer: [`../19-developer/implementation-map.md`](../19-developer/implementation-map.md).
+Implementation map pointer: [`../19-developer/implementation-map.md`](19-developer/implementation-map).
 
 ---
 
@@ -215,7 +215,7 @@ NumPy/pandas/QuantLib/GS Quant/Robber Baron can coexist with clear ownership:
 
 ### Principle D — Open source without cosplay
 
-Participating in OSS tradition ([gs-quant-and-open-source-tradition.md](22-open-source/gs-quant-and-open-source-tradition)) means licenses, attribution, and honesty—not borrowed prestige.
+Participating in OSS tradition ([gs-quant-and-open-source-tradition.md](gs-quant-and-open-source-tradition)) means licenses, attribution, and honesty—not borrowed prestige.
 
 ---
 
@@ -224,7 +224,7 @@ Participating in OSS tradition ([gs-quant-and-open-source-tradition.md](22-open-
 1. Read public package layout and public docs only.  
 2. Map concepts → Robber Baron planned modules; write ADRs when implementing.  
 3. Re-verify LICENSE on each version bump.  
-4. Keep a firewall against proprietary sources and credentials ([gs-quant-installation-study.md](22-open-source/gs-quant-installation-study)).  
+4. Keep a firewall against proprietary sources and credentials ([gs-quant-installation-study.md](gs-quant-installation-study)).  
 5. When tempted to clone a feature, ask: *Does this serve forecast → MC → strategy → risk → validation?* If no, defer.  
 6. Record negative results: modules studied and rejected as poor fits.
 
@@ -262,13 +262,13 @@ Standing on open libraries is strength. Cosplaying an investment bank brand is n
 
 ## See also
 
-- [gs-quant.md](22-open-source/gs-quant)  
-- [gs-quant-and-open-source-tradition.md](22-open-source/gs-quant-and-open-source-tradition)  
-- [gs-quant-installation-study.md](22-open-source/gs-quant-installation-study)  
-- [quantlib.md](22-open-source/quantlib)  
-- [license-analysis.md](22-open-source/license-analysis)  
-- [`../01-architecture/adr/ADR-002-robber-baron-owns-quant-computation.md`](../01-architecture/adr/ADR-002-robber-baron-owns-quant-computation.md)  
-- [`../00-overview/philosophy.md`](../00-overview/philosophy.md)  
+- [gs-quant.md](gs-quant)  
+- [gs-quant-and-open-source-tradition.md](gs-quant-and-open-source-tradition)  
+- [gs-quant-installation-study.md](gs-quant-installation-study)  
+- [quantlib.md](quantlib)  
+- [license-analysis.md](license-analysis)  
+- [`../01-architecture/adr/ADR-002-robber-baron-owns-quant-computation.md`](01-architecture/adr/ADR-002-robber-baron-owns-quant-computation)  
+- [`../00-overview/philosophy.md`](00-overview/philosophy)  
 
 ---
 

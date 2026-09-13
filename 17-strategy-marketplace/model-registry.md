@@ -2,7 +2,7 @@
 
 > **Status:** RESEARCH / PLANNED. Implementation status: **PLANNED**.  
 > **Brand:** Robber Baron  
-> **Companions:** [`../15-model-validation/model-card-template.md`](../15-model-validation/model-card-template.md), [`model-lifecycle.md`](17-strategy-marketplace/model-lifecycle), [`../16-research/experiment-registry.md`](../16-research/experiment-registry.md)
+> **Companions:** [`../15-model-validation/model-card-template.md`](15-model-validation/model-card-template), [`model-lifecycle.md`](model-lifecycle), [`../16-research/experiment-registry.md`](16-research/experiment-registry)
 
 ---
 
@@ -22,7 +22,7 @@ The **model registry** catalogs model cards, versions, tiers, health, and licens
 - health  
 - license class  
 - inference endpoints or delivery mode (**PLANNED**)  
-- pricing refs ([`../18-compute-economics/model-pricing.md`](../18-compute-economics/model-pricing.md))  
+- pricing refs ([`../18-compute-economics/model-pricing.md`](18-compute-economics/model-pricing))  
 - lineage to experiments  
 
 > **WARNING**
@@ -38,8 +38,8 @@ Registry is an indexed set of immutable versions \(m_{i,v}\) with pointers to ev
 
 ## Related pages
 
-- [`verification.md`](17-strategy-marketplace/verification)  
-- [`auditability.md`](17-strategy-marketplace/auditability)  
+- [`verification.md`](verification)  
+- [`auditability.md`](auditability)  
 
 ---
 

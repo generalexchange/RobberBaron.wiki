@@ -68,6 +68,6 @@ Different interpolation and pillar choices change analytics. Robber Baron should
 
 ## 5. Related
 
-- [futures.md](03-market-data/futures)  
-- [fx.md](03-market-data/fx)  
-- [../02-floppydisk/point-in-time-data.md](../02-floppydisk/point-in-time-data.md)  
+- [futures.md](futures)  
+- [fx.md](fx)  
+- [../02-floppydisk/point-in-time-data.md](02-floppydisk/point-in-time-data)  

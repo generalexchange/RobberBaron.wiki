@@ -49,5 +49,5 @@ Integer contract constraints make this a mixed-integer problem—heuristics acce
 
 ## Related
 
-- [optimization.md](13-portfolio/optimization)  
-- [../12-risk/portfolio-risk.md](../12-risk/portfolio-risk.md)  
+- [optimization.md](optimization)  
+- [../12-risk/portfolio-risk.md](12-risk/portfolio-risk)  

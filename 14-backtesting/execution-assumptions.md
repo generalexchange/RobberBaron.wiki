@@ -2,7 +2,7 @@
 
 > **Status:** RESEARCH / PLANNED. Implementation status: **PLANNED**.  
 > **Brand:** Robber Baron  
-> **Companions:** [`execution-model.md`](14-backtesting/execution-model), [`event-driven-backtesting.md`](14-backtesting/event-driven-backtesting), [`slippage.md`](14-backtesting/slippage)
+> **Companions:** [`execution-model.md`](execution-model), [`event-driven-backtesting.md`](event-driven-backtesting), [`slippage.md`](slippage)
 
 ---
 
@@ -41,7 +41,7 @@ Every backtest has them. Honest research **writes them down**.
 
 ### Research practice
 
-Pre-register an **assumption set id**. Sensitivity analysis varies one assumption at a time. See [`../15-model-validation/sensitivity.md`](../15-model-validation/sensitivity.md).
+Pre-register an **assumption set id**. Sensitivity analysis varies one assumption at a time. See [`../15-model-validation/sensitivity.md`](15-model-validation/sensitivity).
 
 > **RESEARCH NOTE**
 > “We assumed realistic execution” is not a declaration. Name the model version.
@@ -72,9 +72,9 @@ not about \(\Phi(\mathrm{Law}(W \mid \pi))\) in the abstract.
 
 ## Related pages
 
-- [`execution-model.md`](14-backtesting/execution-model)  
-- [`transaction-costs.md`](14-backtesting/transaction-costs)  
-- [`../16-research/experiment-design.md`](../16-research/experiment-design.md)  
+- [`execution-model.md`](execution-model)  
+- [`transaction-costs.md`](transaction-costs)  
+- [`../16-research/experiment-design.md`](16-research/experiment-design)  
 
 ---
 

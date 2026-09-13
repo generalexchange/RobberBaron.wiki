@@ -2,7 +2,7 @@
 
 > **Status:** RESEARCH / PLANNED. Implementation status: **PLANNED**.
 >
-> Brand: **Robber Baron**. Companions: [`classification.md`](06-machine-learning/classification), [`regression.md`](06-machine-learning/regression), [`../08-rag-cag/similarity-search.md`](../08-rag-cag/similarity-search.md), [`../08-rag-cag/vector-search.md`](../08-rag-cag/vector-search.md).
+> Brand: **Robber Baron**. Companions: [`classification.md`](classification), [`regression.md`](regression), [`../08-rag-cag/similarity-search.md`](08-rag-cag/similarity-search), [`../08-rag-cag/vector-search.md`](08-rag-cag/vector-search).
 
 ---
 
@@ -77,7 +77,7 @@ Train cheap; predict expensive without ANN. Memory \(O(n)\).
 
 ## Robber Baron use case (PLANNED)
 
-**Intent:** Similarity-based analog forecasts on Floppydisk state vectors; shared infra with [`../08-rag-cag/similarity-search.md`](../08-rag-cag/similarity-search.md).
+**Intent:** Similarity-based analog forecasts on Floppydisk state vectors; shared infra with [`../08-rag-cag/similarity-search.md`](08-rag-cag/similarity-search).
 
 **Implementation status:** **PLANNED**.
 
@@ -85,8 +85,8 @@ Train cheap; predict expensive without ANN. Memory \(O(n)\).
 
 ## Related pages
 
-- [`../08-rag-cag/vector-search.md`](../08-rag-cag/vector-search.md)  
-- [`unsupervised-learning.md`](06-machine-learning/unsupervised-learning)  
+- [`../08-rag-cag/vector-search.md`](08-rag-cag/vector-search)  
+- [`unsupervised-learning.md`](unsupervised-learning)  
 
 ---
 

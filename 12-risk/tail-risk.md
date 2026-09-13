@@ -95,9 +95,9 @@ Tail awareness ≠ profitability.
 
 ## Related
 
-- [var.md](12-risk/var)  
-- [expected-shortfall.md](12-risk/expected-shortfall)  
-- [stress-testing.md](12-risk/stress-testing)  
-- [../09-options/fat-tails.md](../09-options/fat-tails.md)  
-- [../09-options/jump-risk.md](../09-options/jump-risk.md)  
-- [risk-overview.md](12-risk/risk-overview)  
+- [var.md](var)  
+- [expected-shortfall.md](expected-shortfall)  
+- [stress-testing.md](stress-testing)  
+- [../09-options/fat-tails.md](09-options/fat-tails)  
+- [../09-options/jump-risk.md](09-options/jump-risk)  
+- [risk-overview.md](risk-overview)  

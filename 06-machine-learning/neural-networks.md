@@ -2,7 +2,7 @@
 
 > **Status:** RESEARCH / PLANNED. Implementation status: **PLANNED**.
 >
-> Brand: **Robber Baron**. Companions: [`transformers.md`](06-machine-learning/transformers), [`gradient-boosting.md`](06-machine-learning/gradient-boosting), [`../05-time-series/forecasting.md`](../05-time-series/forecasting.md), [`../07-financial-machine-learning/regularization.md`](../07-financial-machine-learning/regularization.md), [`../01-architecture/python-rust-coreml.md`](../01-architecture/python-rust-coreml.md).
+> Brand: **Robber Baron**. Companions: [`transformers.md`](transformers), [`gradient-boosting.md`](gradient-boosting), [`../05-time-series/forecasting.md`](05-time-series/forecasting), [`../07-financial-machine-learning/regularization.md`](07-financial-machine-learning/regularization), [`../01-architecture/python-rust-coreml.md`](01-architecture/python-rust-coreml).
 
 ---
 
@@ -92,9 +92,9 @@ High vs trees/linear; GPU often needed for large nets; inference cost matters fo
 
 ## Related pages
 
-- [`transformers.md`](06-machine-learning/transformers)  
-- [`time-series-foundation-models.md`](06-machine-learning/time-series-foundation-models)  
-- [`../01-architecture/adr/ADR-006-coreml-local-deploy.md`](../01-architecture/adr/ADR-006-coreml-local-deploy.md)  
+- [`transformers.md`](transformers)  
+- [`time-series-foundation-models.md`](time-series-foundation-models)  
+- [`../01-architecture/adr/ADR-006-coreml-local-deploy.md`](01-architecture/adr/ADR-006-coreml-local-deploy)  
 
 ---
 

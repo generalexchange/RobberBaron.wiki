@@ -1,4 +1,4 @@
-# Case Study: Strategy Selection
+﻿# Case Study: Strategy Selection
 
 > **Status:** RESEARCH narrative  
 > **As of:** documentation pass 2026-09
@@ -53,4 +53,4 @@ Selection engines must be tested on synthetic forecast shapes (strong bull, fat 
 
 ## CONCLUSION
 
-Strategy selection sits after forecasts and before risk reporting in the pipeline. See [`../10-strategies/strategy-selection-engine.md`](../10-strategies/strategy-selection-engine.md).
+Strategy selection sits after forecasts and before risk reporting in the pipeline. See [`../10-strategies/strategy-selection-engine.md`](10-strategies/strategy-selection-engine).

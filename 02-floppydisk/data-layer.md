@@ -131,13 +131,13 @@ flowchart TB
 
 ## 6. Related chapters
 
-- [canonical-market-state.md](02-floppydisk/canonical-market-state)  
-- [historical-data.md](02-floppydisk/historical-data)  
-- [point-in-time-data.md](02-floppydisk/point-in-time-data) — **required reading**  
-- [data-provenance.md](02-floppydisk/data-provenance)  
-- [data-quality.md](02-floppydisk/data-quality)  
-- [data-versioning.md](02-floppydisk/data-versioning)  
-- [../01-architecture/adr/ADR-001-floppydisk-data-layer.md](../01-architecture/adr/ADR-001-floppydisk-data-layer.md)  
+- [canonical-market-state.md](canonical-market-state)  
+- [historical-data.md](historical-data)  
+- [point-in-time-data.md](point-in-time-data) — **required reading**  
+- [data-provenance.md](data-provenance)  
+- [data-quality.md](data-quality)  
+- [data-versioning.md](data-versioning)  
+- [../01-architecture/adr/ADR-001-floppydisk-data-layer.md](01-architecture/adr/ADR-001-floppydisk-data-layer)  
 
 ---
 

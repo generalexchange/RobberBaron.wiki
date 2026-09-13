@@ -2,7 +2,7 @@
 
 > **Status:** RESEARCH / PLANNED. Implementation status: **PLANNED**. Binding product intent even before code exists.
 >
-> Brand: **Robber Baron**. Companions: [`rag.md`](08-rag-cag/rag), [`cag.md`](08-rag-cag/cag), [`financial-context.md`](08-rag-cag/financial-context), [`research-context.md`](08-rag-cag/research-context), [`../01-architecture/adr/ADR-008-ml-as-forecast-not-trade-oracle.md`](../01-architecture/adr/ADR-008-ml-as-forecast-not-trade-oracle.md), [`../00-overview/philosophy.md`](../00-overview/philosophy.md).
+> Brand: **Robber Baron**. Companions: [`rag.md`](rag), [`cag.md`](cag), [`financial-context.md`](financial-context), [`research-context.md`](research-context), [`../01-architecture/adr/ADR-008-ml-as-forecast-not-trade-oracle.md`](01-architecture/adr/ADR-008-ml-as-forecast-not-trade-oracle), [`../00-overview/philosophy.md`](00-overview/philosophy).
 
 ---
 
@@ -63,8 +63,8 @@ An LLM defines a conditional distribution over tokens \(p_\psi(\cdot\mid \text{p
 
 ## Related pages
 
-- [`retrieval-evaluation.md`](08-rag-cag/retrieval-evaluation)  
-- [`../07-financial-machine-learning/causality-vs-prediction.md`](../07-financial-machine-learning/causality-vs-prediction.md)  
+- [`retrieval-evaluation.md`](retrieval-evaluation)  
+- [`../07-financial-machine-learning/causality-vs-prediction.md`](07-financial-machine-learning/causality-vs-prediction)  
 
 ---
 

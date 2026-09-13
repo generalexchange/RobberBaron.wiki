@@ -2,7 +2,7 @@
 
 > **Status:** RESEARCH / PLANNED. Implementation status: **PLANNED**.
 >
-> Brand: **Robber Baron**. Companions: [`neural-networks.md`](06-machine-learning/neural-networks), [`time-series-foundation-models.md`](06-machine-learning/time-series-foundation-models), [`../08-rag-cag/embeddings.md`](../08-rag-cag/embeddings.md), [`../08-rag-cag/llm-role.md`](../08-rag-cag/llm-role.md), [`../05-time-series/forecasting.md`](../05-time-series/forecasting.md).
+> Brand: **Robber Baron**. Companions: [`neural-networks.md`](neural-networks), [`time-series-foundation-models.md`](time-series-foundation-models), [`../08-rag-cag/embeddings.md`](08-rag-cag/embeddings), [`../08-rag-cag/llm-role.md`](08-rag-cag/llm-role), [`../05-time-series/forecasting.md`](05-time-series/forecasting).
 
 ---
 
@@ -90,8 +90,8 @@ High train/infer relative to GBM on tabular; manage sequence length aggressively
 
 ## Related pages
 
-- [`time-series-foundation-models.md`](06-machine-learning/time-series-foundation-models)  
-- [`../08-rag-cag/rag.md`](../08-rag-cag/rag.md)  
+- [`time-series-foundation-models.md`](time-series-foundation-models)  
+- [`../08-rag-cag/rag.md`](08-rag-cag/rag)  
 
 ---
 

@@ -50,7 +50,7 @@ Exact factor model: \(r = B f + \varepsilon\) with \(\mathrm{Cov}(\varepsilon)\)
 
 ## Related
 
-- [factor-exposure.md](13-portfolio/factor-exposure)  
-- [../12-risk/factor-risk.md](../12-risk/factor-risk.md)  
-- [../12-risk/beta.md](../12-risk/beta.md)  
-- [mean-variance.md](13-portfolio/mean-variance)  
+- [factor-exposure.md](factor-exposure)  
+- [../12-risk/factor-risk.md](12-risk/factor-risk)  
+- [../12-risk/beta.md](12-risk/beta)  
+- [mean-variance.md](mean-variance)  

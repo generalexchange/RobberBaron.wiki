@@ -2,7 +2,7 @@
 
 > **Status:** RESEARCH / PLANNED bootstrap inference utilities. No bootstrap service implemented in this repository yet.
 >
-> Brand: **Robber Baron**. Companions: [`resampling.md`](04-statistics/resampling), [`confidence-intervals.md`](04-statistics/confidence-intervals), [`../05-time-series/autocorrelation.md`](../05-time-series/autocorrelation.md), [`../07-financial-machine-learning/walk-forward-validation.md`](../07-financial-machine-learning/walk-forward-validation.md).
+> Brand: **Robber Baron**. Companions: [`resampling.md`](resampling), [`confidence-intervals.md`](confidence-intervals), [`../05-time-series/autocorrelation.md`](05-time-series/autocorrelation), [`../07-financial-machine-learning/walk-forward-validation.md`](07-financial-machine-learning/walk-forward-validation).
 
 ---
 
@@ -63,7 +63,7 @@ Partition series into blocks of length \(\ell\), resample blocks to rebuild pseu
 
 ### Bootstrap prediction vs parameter inference
 
-Resampling historical paths does not automatically yield calibrated predictive intervals under non-stationarity. For forecasting evaluation, prefer genuine forward validation ([`../05-time-series/forecasting.md`](../05-time-series/forecasting.md)).
+Resampling historical paths does not automatically yield calibrated predictive intervals under non-stationarity. For forecasting evaluation, prefer genuine forward validation ([`../05-time-series/forecasting.md`](05-time-series/forecasting)).
 
 ---
 
@@ -110,9 +110,9 @@ Resampling historical paths does not automatically yield calibrated predictive i
 
 ## Related pages
 
-- [`resampling.md`](04-statistics/resampling)  
-- [`hypothesis-testing.md`](04-statistics/hypothesis-testing)  
-- [`../05-time-series/garch.md`](../05-time-series/garch.md)  
+- [`resampling.md`](resampling)  
+- [`hypothesis-testing.md`](hypothesis-testing)  
+- [`../05-time-series/garch.md`](05-time-series/garch)  
 
 ---
 

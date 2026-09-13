@@ -87,7 +87,7 @@ for each decision_time t:
 
 “Latest eligible revision at \(t\)” means: among revisions with `available_at ≤ t`, pick the one Floppydisk marks as current *as of t* — **not** the last revision that ever existed in the warehouse.
 
-> **Callout — Floppydisk role:** Floppydisk should expose PIT-safe retrieval so researchers are not reinventing revision calculus in every notebook ([data-layer.md](02-floppydisk/data-layer)).
+> **Callout — Floppydisk role:** Floppydisk should expose PIT-safe retrieval so researchers are not reinventing revision calculus in every notebook ([data-layer.md](data-layer)).
 
 ---
 
@@ -132,7 +132,7 @@ Leakage includes look-ahead but also:
 - **Shared preprocessing** fit on the full panel (scalers, PCA, target encoding)  
 - **Execution leakage** using fill prices / micro alpha as if available at signal time  
 
-> **Invariant:** Validation designs must purge and embargo according to label horizon ([ADR-010](../01-architecture/adr/ADR-010-walk-forward-validation.md)).
+> **Invariant:** Validation designs must purge and embargo according to label horizon ([ADR-010](01-architecture/adr/ADR-010-walk-forward-validation)).
 
 ---
 
@@ -192,7 +192,7 @@ Adjusted history is essential for returns and catastrophic for naïveté.
 | Chart continuity | Mixing adjustment policies across train/serve |
 | Dividend handling | Total return adjustments leaking future dividend knowledge if mis-clocked |
 
-**Robber Baron intent:** adjustments are **policy-versioned** transforms of PIT-eligible events, not a mysterious vendor column accepted on faith. See [canonical-market-state.md](02-floppydisk/canonical-market-state) and [../03-market-data/corporate-actions.md](../03-market-data/corporate-actions.md).
+**Robber Baron intent:** adjustments are **policy-versioned** transforms of PIT-eligible events, not a mysterious vendor column accepted on faith. See [canonical-market-state.md](canonical-market-state) and [../03-market-data/corporate-actions.md](03-market-data/corporate-actions).
 
 ---
 
@@ -271,11 +271,11 @@ PIT is also an **ethics of claiming skill**. Robber Baron’s brand promise to G
 
 ## 14. Related
 
-- [ADR-009](../01-architecture/adr/ADR-009-point-in-time-data.md)  
-- [data-provenance.md](02-floppydisk/data-provenance)  
-- [data-versioning.md](02-floppydisk/data-versioning)  
-- [historical-data.md](02-floppydisk/historical-data)  
-- [../01-architecture/data-flow.md](../01-architecture/data-flow.md)  
+- [ADR-009](01-architecture/adr/ADR-009-point-in-time-data)  
+- [data-provenance.md](data-provenance)  
+- [data-versioning.md](data-versioning)  
+- [historical-data.md](historical-data)  
+- [../01-architecture/data-flow.md](01-architecture/data-flow)  
 
 ---
 

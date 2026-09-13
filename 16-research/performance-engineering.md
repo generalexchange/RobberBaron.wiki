@@ -2,7 +2,7 @@
 
 > **Status:** RESEARCH / PLANNED. Implementation status: **PLANNED**.  
 > **Brand:** Robber Baron  
-> **Companions:** [`performance-benchmarking.md`](16-research/performance-benchmarking), [`../01-architecture/python-rust-coreml.md`](../01-architecture/python-rust-coreml.md), [`../01-architecture/adr/ADR-005-rust-for-performance-sim.md`](../01-architecture/adr/ADR-005-rust-for-performance-sim.md)
+> **Companions:** [`performance-benchmarking.md`](performance-benchmarking), [`../01-architecture/python-rust-coreml.md`](01-architecture/python-rust-coreml), [`../01-architecture/adr/ADR-005-rust-for-performance-sim.md`](01-architecture/adr/ADR-005-rust-for-performance-sim)
 
 ---
 
@@ -21,10 +21,10 @@ Faster wrong answers are still wrong.
 | Algorithmic | Better estimators, VR in MC |
 | Language boundary | Python research, Rust hot loops (**PLANNED**) |
 | Vectorization | Careful with timing semantics |
-| Caching | See [`data-caching.md`](16-research/data-caching) |
+| Caching | See [`data-caching.md`](data-caching) |
 | Parallelism | Seed strategy matters |
 | Precision | f32/f64 tradeoffs documented |
-| Local accel | Core ML / Apple Silicon candidates — [`research-hardware.md`](16-research/research-hardware) |
+| Local accel | Core ML / Apple Silicon candidates — [`research-hardware.md`](research-hardware) |
 
 > **WARNING**
 > Skipping purge/embargo to “go faster” is not performance engineering.
@@ -39,8 +39,8 @@ Minimize compute for target SE: e.g. choose path count \(K\) so MC SE \(\sigma/\
 
 ## Related pages
 
-- [`../11-monte-carlo/variance-reduction.md`](../11-monte-carlo/variance-reduction.md)  
-- [`deterministic-research.md`](16-research/deterministic-research)  
+- [`../11-monte-carlo/variance-reduction.md`](11-monte-carlo/variance-reduction)  
+- [`deterministic-research.md`](deterministic-research)  
 
 ---
 

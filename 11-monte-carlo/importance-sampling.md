@@ -49,7 +49,7 @@ flowchart LR
 > For ES and VaR, IS often targets the tail region defining the risk measure. The optimal exponential tilt is a research choice—validate on pilots.
 
 > **WARNING**
-> Plotting unweighted paths from the proposal and calling them “stress scenarios” confuses IS machinery with [scenario-analysis.md](../12-risk/scenario-analysis.md).
+> Plotting unweighted paths from the proposal and calling them “stress scenarios” confuses IS machinery with [scenario-analysis.md](12-risk/scenario-analysis).
 
 ---
 
@@ -100,7 +100,7 @@ Cross-entropy / adaptive IS schemes tune \(\mu\) to minimize estimator variance�
 ## How Robber Baron Might Use This (PLANNED)
 
 - Estimate rare breach probabilities and tail risk of strategies under \(\hat{F}\) when crude MC starves the tail.  
-- Couple with [tail-risk.md](../12-risk/tail-risk.md) and [expected-shortfall.md](../12-risk/expected-shortfall.md).  
+- Couple with [tail-risk.md](12-risk/tail-risk) and [expected-shortfall.md](12-risk/expected-shortfall).  
 - Require ESS diagnostics in ResearchResult objects.  
 - Keep IS **off** by default for mean P&amp;L when events are not rare—complexity tax.
 
@@ -110,9 +110,9 @@ Verification that IS ESS looks healthy ≠ profitability.
 
 ## Related
 
-- [variance-reduction.md](11-monte-carlo/variance-reduction)  
-- [stratified-sampling.md](11-monte-carlo/stratified-sampling)  
-- [../12-risk/tail-risk.md](../12-risk/tail-risk.md)  
-- [../12-risk/expected-shortfall.md](../12-risk/expected-shortfall.md)  
-- [confidence-intervals.md](11-monte-carlo/confidence-intervals)  
-- [monte-carlo-overview.md](11-monte-carlo/monte-carlo-overview)  
+- [variance-reduction.md](variance-reduction)  
+- [stratified-sampling.md](stratified-sampling)  
+- [../12-risk/tail-risk.md](12-risk/tail-risk)  
+- [../12-risk/expected-shortfall.md](12-risk/expected-shortfall)  
+- [confidence-intervals.md](confidence-intervals)  
+- [monte-carlo-overview.md](monte-carlo-overview)  

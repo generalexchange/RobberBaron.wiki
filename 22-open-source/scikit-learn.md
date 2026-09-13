@@ -63,7 +63,7 @@ It is the last general-purpose rung before Robber Baron domain logic.
 
 - **Commonly cited:** BSD-style (permissive).
 - **Verify** pinned LICENSE; retain notices.
-- See [license-analysis.md](22-open-source/license-analysis).
+- See [license-analysis.md](license-analysis).
 
 ---
 
@@ -77,7 +77,7 @@ Train logistic regression / random forest on a small feature set; report out-of-
 
 - Wrap all transforms in `Pipeline` / `ColumnTransformer` equivalents so production prototypes cannot “forget scaling.”
 - Replace naive CV with **walk-forward** or purged schemes implemented *around* sklearn estimators.
-- Prefer probability outputs + calibration checks when feeding strategy engines ([`../07-financial-machine-learning/calibration.md`](../07-financial-machine-learning/calibration.md)).
+- Prefer probability outputs + calibration checks when feeding strategy engines ([`../07-financial-machine-learning/calibration.md`](07-financial-machine-learning/calibration)).
 
 ### Level 3 — Deep
 
@@ -113,7 +113,7 @@ Train logistic regression / random forest on a small feature set; report out-of-
 
 - Internal tree/ensemble implementations already in sklearn (unless moving to XGBoost/LightGBM for scale)
 - One-off train/test splitters without time awareness—write *correct* splitters, don’t reinvent estimators
-- Parallel metric zoos that disagree with definitions in [`../12-risk/`](../12-risk/)
+- Parallel metric zoos that disagree with definitions in [`../12-risk/`](12-risk/)
 
 ---
 
@@ -121,7 +121,7 @@ Train logistic regression / random forest on a small feature set; report out-of-
 
 **Very high.** The conceptual stack ends at sklearn precisely so Robber Baron can begin: domain forecasts, Monte Carlo uncertainty, strategy selection, and validation integrity.
 
-Related: [xgboost.md](22-open-source/xgboost), [lightgbm.md](22-open-source/lightgbm), [pytorch.md](22-open-source/pytorch), [`../06-machine-learning/`](../06-machine-learning/), [`../07-financial-machine-learning/`](../07-financial-machine-learning/).
+Related: [xgboost.md](xgboost), [lightgbm.md](lightgbm), [pytorch.md](pytorch), [`../06-machine-learning/`](06-machine-learning/), [`../07-financial-machine-learning/`](07-financial-machine-learning/).
 
 ---
 

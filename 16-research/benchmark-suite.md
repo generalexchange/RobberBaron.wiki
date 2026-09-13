@@ -2,7 +2,7 @@
 
 > **Status:** RESEARCH / PLANNED. Implementation status: **PLANNED**.  
 > **Brand:** Robber Baron  
-> **Companions:** [`financial-benchmarks.md`](16-research/financial-benchmarks), [`../15-model-validation/baselines.md`](../15-model-validation/baselines.md), [`performance-benchmarking.md`](16-research/performance-benchmarking)
+> **Companions:** [`financial-benchmarks.md`](financial-benchmarks), [`../15-model-validation/baselines.md`](15-model-validation/baselines), [`performance-benchmarking.md`](performance-benchmarking)
 
 ---
 
@@ -26,7 +26,7 @@ The **benchmark suite** is a versioned collection of tasks, datasets (snapshots)
 > **WARNING**
 > Training on the benchmark’s test folds destroys the benchmark. Use nested discipline.
 
-Separate **scientific benchmarks** (skill) from **engineering benchmarks** (runtime)—see [`performance-benchmarking.md`](16-research/performance-benchmarking).
+Separate **scientific benchmarks** (skill) from **engineering benchmarks** (runtime)—see [`performance-benchmarking.md`](performance-benchmarking).
 
 ---
 
@@ -38,8 +38,8 @@ Suite \(v\) defines tasks \(\{T_j\}\) with scores \(S_j\). Leaderboards are \(\a
 
 ## Related pages
 
-- [`experiment-comparison.md`](16-research/experiment-comparison)  
-- [`../15-model-validation/model-comparison.md`](../15-model-validation/model-comparison.md)  
+- [`experiment-comparison.md`](experiment-comparison)  
+- [`../15-model-validation/model-comparison.md`](15-model-validation/model-comparison)  
 
 ---
 

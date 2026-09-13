@@ -2,7 +2,7 @@
 
 > **Status:** RESEARCH / PLANNED. Implementation status: **PLANNED**.  
 > **Brand:** Robber Baron  
-> **Companions:** [`error-handling.md`](16-research/error-handling), [`computational-provenance.md`](16-research/computational-provenance), [`../15-model-validation/model-health.md`](../15-model-validation/model-health.md)
+> **Companions:** [`error-handling.md`](error-handling), [`computational-provenance.md`](computational-provenance), [`../15-model-validation/model-health.md`](15-model-validation/model-health)
 
 ---
 
@@ -24,7 +24,7 @@
 | Audit events | Holdout access, demotions |
 
 > **IMPORTANT**
-> No private IPs, API keys, or account numbers in logs. Redact by default. See [`../26-policies/security-and-secrets.md`](../26-policies/security-and-secrets.md).
+> No private IPs, API keys, or account numbers in logs. Redact by default. See [`../26-policies/security-and-secrets.md`](26-policies/security-and-secrets).
 
 ---
 
@@ -36,8 +36,8 @@ Observability provides estimators of system state \(X_t\) for SRE and research o
 
 ## Related pages
 
-- [`../18-compute-economics/compute-metering.md`](../18-compute-economics/compute-metering.md)  
-- [`performance-benchmarking.md`](16-research/performance-benchmarking)  
+- [`../18-compute-economics/compute-metering.md`](18-compute-economics/compute-metering)  
+- [`performance-benchmarking.md`](performance-benchmarking)  
 
 ---
 

@@ -70,4 +70,4 @@ BS closed forms exist for vanillas; they are still **model-bound**.
 
 ## Related
 
-- [greeks.md](09-options/greeks) · [vega.md](09-options/vega) · [gamma.md](09-options/gamma) · [barrier-options.md](09-options/barrier-options)  
+- [greeks.md](greeks) · [vega.md](vega) · [gamma.md](gamma) · [barrier-options.md](barrier-options)  

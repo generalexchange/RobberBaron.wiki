@@ -72,12 +72,12 @@ Robber Baron may use standard pricing tools for **mark-to-model** and Greeks und
 
 ## 5. Strategy layer hook
 
-Options structures (verticals, calendars, risk reversals, butterflies, hedges) are **templates + search under constraints**, fed by forecast distributions ([../01-architecture/computation-flow.md](../01-architecture/computation-flow.md)).
+Options structures (verticals, calendars, risk reversals, butterflies, hedges) are **templates + search under constraints**, fed by forecast distributions ([../01-architecture/computation-flow.md](01-architecture/computation-flow)).
 
 ---
 
 ## 6. Related
 
-- [equities.md](03-market-data/equities)  
-- [corporate-actions.md](03-market-data/corporate-actions)  
-- [market-microstructure.md](03-market-data/market-microstructure)  
+- [equities.md](equities)  
+- [corporate-actions.md](corporate-actions)  
+- [market-microstructure.md](market-microstructure)  

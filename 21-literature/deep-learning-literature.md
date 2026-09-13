@@ -1,4 +1,4 @@
-# Deep Learning Literature
+﻿# Deep Learning Literature
 
 > **Status:** RESEARCH survey  
 > **As of:** documentation pass 2026-09
@@ -38,6 +38,6 @@ Sutton & Barto TEXTBOOK underpins RL vocabulary. Financial RL faces nonstationar
 
 ## Cross-links
 
-- [`../06-machine-learning/transformers.md`](../06-machine-learning/transformers.md)  
-- [`../06-machine-learning/neural-networks.md`](../06-machine-learning/neural-networks.md)  
-- [`../07-financial-machine-learning/reinforcement-learning.md`](../07-financial-machine-learning/reinforcement-learning.md)  
+- [`../06-machine-learning/transformers.md`](06-machine-learning/transformers)  
+- [`../06-machine-learning/neural-networks.md`](06-machine-learning/neural-networks)  
+- [`../07-financial-machine-learning/reinforcement-learning.md`](07-financial-machine-learning/reinforcement-learning)  

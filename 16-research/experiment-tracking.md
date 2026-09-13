@@ -2,7 +2,7 @@
 
 > **Status:** RESEARCH / PLANNED. Implementation status: **PLANNED**.  
 > **Brand:** Robber Baron  
-> **Companions:** [`experiment-registry.md`](16-research/experiment-registry), [`computational-provenance.md`](16-research/computational-provenance)
+> **Companions:** [`experiment-registry.md`](experiment-registry), [`computational-provenance.md`](computational-provenance)
 
 ---
 
@@ -43,8 +43,8 @@ Tracker stores sequence \((e_i, \theta_i, \hat\Phi_i)\). Selection bias correcti
 
 ## Related pages
 
-- [`experiment-comparison.md`](16-research/experiment-comparison)  
-- [`observability.md`](16-research/observability)  
+- [`experiment-comparison.md`](experiment-comparison)  
+- [`observability.md`](observability)  
 
 ---
 

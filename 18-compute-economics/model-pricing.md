@@ -2,7 +2,7 @@
 
 > **Status:** RESEARCH / PLANNED. Implementation status: **PLANNED**.  
 > **Brand:** Robber Baron  
-> **Companions:** [`../17-strategy-marketplace/model-registry.md`](../17-strategy-marketplace/model-registry.md), [`signal-pricing.md`](18-compute-economics/signal-pricing), [`compute-pricing.md`](18-compute-economics/compute-pricing)
+> **Companions:** [`../17-strategy-marketplace/model-registry.md`](17-strategy-marketplace/model-registry), [`signal-pricing.md`](signal-pricing), [`compute-pricing.md`](compute-pricing)
 
 ---
 
@@ -36,8 +36,8 @@ Revenue decomposes into license fee \(L\) plus inference \(\langle p, u\rangle\)
 
 ## Related pages
 
-- [`../17-strategy-marketplace/licensing.md`](../17-strategy-marketplace/licensing.md)  
-- [`usage-credits.md`](18-compute-economics/usage-credits)  
+- [`../17-strategy-marketplace/licensing.md`](17-strategy-marketplace/licensing)  
+- [`usage-credits.md`](usage-credits)  
 
 ---
 

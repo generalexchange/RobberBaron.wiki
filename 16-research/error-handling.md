@@ -2,7 +2,7 @@
 
 > **Status:** RESEARCH / PLANNED. Implementation status: **PLANNED**.  
 > **Brand:** Robber Baron  
-> **Companions:** [`observability.md`](16-research/observability), [`../14-backtesting/failure-modes.md`](../14-backtesting/failure-modes.md)
+> **Companions:** [`observability.md`](observability), [`../14-backtesting/failure-modes.md`](14-backtesting/failure-modes)
 
 ---
 
@@ -36,8 +36,8 @@ Error handling defines partial functions: on failure, emit \(\bot\) with witness
 
 ## Related pages
 
-- [`deterministic-research.md`](16-research/deterministic-research)  
-- [`../15-model-validation/numerical-accuracy.md`](../15-model-validation/numerical-accuracy.md)  
+- [`deterministic-research.md`](deterministic-research)  
+- [`../15-model-validation/numerical-accuracy.md`](15-model-validation/numerical-accuracy)  
 
 ---
 

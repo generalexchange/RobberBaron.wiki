@@ -2,7 +2,7 @@
 
 > **Status:** RESEARCH / PLANNED. Implementation status: **PLANNED**.  
 > **Brand:** Robber Baron  
-> **Companions:** [`research-questions.md`](16-research/research-questions), [`../00-overview/research-methodology.md`](../00-overview/research-methodology.md)
+> **Companions:** [`research-questions.md`](research-questions), [`../00-overview/research-methodology.md`](00-overview/research-methodology)
 
 ---
 
@@ -44,8 +44,8 @@ A **hypothesis** is a falsifiable claim about predictive or economic structureâ€
 
 ## Related pages
 
-- [`experiment-design.md`](16-research/experiment-design)  
-- [`../15-model-validation/research-integrity.md`](../15-model-validation/research-integrity.md)  
+- [`experiment-design.md`](experiment-design)  
+- [`../15-model-validation/research-integrity.md`](15-model-validation/research-integrity)  
 
 ---
 

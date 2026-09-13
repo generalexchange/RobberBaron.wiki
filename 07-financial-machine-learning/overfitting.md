@@ -2,7 +2,7 @@
 
 > **Status:** RESEARCH / PLANNED. Implementation status: **PLANNED**.
 >
-> Brand: **Robber Baron**. Companions: [`multiple-testing.md`](07-financial-machine-learning/multiple-testing), [`walk-forward-validation.md`](07-financial-machine-learning/walk-forward-validation), [`leakage.md`](07-financial-machine-learning/leakage), [`../00-overview/philosophy.md`](../00-overview/philosophy.md), [`../06-machine-learning/model-selection.md`](../06-machine-learning/model-selection.md).
+> Brand: **Robber Baron**. Companions: [`multiple-testing.md`](multiple-testing), [`walk-forward-validation.md`](walk-forward-validation), [`leakage.md`](leakage), [`../00-overview/philosophy.md`](00-overview/philosophy), [`../06-machine-learning/model-selection.md`](06-machine-learning/model-selection).
 
 ---
 
@@ -28,7 +28,7 @@
 - Nested walk-forward  
 - Hard baselines  
 - Complexity taxes  
-- Multiplicity corrections ([`multiple-testing.md`](07-financial-machine-learning/multiple-testing))  
+- Multiplicity corrections ([`multiple-testing.md`](multiple-testing))  
 - Holdout eras sealed  
 - Economic friction stress  
 
@@ -50,8 +50,8 @@ Gap \(R(f)-\hat R_n(f)\) grows with capacity and selection. After searching \(M\
 
 ## Related pages
 
-- [`multiple-testing.md`](07-financial-machine-learning/multiple-testing)  
-- [`../05-time-series/momentum.md`](../05-time-series/momentum.md)  
+- [`multiple-testing.md`](multiple-testing)  
+- [`../05-time-series/momentum.md`](05-time-series/momentum)  
 
 ---
 

@@ -2,7 +2,7 @@
 
 > **Status:** RESEARCH / PLANNED. Implementation status: **PLANNED**.  
 > **Brand:** Robber Baron  
-> **Companions:** [`usage-credits.md`](18-compute-economics/usage-credits), [`../16-research/observability.md`](../16-research/observability.md), [`../16-research/computational-provenance.md`](../16-research/computational-provenance.md)
+> **Companions:** [`usage-credits.md`](usage-credits), [`../16-research/observability.md`](16-research/observability), [`../16-research/computational-provenance.md`](16-research/computational-provenance)
 
 ---
 
@@ -43,8 +43,8 @@ Usage vector \(u\in\mathbb{R}^d_{\ge 0}\) aggregates resource measures. Invoice 
 
 ## Related pages
 
-- [`compute-pricing.md`](18-compute-economics/compute-pricing)  
-- [`../16-research/performance-benchmarking.md`](../16-research/performance-benchmarking.md)  
+- [`compute-pricing.md`](compute-pricing)  
+- [`../16-research/performance-benchmarking.md`](16-research/performance-benchmarking)  
 
 ---
 

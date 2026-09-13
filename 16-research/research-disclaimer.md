@@ -2,7 +2,7 @@
 
 > **Status:** RESEARCH / PLANNED. Binding intent for future product copy.  
 > **Brand:** Robber Baron  
-> **Companions:** [`../26-policies/research-disclaimer.md`](../26-policies/research-disclaimer.md) (canonical product policy), [`../15-model-validation/verification.md`](../15-model-validation/verification.md), [`../15-model-validation/research-integrity.md`](../15-model-validation/research-integrity.md), [`../26-policies/brokerage-boundary.md`](../26-policies/brokerage-boundary.md)
+> **Companions:** [`../26-policies/research-disclaimer.md`](26-policies/research-disclaimer) (canonical product policy), [`../15-model-validation/verification.md`](15-model-validation/verification), [`../15-model-validation/research-integrity.md`](15-model-validation/research-integrity), [`../26-policies/brokerage-boundary.md`](26-policies/brokerage-boundary)
 
 ---
 
@@ -38,8 +38,8 @@ Disclaimer constrains public language \(\mathcal{L}\) so \(\mathcal{L}\) cannot 
 
 ## Related pages
 
-- [`research-narratives.md`](16-research/research-narratives)  
-- [`../17-strategy-marketplace/marketplace-concept.md`](../17-strategy-marketplace/marketplace-concept.md)  
+- [`research-narratives.md`](research-narratives)  
+- [`../17-strategy-marketplace/marketplace-concept.md`](17-strategy-marketplace/marketplace-concept)  
 
 ---
 

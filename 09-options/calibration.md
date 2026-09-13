@@ -53,6 +53,6 @@ Issues: non-convexity, multiple local minima, ill-conditioned wings, and the gap
 
 ## Related
 
-- [volatility-surface.md](09-options/volatility-surface)  
-- [volatility.md](09-options/volatility)  
-- [../12-risk/model-risk.md](../12-risk/model-risk.md)  
+- [volatility-surface.md](volatility-surface)  
+- [volatility.md](volatility)  
+- [../12-risk/model-risk.md](12-risk/model-risk)  

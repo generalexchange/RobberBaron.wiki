@@ -2,7 +2,7 @@
 
 > **Status:** RESEARCH / PLANNED. Implementation status: **PLANNED**.  
 > **Brand:** Robber Baron  
-> **Companions:** [`../15-model-validation/strategy-card-template.md`](../15-model-validation/strategy-card-template.md), [`strategy-lifecycle.md`](17-strategy-marketplace/strategy-lifecycle), [`signal-consumption.md`](17-strategy-marketplace/signal-consumption)
+> **Companions:** [`../15-model-validation/strategy-card-template.md`](15-model-validation/strategy-card-template), [`strategy-lifecycle.md`](strategy-lifecycle), [`signal-consumption.md`](signal-consumption)
 
 ---
 
@@ -34,8 +34,8 @@ Strategies \(\pi_{j,v}\) listed with protocol \(P_{j,v}\) and score/tier metadat
 
 ## Related pages
 
-- [`marketplace-economics.md`](17-strategy-marketplace/marketplace-economics)  
-- [`../14-backtesting/execution-assumptions.md`](../14-backtesting/execution-assumptions.md)  
+- [`marketplace-economics.md`](marketplace-economics)  
+- [`../14-backtesting/execution-assumptions.md`](14-backtesting/execution-assumptions)  
 
 ---
 

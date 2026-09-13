@@ -2,7 +2,7 @@
 
 > **Status:** RESEARCH / PLANNED. Implementation status: **PLANNED**.  
 > **Brand:** Robber Baron  
-> **Companions:** [`slippage.md`](14-backtesting/slippage), [`liquidity.md`](14-backtesting/liquidity), [`execution-model.md`](14-backtesting/execution-model), [`../12-risk/liquidity-risk.md`](../12-risk/liquidity-risk.md)
+> **Companions:** [`slippage.md`](slippage), [`liquidity.md`](liquidity), [`execution-model.md`](execution-model), [`../12-risk/liquidity-risk.md`](12-risk/liquidity-risk)
 
 ---
 
@@ -34,7 +34,7 @@ A backtest that ignores costs is a fairy tale about frictionless rebalancing.
 
 1. **Conservative constant** — fixed bps per turnover (screening).  
 2. **Schedule + spread table** — by asset class / ADV bucket.  
-3. **Impact-aware** — cost rises with participation rate (see [`slippage.md`](14-backtesting/slippage)).  
+3. **Impact-aware** — cost rises with participation rate (see [`slippage.md`](slippage)).  
 4. **Stress envelope** — report net P&L under \(\{C_-, C_0, C_+\}\).
 
 > **WARNING**
@@ -63,7 +63,7 @@ Net period return:
 r^{\mathrm{net}}_{t+1} = r^{\mathrm{gross}}_{t+1} - \frac{C_t}{W_t}.
 \]
 
-Economic validation asks whether \(\Phi(r^{\mathrm{net}})\) still beats baselines after cost stress—see [`../15-model-validation/economic-validation.md`](../15-model-validation/economic-validation.md).
+Economic validation asks whether \(\Phi(r^{\mathrm{net}})\) still beats baselines after cost stress—see [`../15-model-validation/economic-validation.md`](15-model-validation/economic-validation).
 
 ---
 
@@ -77,9 +77,9 @@ Economic validation asks whether \(\Phi(r^{\mathrm{net}})\) still beats baseline
 
 ## Related pages
 
-- [`slippage.md`](14-backtesting/slippage)  
-- [`execution-assumptions.md`](14-backtesting/execution-assumptions)  
-- [`../10-strategies/objective-functions.md`](../10-strategies/objective-functions.md)  
+- [`slippage.md`](slippage)  
+- [`execution-assumptions.md`](execution-assumptions)  
+- [`../10-strategies/objective-functions.md`](10-strategies/objective-functions)  
 
 ---
 

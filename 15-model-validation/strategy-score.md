@@ -2,7 +2,7 @@
 
 > **Status:** RESEARCH / PLANNED. Implementation status: **PLANNED**.  
 > **Brand:** Robber Baron  
-> **Companions:** [`../10-strategies/objective-functions.md`](../10-strategies/objective-functions.md), [`economic-validation.md`](15-model-validation/economic-validation), [`verification.md`](15-model-validation/verification)
+> **Companions:** [`../10-strategies/objective-functions.md`](10-strategies/objective-functions), [`economic-validation.md`](economic-validation), [`verification.md`](verification)
 
 ---
 
@@ -58,8 +58,8 @@ No coefficients are asserted here. Any future coefficients are policy artifacts 
 
 ## Related pages
 
-- [`strategy-card-template.md`](15-model-validation/strategy-card-template)  
-- [`../17-strategy-marketplace/marketplace-economics.md`](../17-strategy-marketplace/marketplace-economics.md)  
+- [`strategy-card-template.md`](strategy-card-template)  
+- [`../17-strategy-marketplace/marketplace-economics.md`](17-strategy-marketplace/marketplace-economics)  
 
 ---
 

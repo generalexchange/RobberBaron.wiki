@@ -2,7 +2,7 @@
 
 > **Status:** RESEARCH / PLANNED  
 > **Brand:** Robber Baron  
-> **Companion:** [../11-monte-carlo/](../11-monte-carlo/) for the general simulation stack.
+> **Companion:** [../11-monte-carlo/](11-monte-carlo/) for the general simulation stack.
 
 ---
 
@@ -22,7 +22,7 @@ In Robber Baron, MC is also the bridge from **forecast distributions** to **stra
 2. Simulate \(K\) paths \(\{S^{(k)}_{t_j}\}\).  
 3. Compute payoff \(g^{(k)}\); discount; average.  
 4. Report standard error, not just the mean.  
-5. Apply variance reduction when justified (see [../11-monte-carlo/variance-reduction.md](../11-monte-carlo/variance-reduction.md)).
+5. Apply variance reduction when justified (see [../11-monte-carlo/variance-reduction.md](11-monte-carlo/variance-reduction)).
 
 ```mermaid
 flowchart LR
@@ -64,7 +64,7 @@ Differentiating under the path measure yields delta/vega estimators; discontinuo
 
 ### Convergence
 
-MC error typically \(O(K^{-1/2})\) (plain MC). Quasi-MC can improve effective rates for suitable integrands ([../11-monte-carlo/quasi-monte-carlo.md](../11-monte-carlo/quasi-monte-carlo.md)).
+MC error typically \(O(K^{-1/2})\) (plain MC). Quasi-MC can improve effective rates for suitable integrands ([../11-monte-carlo/quasi-monte-carlo.md](11-monte-carlo/quasi-monte-carlo)).
 
 > **RESEARCH NOTE**
 > Verification that an MC pricer matches BS for a European call is a **unit test**, not evidence of profitability.
@@ -73,7 +73,7 @@ MC error typically \(O(K^{-1/2})\) (plain MC). Quasi-MC can improve effective ra
 
 ## Related
 
-- [../11-monte-carlo/monte-carlo-overview.md](../11-monte-carlo/monte-carlo-overview.md)  
-- [../11-monte-carlo/ml-monte-carlo.md](../11-monte-carlo/ml-monte-carlo.md)  
-- [barrier-options.md](09-options/barrier-options)  
-- [american-options.md](09-options/american-options)  
+- [../11-monte-carlo/monte-carlo-overview.md](11-monte-carlo/monte-carlo-overview)  
+- [../11-monte-carlo/ml-monte-carlo.md](11-monte-carlo/ml-monte-carlo)  
+- [barrier-options.md](barrier-options)  
+- [american-options.md](american-options)  

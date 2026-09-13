@@ -63,7 +63,7 @@ It answers: “What would a classical statistician estimate on this panel?”
 
 - **Commonly cited:** BSD-style (permissive).
 - **Verify** before vendoring; retain notices.
-- See [license-analysis.md](22-open-source/license-analysis).
+- See [license-analysis.md](license-analysis).
 
 ---
 
@@ -121,7 +121,7 @@ OLS of forward returns on a few predictors; inspect residuals; refuse to overcla
 
 **High** for scientific honesty. Robber Baron’s ML story is only as strong as the baselines it beats.
 
-Related: [scikit-learn.md](22-open-source/scikit-learn), [`../05-time-series/`](../05-time-series/), [`../04-statistics/`](../04-statistics/), [comparison-matrix.md](22-open-source/comparison-matrix).
+Related: [scikit-learn.md](scikit-learn), [`../05-time-series/`](05-time-series/), [`../04-statistics/`](04-statistics/), [comparison-matrix.md](comparison-matrix).
 
 ---
 

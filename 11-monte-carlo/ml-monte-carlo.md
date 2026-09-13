@@ -73,8 +73,8 @@ Model uncertainty: hierarchical MC over parameter posteriors or competing models
 
 ## Related
 
-- [monte-carlo-overview.md](11-monte-carlo/monte-carlo-overview)  
-- [../10-strategies/ml-to-strategy-selection.md](../10-strategies/ml-to-strategy-selection.md)  
-- [../10-strategies/forecast-distributions.md](../10-strategies/forecast-distributions.md)  
-- [../01-architecture/adr/ADR-007-monte-carlo-uncertainty-engine.md](../01-architecture/adr/ADR-007-monte-carlo-uncertainty-engine.md)  
-- [../01-architecture/adr/ADR-008-ml-as-forecast-not-trade-oracle.md](../01-architecture/adr/ADR-008-ml-as-forecast-not-trade-oracle.md)  
+- [monte-carlo-overview.md](monte-carlo-overview)  
+- [../10-strategies/ml-to-strategy-selection.md](10-strategies/ml-to-strategy-selection)  
+- [../10-strategies/forecast-distributions.md](10-strategies/forecast-distributions)  
+- [../01-architecture/adr/ADR-007-monte-carlo-uncertainty-engine.md](01-architecture/adr/ADR-007-monte-carlo-uncertainty-engine)  
+- [../01-architecture/adr/ADR-008-ml-as-forecast-not-trade-oracle.md](01-architecture/adr/ADR-008-ml-as-forecast-not-trade-oracle)  

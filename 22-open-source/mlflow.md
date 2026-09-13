@@ -60,7 +60,7 @@ Role in RB: **research ops substrate** for forecast experiments, MC configs, and
 
 - **Commonly cited:** Apache-2.0.
 - Retain NOTICE; verify pin.
-- See [license-analysis.md](22-open-source/license-analysis).
+- See [license-analysis.md](license-analysis).
 
 ---
 
@@ -114,7 +114,7 @@ Local file-backed tracking for notebook experiments; mandatory `log_param` for s
 
 **High for process**, even when the tool itself is optional.
 
-Related: [optuna.md](22-open-source/optuna), [`../16-validation/`](../16-validation/), [`../19-developer/`](../19-developer/).
+Related: [optuna.md](optuna), [`../16-validation/`](16-validation/), [`../19-developer/`](19-developer/).
 
 ---
 

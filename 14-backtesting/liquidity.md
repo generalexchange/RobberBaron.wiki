@@ -2,7 +2,7 @@
 
 > **Status:** RESEARCH / PLANNED. Implementation status: **PLANNED**.  
 > **Brand:** Robber Baron  
-> **Companions:** [`slippage.md`](14-backtesting/slippage), [`transaction-costs.md`](14-backtesting/transaction-costs), [`../12-risk/liquidity-risk.md`](../12-risk/liquidity-risk.md), [`../03-market-data/market-microstructure.md`](../03-market-data/market-microstructure.md)
+> **Companions:** [`slippage.md`](slippage), [`transaction-costs.md`](transaction-costs), [`../12-risk/liquidity-risk.md`](12-risk/liquidity-risk), [`../03-market-data/market-microstructure.md`](03-market-data/market-microstructure)
 
 ---
 
@@ -56,7 +56,7 @@ Let admissible trade size be constrained by
 
 where \(V_t\) is a volume measure (e.g. ADV) and \(\pi^{\max}\) a participation cap. If the unconstrained optimizer chooses \(q^\star_t\) violating the cap, the executable policy is a projection \(q_t = \Pi(q^\star_t)\). Ignoring \(\Pi\) overstates achievable \(\mathbb{E}[r^{\mathrm{net}}]\).
 
-Liquidity risk can be encoded as a penalty in the objective or as hard constraints—see [`../13-portfolio/optimization.md`](../13-portfolio/optimization.md).
+Liquidity risk can be encoded as a penalty in the objective or as hard constraints—see [`../13-portfolio/optimization.md`](13-portfolio/optimization).
 
 ---
 
@@ -70,9 +70,9 @@ Liquidity risk can be encoded as a penalty in the objective or as hard constrain
 
 ## Related pages
 
-- [`execution-model.md`](14-backtesting/execution-model)  
-- [`failure-modes.md`](14-backtesting/failure-modes)  
-- [`../15-model-validation/economic-validation.md`](../15-model-validation/economic-validation.md)  
+- [`execution-model.md`](execution-model)  
+- [`failure-modes.md`](failure-modes)  
+- [`../15-model-validation/economic-validation.md`](15-model-validation/economic-validation)  
 
 ---
 

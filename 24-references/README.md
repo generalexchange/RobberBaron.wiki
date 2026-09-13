@@ -13,14 +13,14 @@ These files organize citations for literature surveys and domain docs. They do *
 
 | File | Role |
 |------|------|
-| [bibliography.md](24-references/bibliography) | Master list organized by topic domain |
-| [papers.md](24-references/papers) | Paper-centric index with quality labels |
-| [books.md](24-references/books) | Book-centric index |
-| [websites.md](24-references/websites) | Official docs and reputable hubs |
-| [repositories.md](24-references/repositories) | Open-source repos of interest |
-| [sources.yaml](24-references/sources.yaml) | Structured machine-readable references |
+| [bibliography.md](bibliography) | Master list organized by topic domain |
+| [papers.md](papers) | Paper-centric index with quality labels |
+| [books.md](books) | Book-centric index |
+| [websites.md](websites) | Official docs and reputable hubs |
+| [repositories.md](repositories) | Open-source repos of interest |
+| [sources.yaml](sources.yaml) | Structured machine-readable references |
 
-Literature narrative: [`../21-literature/`](../21-literature/).
+Literature narrative: [`../21-literature/`](21-literature/).
 
 ---
 
