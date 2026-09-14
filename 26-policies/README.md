@@ -24,6 +24,7 @@ Policies state what Robber Baron **must not become**, how secrets are handled, w
 | [what-robber-baron-should-not-become.md](what-robber-baron-should-not-become) | Anti-goals |
 | [research-disclaimer.md](research-disclaimer) | Product-wide non-guarantee / non-advice |
 | [contributor-attribution.md](contributor-attribution) | Only generalexchange / General Exchange as contributor identity; no AI co-authors |
+| [documentation-quality-control.md](documentation-quality-control) | §60 QC checklist; links, secrets, status honesty |
 
 ---
 

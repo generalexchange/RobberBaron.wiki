@@ -34,6 +34,7 @@ Status badges on each page mark knowledge vs ingestion readiness.
 | Document | Focus |
 |----------|-------|
 | [market-microstructure.md](market-microstructure) | Books, fees, auctions, impact |
+| [hasbrouck-microstructure.md](hasbrouck-microstructure) | Hasbrouck VAR, information share, price discovery |
 | [order-flow.md](order-flow) | Flow features and interpretation hazards |
 | [tick-data.md](tick-data) | Fine-grained trades/quotes |
 | [bars.md](bars) | Aggregation policies |

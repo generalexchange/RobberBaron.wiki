@@ -30,6 +30,8 @@ DATA → FEATURES → MODELS → FORECASTS → MONTE CARLO → STRATEGIES → RI
 | [terminology.md](terminology) | Canonical vocabulary (forecast, signal, strategy, leakage, …) | RESEARCH |
 | [system-map.md](system-map) | Master architecture, loops, lifecycles, boundaries | PLANNED |
 | [research-methodology.md](research-methodology) | Workflow, baselines, reproducibility equation, checklists | RESEARCH / PLANNED |
+| [research-philosophy-chain.md](research-philosophy-chain) | §69 chain: data → observations → … → monitoring | RESEARCH / PLANNED |
+| [quantitative-finance-index.md](quantitative-finance-index) | Master encyclopedia navigation | IMPLEMENTED (index) |
 | [README.md](README) | This index | — |
 
 ---

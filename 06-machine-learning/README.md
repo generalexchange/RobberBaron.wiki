@@ -39,6 +39,7 @@ Levels: Simple / Practical / Mathematical woven through sections. Callouts mark 
 | [ensembles.md](ensembles) | Combining models |
 | [model-selection.md](model-selection) | Choosing among hypotheses |
 | [feature-selection.md](feature-selection) | Choosing among inputs |
+| [conformal-prediction.md](conformal-prediction) | Distribution-free prediction sets; coverage caveats |
 
 ## Algorithms
 

@@ -32,7 +32,9 @@ General.exchange (EXTERNAL)
 | What is Robber Baron? | [`what-is-robber-baron.md`](what-is-robber-baron) |
 | Philosophy | [`philosophy.md`](philosophy) |
 | Research methodology | [`research-methodology.md`](research-methodology) |
+| Research philosophy chain (§69) | [`research-philosophy-chain.md`](research-philosophy-chain) |
 | Current state (source of truth) | [`current-state.md`](current-state) |
+| General.exchange integration | [`../01-architecture/general-exchange-integration.md`](01-architecture/general-exchange-integration) |
 | System map | [`system-map.md`](system-map) |
 | Terminology | [`terminology.md`](terminology) |
 | Master architecture | [`../01-architecture/architecture.md`](01-architecture/architecture) |
@@ -101,6 +103,7 @@ General.exchange (EXTERNAL)
 | Model / topic | Path |
 |---------------|------|
 | Microstructure primer | [`../03-market-data/market-microstructure.md`](03-market-data/market-microstructure) |
+| **Hasbrouck empirical microstructure** | [`../03-market-data/hasbrouck-microstructure.md`](03-market-data/hasbrouck-microstructure) |
 | **Kyle's lambda** | [`../27-institutional-quant/kyle-lambda.md`](27-institutional-quant/kyle-lambda) |
 | Glosten-Milgrom | [`../27-institutional-quant/glosten-milgrom.md`](27-institutional-quant/glosten-milgrom) |
 | **Almgren-Chriss** | [`../27-institutional-quant/almgren-chriss.md`](27-institutional-quant/almgren-chriss) |
@@ -123,6 +126,7 @@ General.exchange (EXTERNAL)
 | Area | Path |
 |------|------|
 | ML overview | [`../06-machine-learning/`](06-machine-learning/) |
+| Conformal prediction | [`../06-machine-learning/conformal-prediction.md`](06-machine-learning/conformal-prediction) |
 | Financial ML (leakage, purged CV, labels) | [`../07-financial-machine-learning/`](07-financial-machine-learning/) |
 | Time-series foundation models | [`../06-machine-learning/time-series-foundation-models.md`](06-machine-learning/time-series-foundation-models) |
 | Reinforcement learning | [`../07-financial-machine-learning/reinforcement-learning.md`](07-financial-machine-learning/reinforcement-learning) |
@@ -139,6 +143,11 @@ General.exchange (EXTERNAL)
 | Monte Carlo | [`../11-monte-carlo/`](11-monte-carlo/) |
 | ML × Monte Carlo | [`../11-monte-carlo/ml-monte-carlo.md`](11-monte-carlo/ml-monte-carlo) |
 | Backtesting science | [`../14-backtesting/`](14-backtesting/) |
+| Backtest overfitting overview (§49) | [`../14-backtesting/backtest-overfitting-overview.md`](14-backtesting/backtest-overfitting-overview) |
+| White Reality Check | [`../14-backtesting/whites-reality-check.md`](14-backtesting/whites-reality-check) |
+| Hansen SPA test | [`../14-backtesting/hansen-spa-test.md`](14-backtesting/hansen-spa-test) |
+| Probability of backtest overfitting | [`../14-backtesting/probability-of-backtest-overfitting.md`](14-backtesting/probability-of-backtest-overfitting) |
+| Deflated Sharpe ratio | [`../14-backtesting/deflated-sharpe-ratio.md`](14-backtesting/deflated-sharpe-ratio) |
 | Model validation & verification tiers | [`../15-model-validation/`](15-model-validation/) |
 | Numerical methods | [`../27-institutional-quant/numerical-methods.md`](27-institutional-quant/numerical-methods) |
 | Optimization | [`../27-institutional-quant/optimization-quant-finance.md`](27-institutional-quant/optimization-quant-finance) |
@@ -150,6 +159,7 @@ General.exchange (EXTERNAL)
 | Area | Path |
 |------|------|
 | Floppydisk data layer | [`../02-floppydisk/`](02-floppydisk/) |
+| Robber Baron data contract | [`../02-floppydisk/robber-baron-data-contract.md`](02-floppydisk/robber-baron-data-contract) |
 | Point-in-time correctness | [`../02-floppydisk/point-in-time-data.md`](02-floppydisk/point-in-time-data) |
 | **Temporal correctness (event/availability time)** | [`../27-institutional-quant/temporal-correctness.md`](27-institutional-quant/temporal-correctness) |
 | **Data lineage** | [`../27-institutional-quant/data-lineage.md`](27-institutional-quant/data-lineage) |
@@ -198,7 +208,7 @@ General.exchange (EXTERNAL)
 > Validated models are monitored.  
 > New information continuously challenges previous assumptions.
 
-See [`philosophy.md`](philosophy) and [`research-methodology.md`](research-methodology).
+See [`philosophy.md`](philosophy), [`research-methodology.md`](research-methodology), and [`research-philosophy-chain.md`](research-philosophy-chain).
 
 ---
 

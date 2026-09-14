@@ -10,6 +10,7 @@
 | Document | Summary |
 |----------|---------|
 | [data-layer.md](data-layer) | Floppydisk as system of record; what RB expects |
+| [robber-baron-data-contract.md](robber-baron-data-contract) | §35 Floppydisk → Robber Baron interface boundary |
 | [canonical-market-state.md](canonical-market-state) | Coherent PIT market state for features |
 | [historical-data.md](historical-data) | Research-grade history vs convenience extracts |
 | [point-in-time-data.md](point-in-time-data) | **Required:** look-ahead, leakage, revisions, survivorship |

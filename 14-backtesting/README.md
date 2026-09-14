@@ -35,6 +35,11 @@ Backtesting in Robber Baron is **historical simulation under an explicit protoco
 | [survivorship-bias.md](survivorship-bias) | Studying only survivors |
 | [selection-bias.md](selection-bias) | Choosing winners after the fact |
 | [data-snooping.md](data-snooping) | Repeated testing without multiplicity control |
+| [backtest-overfitting-overview.md](backtest-overfitting-overview) | §49 toolkit: unified overfitting control map |
+| [whites-reality-check.md](whites-reality-check) | White (2000) bootstrap Reality Check |
+| [hansen-spa-test.md](hansen-spa-test) | Hansen Superior Predictive Ability test |
+| [probability-of-backtest-overfitting.md](probability-of-backtest-overfitting) | Bailey / López de Prado PBO (conceptual) |
+| [deflated-sharpe-ratio.md](deflated-sharpe-ratio) | Deflated Sharpe / trial-count haircut |
 | [overfitting.md](overfitting) | Fitting noise and calling it strategy |
 | [walk-forward.md](walk-forward) | Rolling train/test discipline |
 | [out-of-sample.md](out-of-sample) | Holdout eras and sealed evaluation |
