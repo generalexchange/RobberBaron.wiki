@@ -167,6 +167,36 @@ General.exchange (EXTERNAL)
 
 ---
 
+## Advanced institutional (section 29)
+
+| Topic | Path |
+|-------|------|
+| Section index | [`../29-advanced-institutional/README.md`](29-advanced-institutional/README) |
+| Economic regime portfolio construction | [`../29-advanced-institutional/economic-regime-portfolio-construction.md`](29-advanced-institutional/economic-regime-portfolio-construction) |
+| Equal risk contribution (deep dive) | [`../29-advanced-institutional/equal-risk-contribution-deep-dive.md`](29-advanced-institutional/equal-risk-contribution-deep-dive) |
+| Macro nowcasting & surprises | [`../29-advanced-institutional/macro-nowcasting-surprises.md`](29-advanced-institutional/macro-nowcasting-surprises) |
+| Reverse stress testing | [`../29-advanced-institutional/reverse-stress-testing.md`](29-advanced-institutional/reverse-stress-testing) |
+| Factor portfolio implementation | [`../29-advanced-institutional/factor-portfolio-implementation.md`](29-advanced-institutional/factor-portfolio-implementation) |
+| Robust covariance shrinkage | [`../29-advanced-institutional/robust-covariance-shrinkage.md`](29-advanced-institutional/robust-covariance-shrinkage) |
+| Liability-driven investment | [`../29-advanced-institutional/liability-driven-investment.md`](29-advanced-institutional/liability-driven-investment) |
+| Variance & volatility swaps | [`../29-advanced-institutional/variance-volatility-swaps.md`](29-advanced-institutional/variance-volatility-swaps) |
+| Dispersion & implied correlation | [`../29-advanced-institutional/dispersion-implied-correlation.md`](29-advanced-institutional/dispersion-implied-correlation) |
+| Dynamic hedging error | [`../29-advanced-institutional/dynamic-hedging-error.md`](29-advanced-institutional/dynamic-hedging-error) |
+| Exotic & structured products | [`../29-advanced-institutional/exotic-structured-products-overview.md`](29-advanced-institutional/exotic-structured-products-overview) |
+| Dividend, borrow & equity financing | [`../29-advanced-institutional/dividend-borrow-equity-financing.md`](29-advanced-institutional/dividend-borrow-equity-financing) |
+| Private markets valuation & performance | [`../29-advanced-institutional/private-markets-valuation-performance.md`](29-advanced-institutional/private-markets-valuation-performance) |
+| Appraisal smoothing & unsmoothing | [`../29-advanced-institutional/appraisal-smoothing-unsmoothing.md`](29-advanced-institutional/appraisal-smoothing-unsmoothing) |
+| Commitment pacing & J-curve | [`../29-advanced-institutional/commitment-pacing-j-curve.md`](29-advanced-institutional/commitment-pacing-j-curve) |
+| Kaplan–Schoar PME | [`../29-advanced-institutional/kaplan-schoar-pme.md`](29-advanced-institutional/kaplan-schoar-pme) |
+| Model governance & validation | [`../29-advanced-institutional/model-governance-validation.md`](29-advanced-institutional/model-governance-validation) |
+| Institutional research lifecycle | [`../29-advanced-institutional/institutional-research-lifecycle.md`](29-advanced-institutional/institutional-research-lifecycle) |
+| Production risk controls | [`../29-advanced-institutional/production-risk-controls.md`](29-advanced-institutional/production-risk-controls) |
+| Measure-theory pricing foundations | [`../29-advanced-institutional/measure-theory-pricing-foundations.md`](29-advanced-institutional/measure-theory-pricing-foundations) |
+| VaR backtesting (Kupiec & Christoffersen) | [`../29-advanced-institutional/var-backtesting-kupiec-christoffersen.md`](29-advanced-institutional/var-backtesting-kupiec-christoffersen) |
+| Coverage matrix (audit) | [`../../docs-audit/coverage-matrix.md`](docs-audit/coverage-matrix) |
+
+---
+
 ## Goldman Sachs / GS Quant (EXTERNAL REFERENCE)
 
 | Area | Path |

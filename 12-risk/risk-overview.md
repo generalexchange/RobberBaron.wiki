@@ -98,6 +98,7 @@ Risk literacy ≠ profitability.
 
 ## Related
 
+- **Institutional extensions:** [`../29-advanced-institutional/`](29-advanced-institutional/) — FRTB ES, XVA, reverse stress, Kupiec/Christoffersen, model governance  
 - [expected-shortfall.md](expected-shortfall)  
 - [tail-risk.md](tail-risk)  
 - [model-risk.md](model-risk)  

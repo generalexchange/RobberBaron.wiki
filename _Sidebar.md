@@ -33,3 +33,4 @@
 - [[26-policies/README|26 Policies]]
 - [[27-institutional-quant/README|27 Institutional Quant]]
 - [[28-goldman-sachs/README|28 Goldman Sachs]]
+- [[29-advanced-institutional/README|29 Advanced Institutional]]

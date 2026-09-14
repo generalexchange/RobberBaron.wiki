@@ -46,7 +46,7 @@ flowchart LR
 
 ---
 
-## Section index (00–28)
+## Section index (00–29)
 
 | # | Section | Path | Role |
 |---|---------|------|------|
@@ -79,8 +79,11 @@ flowchart LR
 | 26 | Policies | [`26-policies/`](26-policies/) | Secrets, brokerage, anti-goals, disclaimer, attribution |
 | 27 | Institutional quant | [`27-institutional-quant/`](27-institutional-quant/) | Institutional models, formulas, stack, attribution |
 | 28 | Goldman Sachs / GS Quant | [`28-goldman-sachs/`](28-goldman-sachs/) | EXTERNAL benchmark study; domain depth; integration strategy |
+| 29 | Advanced institutional | [`29-advanced-institutional/`](29-advanced-institutional/) | Regime portfolios, ERC, macro surprises, LDI, dispersion, private markets, model governance, production controls |
 
 Every section has a `README.md` index.
+
+**Coverage audit:** [`docs-audit/coverage-matrix.md`](docs-audit/coverage-matrix) — Perplexity Phase 1 / 1A gap tracking.
 
 **Master quant index:** [`00-overview/quantitative-finance-index.md`](00-overview/quantitative-finance-index) — full wiki navigation tree.
 
@@ -107,9 +110,10 @@ Every section has a `README.md` index.
 2. [`01-architecture/architecture.md`](01-architecture/architecture)  
 3. Domain deep-dives: [`09-options/`](09-options/), [`11-monte-carlo/`](11-monte-carlo/), [`12-risk/`](12-risk/)  
 4. Institutional models: [`27-institutional-quant/`](27-institutional-quant/) — Black-Litterman, Heston, EWMA, microstructure  
-5. Validation: [`14-backtesting/`](14-backtesting/), [`15-model-validation/`](15-model-validation/)  
-6. [`21-literature/`](21-literature/) + [`24-references/`](24-references/)  
-7. Integrity case study: [`20-case-studies/the-perfect-backtest.md`](20-case-studies/the-perfect-backtest)  
+5. Advanced institutional: [`29-advanced-institutional/`](29-advanced-institutional/) — ERC, macro surprises, LDI, governance  
+6. Validation: [`14-backtesting/`](14-backtesting/), [`15-model-validation/`](15-model-validation/)  
+7. [`21-literature/`](21-literature/) + [`24-references/`](24-references/)  
+8. Integrity case study: [`20-case-studies/the-perfect-backtest.md`](20-case-studies/the-perfect-backtest)  
 
 ### ML engineers
 

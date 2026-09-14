@@ -42,3 +42,5 @@ Euler allocation for homogeneous risk measures decomposes \(\rho\) into contribu
 
 - [mean-variance.md](mean-variance)  
 - [../12-risk/portfolio-risk.md](12-risk/portfolio-risk)  
+- [../29-advanced-institutional/equal-risk-contribution-deep-dive.md](29-advanced-institutional/equal-risk-contribution-deep-dive) — MRC, RC_i, ERC objective, vol targeting  
+- [../29-advanced-institutional/economic-regime-portfolio-construction.md](29-advanced-institutional/economic-regime-portfolio-construction) — growth/inflation surprise regimes  

@@ -77,6 +77,7 @@ Until then, Robber Baron should use conservative cost models and wide uncertaint
 
 ## 5. Related
 
+- **Advanced institutional depth:** [`../29-advanced-institutional/`](29-advanced-institutional/) — Avellaneda–Stoikov, Roll spread, order-book math, ETF liquidity, multi-venue structure  
 - [order-flow.md](order-flow)  
 - [tick-data.md](tick-data)  
 - [bars.md](bars)  

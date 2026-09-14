@@ -34,6 +34,8 @@ Institutional quant finance spans portfolio optimization, derivatives pricing, m
 
 This section bridges [`../09-options/`](09-options/), [`../12-risk/`](12-risk/), [`../13-portfolio/`](13-portfolio/), and [`../14-backtesting/`](14-backtesting/) with institutional model literacy.
 
+**Extended institutional mechanics** (ETF plumbing, XVA, FRTB, market-making formulas, governance): [`../29-advanced-institutional/`](29-advanced-institutional/).
+
 ---
 
 ## Institutional Model Taxonomy
