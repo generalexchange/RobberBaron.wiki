@@ -2,7 +2,7 @@
 
 **[[Home]]** - documentation index
 
-## Sections (00-26)
+## Sections
 
 - [[00-overview/README|00 Overview]]
 - [[01-architecture/README|01 Architecture]]
@@ -31,3 +31,5 @@
 - [[24-references/README|24 References]]
 - [[25-roadmap/README|25 Roadmap]]
 - [[26-policies/README|26 Policies]]
+- [[27-institutional-quant/README|27 Institutional Quant]]
+- [[28-goldman-sachs/README|28 Goldman Sachs]]

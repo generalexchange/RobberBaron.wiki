@@ -46,7 +46,7 @@ flowchart LR
 
 ---
 
-## Section index (00–26)
+## Section index (00–28)
 
 | # | Section | Path | Role |
 |---|---------|------|------|
@@ -77,8 +77,16 @@ flowchart LR
 | 24 | References | [`24-references/`](24-references/) | Bibliography + [`sources.yaml`](24-references/sources.yaml) |
 | 25 | Roadmap | [`25-roadmap/`](25-roadmap/) | Build sequencing |
 | 26 | Policies | [`26-policies/`](26-policies/) | Secrets, brokerage, anti-goals, disclaimer, attribution |
+| 27 | Institutional quant | [`27-institutional-quant/`](27-institutional-quant/) | Institutional models, formulas, stack, attribution |
+| 28 | Goldman Sachs / GS Quant | [`28-goldman-sachs/`](28-goldman-sachs/) | EXTERNAL benchmark study; domain depth; integration strategy |
 
 Every section has a `README.md` index.
+
+**Master quant index:** [`00-overview/quantitative-finance-index.md`](00-overview/quantitative-finance-index) — full wiki navigation tree.
+
+**Wiki publication:** [`scripts/sync-github-wiki.md`](scripts/sync-github-wiki) · [`scripts/publish-wiki.ps1`](scripts/publish-wiki.ps1)
+
+**GS Quant deep dive:** Short dependency cards live under [`22-open-source/`](22-open-source/); domain architecture and integration planning live under [`28-goldman-sachs/`](28-goldman-sachs/).
 
 ---
 
@@ -98,9 +106,10 @@ Every section has a `README.md` index.
 1. [`00-overview/research-methodology.md`](00-overview/research-methodology)  
 2. [`01-architecture/architecture.md`](01-architecture/architecture)  
 3. Domain deep-dives: [`09-options/`](09-options/), [`11-monte-carlo/`](11-monte-carlo/), [`12-risk/`](12-risk/)  
-4. Validation: [`14-backtesting/`](14-backtesting/), [`15-model-validation/`](15-model-validation/)  
-5. [`21-literature/`](21-literature/) + [`24-references/`](24-references/)  
-6. Integrity case study: [`20-case-studies/the-perfect-backtest.md`](20-case-studies/the-perfect-backtest)  
+4. Institutional models: [`27-institutional-quant/`](27-institutional-quant/) — Black-Litterman, Heston, EWMA, microstructure  
+5. Validation: [`14-backtesting/`](14-backtesting/), [`15-model-validation/`](15-model-validation/)  
+6. [`21-literature/`](21-literature/) + [`24-references/`](24-references/)  
+7. Integrity case study: [`20-case-studies/the-perfect-backtest.md`](20-case-studies/the-perfect-backtest)  
 
 ### ML engineers
 

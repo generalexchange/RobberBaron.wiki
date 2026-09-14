@@ -69,3 +69,5 @@ GS Quant is an open-source Python toolkit for quantitative finance developed pub
 High as **reference architecture and OSS packaging case study**; medium as a future dependency; zero as an affiliation claim.
 
 See [gs-quant-case-study.md](gs-quant-case-study) and [gs-quant-installation-study.md](gs-quant-installation-study).
+
+**Deep domain survey:** [`../28-goldman-sachs/`](28-goldman-sachs/) — architecture, derivatives, risk, integration strategy, Black-Litterman case study.

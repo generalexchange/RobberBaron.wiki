@@ -85,15 +85,20 @@ gh api repos/generalexchange/RobberBaron/pages
 **Sync / publish**
 
 ```powershell
+# Diagnose (safe — no writes, no push loop)
+.\scripts\publish-wiki.ps1 -Status
+
 # Preview
 .\scripts\publish-wiki.ps1 -DryRun
 
 # Copy + local commit
 .\scripts\publish-wiki.ps1 -Sync
 
-# Sync + push (requires initialized wiki remote + SSH key)
+# Sync + ONE push attempt (exit 2 if wiki not initialized — do not retry in a loop)
 .\scripts\publish-wiki.ps1 -Publish
 ```
+
+Full recovery report: [`ROBBER_BARON_GITHUB_RECOVERY_REPORT.md`](ROBBER_BARON_GITHUB_RECOVERY_REPORT).
 
 See [`WIKI_INITIALIZATION_REQUIRED.md`](WIKI_INITIALIZATION_REQUIRED) if the wiki git remote is not yet initialized.
 

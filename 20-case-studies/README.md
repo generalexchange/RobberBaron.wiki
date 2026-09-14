@@ -3,13 +3,15 @@
 **Section:** `docs/20-case-studies/`  
 **Product:** Robber Baron  
 **As of:** documentation pass 2026-09  
-**Status:** RESEARCH narratives — pedagogical failure modes and method comparisons. **Not** live trading logs. **No** fabricated backtest Sharpe ratios presented as empirical results from this engine (the engine does not exist yet).
+**Status:** RESEARCH / CONCEPTUAL narratives — pedagogical failure modes and method comparisons. **Not** live trading logs. **No** fabricated backtest Sharpe ratios presented as empirical results from this engine (the engine does not exist yet).
 
 ---
 
 ## How to read these studies
 
-Each case study uses a fixed spine:
+Robber Baron case studies use two spines depending on theme.
+
+### Narrative spine (failure modes & discipline)
 
 | Section | Meaning |
 |---------|---------|
@@ -21,11 +23,52 @@ Each case study uses a fixed spine:
 | **EVIDENCE STANDARD** | What would count as support vs refutation |
 | **CONCLUSION** | Takeaway for Robber Baron design |
 
+### Institutional model spine (full pipeline)
+
+Used by the `*-case-study.md` institutional model series. All numbers in those documents are **ILLUSTRATIVE / SYNTHETIC**.
+
+| Section | Meaning |
+|---------|---------|
+| **QUESTION** | Research question |
+| **DATA** | Conceptual datasets |
+| **HYPOTHESIS** | Testable belief |
+| **FEATURES** | Inputs and engineered signals |
+| **MODEL** | Model class and equations |
+| **BASELINE** | Simpler alternatives |
+| **TRAINING** | Estimation protocol |
+| **VALIDATION** | Honesty checks before backtest |
+| **BACKTEST** | In-sample or protocol-bound simulation |
+| **OOS** | Out-of-sample holdout behavior |
+| **MONTE CARLO** | Scenario and uncertainty bands |
+| **RISK** | Tail, model, and implementation risk |
+| **SENSITIVITY** | Parameter and assumption stress |
+| **RESULT** | Conceptual finding (not performance marketing) |
+| **LIMITATIONS** | Known failure boundaries |
+| **REPRODUCIBILITY** | What a `ResearchResult` must record |
+| **CONCLUSION** | Design takeaway + doc links |
+
 These are **research discipline documents**, not performance advertisements.
 
 ---
 
-## Catalog
+## Catalog — institutional model case studies (CONCEPTUAL)
+
+| Study | Theme |
+|-------|-------|
+| [black-litterman-case-study.md](black-litterman-case-study) | Equilibrium + views portfolio fusion |
+| [heston-calibration-case-study.md](heston-calibration-case-study) | SV surface fit vs physical forecasting |
+| [merton-jump-earnings-case-study.md](merton-jump-earnings-case-study) | Jump risk around corporate events |
+| [ou-pairs-cointegration-case-study.md](ou-pairs-cointegration-case-study) | Mean-reversion time scales & mining bias |
+| [almgren-chriss-execution-case-study.md](almgren-chriss-execution-case-study) | Optimal execution vs VWAP baselines |
+| [riskmetrics-ewma-var-case-study.md](riskmetrics-ewma-var-case-study) | EWMA VaR coverage & tail limits |
+| [market-regime-clustering-case-study.md](market-regime-clustering-case-study) | Unsupervised regimes & label churn |
+| [options-strategy-full-pipeline-case-study.md](options-strategy-full-pipeline-case-study) | End-to-end forecast → MC → validation |
+| [rag-market-context-case-study.md](rag-market-context-case-study) | Grounded retrieval vs trade oracle |
+| [memecoin-extreme-volatility-case-study.md](memecoin-extreme-volatility-case-study) | Extreme vol honesty & model failure |
+
+---
+
+## Catalog — narrative case studies (RESEARCH)
 
 | Study | Theme |
 |-------|-------|
@@ -47,13 +90,21 @@ These are **research discipline documents**, not performance advertisements.
 
 ---
 
+## Publication
+
+To mirror this section (and all of `docs/`) to the GitHub wiki, see [`../scripts/sync-github-wiki.md`](scripts/sync-github-wiki) and [`../scripts/publish-wiki.ps1`](scripts/publish-wiki.ps1).
+
+---
+
 ## Related sections
 
 - [`../14-backtesting/`](14-backtesting/)  
 - [`../15-model-validation/`](15-model-validation/)  
 - [`../07-financial-machine-learning/`](07-financial-machine-learning/)  
 - [`../10-strategies/`](10-strategies/)  
+- [`../13-portfolio/`](13-portfolio/)  
+- [`../08-rag-cag/`](08-rag-cag/)  
 
 ---
 
-*Narrative case studies for Robber Baron research integrity.*
+*Narrative and institutional model case studies for Robber Baron research integrity.*
